@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T02:28:03.250Z",
+  "updatedAt": "2026-12-04T10:33:26.444Z",
   "categories": [
     "IT 서비스",
     "디지털 금융"
@@ -93,6 +93,336 @@
     "기타"
   ],
   "activities": [
+    {
+      "id": "81e4c613497ef8bb",
+      "company": "삼성SDS",
+      "category": "IT 서비스",
+      "sourceType": "news",
+      "title": "re:SI – AI 시대, SI는 어디까지 책임져야 하는가 | 인사이트리포트 | 삼성SDS",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPb1NCcWwyZng5Y0JOekhIZHVkS0JOQmstR2lnYmRKalNJSTBFQUE0T19yT3BOZHpqQkU4UEhnejROU0E5OXBvSGlvWF9USlFrQlcwUFR1S0l4aDc0R3VHcHBybTRXQmJrTDNKZUpXc2h1V1BVcVliUWgzQlo0RnBUaXEweUtWbXN6WWJndkI1ZUFVWGhNcDdmb1dR?oc=5",
+      "publisher": "Samsung SDS",
+      "pubDate": "Fri, 04 Dec 2026 06:55:46 GMT",
+      "keyVisual": null,
+      "activityType": "기타",
+      "eventDate": null,
+      "location": null,
+      "format": "인사이트 리포트",
+      "slogan": null,
+      "keyMessage": "AI 시대에 시스템 통합(SI) 기업이 가져야 할 역할과 책임에 대해 조명하는 삼성SDS의 인사이트 리포트입니다.",
+      "anomaly": {
+        "statisticalSpike": false,
+        "llmNote": "기존의 주식 소각, 노조 이슈 등 재무·경영 관련 소식들과 달리 AI 시대 SI 서비스의 책임을 다루는 사고 리더십(Thought Leadership) 콘텐츠를 게시했다는 점이 다릅니다."
+      },
+      "processedAt": "2026-12-04T10:31:23.843Z"
+    },
+    {
+      "id": "ef6b2ec2469604e0",
+      "company": "삼성SDS",
+      "category": "IT 서비스",
+      "sourceType": "news",
+      "title": "[핫타임] 급락장 속 홀로 불기둥…삼성에스디에스, 자사주 소각에 3%↑ | 아주경제",
+      "link": "https://www.ajunews.com/view/20261204151025857",
+      "publisher": "아주경제",
+      "pubDate": "Fri, 04 Dec 2026 06:12:41 GMT",
+      "keyVisual": "https://image.ajunews.com/content/image/2026/12/04/20261204151111369570.png",
+      "activityType": "언론보도",
+      "eventDate": null,
+      "location": null,
+      "format": null,
+      "slogan": null,
+      "keyMessage": "삼성SDS가 자사주 소각을 통한 주주환원 기대와 AI 데이터센터 등 AI 인프라 사업 확대 전망에 힘입어 시장 급락세 속에서도 주가 강세를 보였다.",
+      "anomaly": {
+        "statisticalSpike": false,
+        "llmNote": null
+      },
+      "processedAt": "2026-12-04T10:31:40.457Z"
+    },
+    {
+      "id": "95841e67202da2a1",
+      "company": "LG CNS",
+      "category": "IT 서비스",
+      "sourceType": "news",
+      "title": "[리더십] 현신균 LG CNS 대표, 6조원 성장 발판…AI·로봇으로 새 길 개척 By FinancialPost",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE56N3BNR0tUaEVIdzkxSC1HM1M3QXFQT0JrTU9CMXRxdm9kY0EyS3BWeWJSXzN0Ym4yb2ZMSmFwcmJtaHpyMWFabjZwd1R3RkF5RG5kV1Z0OG50eE1hYmJTTUMzNTlxZ09VbUdGS05tdmo?oc=5",
+      "publisher": "Investing.com 한국어",
+      "pubDate": "Fri, 04 Dec 2026 03:02:00 GMT",
+      "keyVisual": null,
+      "activityType": "언론보도",
+      "eventDate": null,
+      "location": null,
+      "format": null,
+      "slogan": null,
+      "keyMessage": "현신균 LG CNS 대표가 AI와 로봇(RX) 분야를 통해 6조 원 성장의 발판을 마련하고 새로운 사업 영역을 개척하고 있다는 내용의 보도이다.",
+      "anomaly": {
+        "statisticalSpike": false,
+        "llmNote": null
+      },
+      "processedAt": "2026-12-04T10:33:11.993Z"
+    },
+    {
+      "id": "631cc5554df051a6",
+      "company": "삼성SDS",
+      "category": "IT 서비스",
+      "sourceType": "news",
+      "title": "[디깅노트] 삼성SDS·LG CNS가 공공SW 사업에서 증명해야 할 것",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9UTk9sWFlsNDV6ZEJSVFdTWnNmYkUxbXlyNVVIZXdKNEtJUE42R3JvOGFVeHBDVkswcmRLck5DQ2lUUlQwWV92a3NSUk5JNXh3aDVVX25ZX0Q4WlhQTVlHRkZEaDQtQTN30gFsQVVfeXFMT3phRjhkUV9uWEtFZFFESWFjV0ZBdWJHUWJINXJVVVhzNmhQbmh2TGc2NmxjcFBxNk1pajZFVGJ1ZVF0QVpjcnVYUGFYVV8xUnBYbjhpWld5VzJRNEw3RWJxSTZQdDIxdUM2a0hs?oc=5",
+      "publisher": "블로터",
+      "pubDate": "Fri, 04 Dec 2026 01:30:00 GMT",
+      "keyVisual": null,
+      "activityType": "언론보도",
+      "eventDate": null,
+      "location": null,
+      "format": null,
+      "slogan": null,
+      "keyMessage": "삼성SDS와 LG CNS가 공공SW 사업에서 실질적인 성과와 역량을 입증해야 함을 다룬 언론 분석 기사입니다.",
+      "anomaly": {
+        "statisticalSpike": false,
+        "llmNote": null
+      },
+      "processedAt": "2026-12-04T10:31:15.463Z"
+    },
+    {
+      "id": "631cc5554df051a6",
+      "company": "LG CNS",
+      "category": "IT 서비스",
+      "sourceType": "news",
+      "title": "[디깅노트] 삼성SDS·LG CNS가 공공SW 사업에서 증명해야 할 것",
+      "link": "https://www.bloter.net/news/articleView.html?idxno",
+      "publisher": "블로터",
+      "pubDate": "Fri, 04 Dec 2026 01:30:00 GMT",
+      "keyVisual": null,
+      "activityType": "언론보도",
+      "eventDate": null,
+      "location": null,
+      "format": null,
+      "slogan": null,
+      "keyMessage": "삼성SDS와 LG CNS가 공공SW 사업 시장에서 기술력과 사업 수행 역량을 증명해야 한다는 점을 조명한 분석 기사입니다.",
+      "anomaly": {
+        "statisticalSpike": false,
+        "llmNote": "최근 AI/RX 임원 인사 및 데이터센터 안전대상 수상 소식과 달리 공공SW 시장에서의 과제와 역량 증명을 다룬 분석 기사입니다."
+      },
+      "processedAt": "2026-12-04T10:33:06.098Z"
+    },
+    {
+      "id": "c6d42c56e8fcfbdd",
+      "company": "삼성SDS",
+      "category": "IT 서비스",
+      "sourceType": "news",
+      "title": "[장중수급포착] 삼성에스디에스, 외국인 11일 연속 순매수행진... 주가 +6.02%",
+      "link": "https://www.newspim.com/news/view/20261204000381",
+      "publisher": "뉴스핌",
+      "pubDate": "Fri, 04 Dec 2026 01:16:00 GMT",
+      "keyVisual": "https://img.newspim.com/etc/newspim_sns_logo_201x201_v1.jpg",
+      "activityType": "파트너십·제휴",
+      "eventDate": "2024년 12월 02일",
+      "location": "미국 텍사스주 미들랜드 인근 브라이언트 랜치",
+      "format": null,
+      "slogan": null,
+      "keyMessage": "삼성SDS를 비롯한 삼성 6개 관계사가 미국 AI 인프라 기업 헬릭스(Helix)에 투자하여 글로벌 AI 데이터센터 인프라 구축 및 운영 전반에 대한 패키지형 사업 기회 확대를 추진합니다.",
+      "anomaly": {
+        "statisticalSpike": false,
+        "llmNote": "기존 국내 소식이나 자사주 이슈 등과 달리 삼성 그룹 관계사 결집을 통해 미국 AI 데이터센터 인프라 대형 사업에 글로벌 전략 투자자로 참여한다는 점이 특이합니다."
+      },
+      "processedAt": "2026-12-04T10:31:01.598Z"
+    },
+    {
+      "id": "82f4b0770656c770",
+      "company": "삼성SDS",
+      "category": "IT 서비스",
+      "sourceType": "news",
+      "title": "[특징주] 삼성에스디에스, 자사주 소각·AI 사업 기대.. '강세'",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNek8zNWdFTHRmNU9IdERGUFBKOGpEOTJiVy1wdlZ2RXItN2N3azFNR2RZTFUxR01vVlhqamJUNmVkS3c2TFVWamlHVEdaODVHQmlEcDBGTUJqR2ZaZ2haTWRsamljUnI3VE82U2VNX3ltMTlKNWhfMF9RRkVDNWppVDBLUjN0b1Q3?oc=5",
+      "publisher": "글로벌이코노믹",
+      "pubDate": "Fri, 04 Dec 2026 01:06:51 GMT",
+      "keyVisual": null,
+      "activityType": "언론보도",
+      "eventDate": null,
+      "location": null,
+      "format": null,
+      "slogan": null,
+      "keyMessage": "삼성SDS가 자사주 소각과 AI 사업에 대한 기대감으로 주가 강세를 나타내고 있습니다.",
+      "anomaly": {
+        "statisticalSpike": false,
+        "llmNote": null
+      },
+      "processedAt": "2026-12-04T10:31:47.710Z"
+    },
+    {
+      "id": "bfda1d475597089b",
+      "company": "삼성SDS",
+      "category": "IT 서비스",
+      "sourceType": "news",
+      "title": "AI DC 기대감에 보안 훈풍까지…삼성SDS, 9거래일째 ‘질주’",
+      "link": "https://www.sedaily.com/article/20122695",
+      "publisher": "서울경제",
+      "pubDate": "Fri, 04 Dec 2026 00:50:28 GMT",
+      "keyVisual": "https://wimg.sedaily.com/news/cms/2026/12/04/news-p.v1.20261204.7b015a01afa5429bb4fb39935e366e92_Z1.png",
+      "activityType": "언론보도",
+      "eventDate": "2026-12-04",
+      "location": null,
+      "format": "보도자료 배포",
+      "slogan": null,
+      "keyMessage": "삼성SDS가 안정적인 계열사 수요 기반의 AI 데이터센터 사업 성장성과 글로벌 빅테크들과의 보안 협력 및 양자내성암호 기술력을 바탕으로 시장의 많은 주목을 받고 있다.",
+      "anomaly": {
+        "statisticalSpike": false,
+        "llmNote": "기존의 로봇 전환(RX) 및 내부 경영 이슈와 달리 OpenAI, 구글, 앤트로픽 등 글로벌 빅테크와의 보안 프로그램 참여 및 AI 데이터센터 사업 경쟁력이 주요하게 부각되고 있다."
+      },
+      "processedAt": "2026-12-04T10:30:50.009Z"
+    },
+    {
+      "id": "04894b566ee38136",
+      "company": "삼성SDS",
+      "category": "IT 서비스",
+      "sourceType": "news",
+      "title": "[특징주] 삼성에스디에스, 자사주 소각 기대에 7%↑…클라우드 성장 주목",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9ueVVmeU0tblRDSF9ac1hnNG5JdnNWWTRnVWx4NUZ1U2NwalBsQ0pGYTdNM1c2TVBzUDhCMG16WTlPTnBRTXItTG9RMWhEam43d0RJNG1OR0dwUQ?oc=5",
+      "publisher": "브릿지경제",
+      "pubDate": "Fri, 04 Dec 2026 00:41:00 GMT",
+      "keyVisual": null,
+      "activityType": "언론보도",
+      "eventDate": null,
+      "location": null,
+      "format": null,
+      "slogan": null,
+      "keyMessage": "삼성SDS의 주가가 자사주 소각 기대감과 클라우드 사업 성장성에 대한 주목으로 7% 상승했다.",
+      "anomaly": {
+        "statisticalSpike": false,
+        "llmNote": null
+      },
+      "processedAt": "2026-12-04T10:31:06.513Z"
+    },
+    {
+      "id": "027bfd6376548528",
+      "company": "LG CNS",
+      "category": "IT 서비스",
+      "sourceType": "news",
+      "title": "LG씨엔에스 하루 만에 20% 급등…양자컴퓨팅·앤트로픽 타고 기대감 '쑥'",
+      "link": "https://www.hankyung.com/article/202612038266i",
+      "publisher": "한국경제",
+      "pubDate": "Thu, 03 Dec 2026 22:30:02 GMT",
+      "keyVisual": "https://img.hankyung.com/photo/202612/01.45288474.1.jpg",
+      "activityType": "언론보도",
+      "eventDate": "2026-12-04",
+      "location": null,
+      "format": null,
+      "slogan": null,
+      "keyMessage": "LG CNS가 양자컴퓨팅 및 AI 인프라 투자 확대, AX 수요 증대 등에 힘입어 내년도 두 자릿수 영업이익 증가 전망과 함께 주가가 20% 이상 급등했다.",
+      "anomaly": {
+        "statisticalSpike": false,
+        "llmNote": "기존의 인사 및 수상 소식 위주 활동과 달리 양자컴퓨팅 및 앤트로픽 연계 기대감에 따른 주가 급등 등 시장 모멘텀을 조명한 보도이다."
+      },
+      "processedAt": "2026-12-04T10:32:25.213Z"
+    },
+    {
+      "id": "c88660928e1c5fe6",
+      "company": "LG CNS",
+      "category": "IT 서비스",
+      "sourceType": "news",
+      "title": "LG CNS, 'AWS 리인벤트'서 AX 사업 성과 발표…사업 확대 방안 논의",
+      "link": "https://www.etnews.com/20261203000387",
+      "publisher": "전자신문",
+      "pubDate": "Thu, 03 Dec 2026 07:09:44 GMT",
+      "keyVisual": "https://img.etnews.com/news/article/2026/12/03/news-p.v1.20261203.5ad682435c26471bb55ec31430f96f92_P1.png",
+      "activityType": "행사·컨퍼런스",
+      "eventDate": "3일",
+      "location": "미국 라스베이거스",
+      "format": "오프라인 컨퍼런스",
+      "slogan": null,
+      "keyMessage": "LG CNS가 'AWS 리인벤트'에 참가해 AWS와의 협력을 통한 생성형·에이전틱 AI 기반 사업 성과를 공유하고 산업별 AX 사업 확대 방안을 논의했습니다.",
+      "anomaly": {
+        "statisticalSpike": false,
+        "llmNote": "국내 임원 인사 및 데이터센터 수상 소식 위주였던 최근 활동과 달리, 글로벌 대형 컨퍼런스에 직접 참여해 해외 파트너와의 AI 사업 성과를 발표하고 공동 사업 확대를 논의했다는 점이 특이합니다."
+      },
+      "processedAt": "2026-12-04T10:32:15.773Z"
+    },
+    {
+      "id": "e3329c3178e1d4bc",
+      "company": "LG CNS",
+      "category": "IT 서비스",
+      "sourceType": "news",
+      "title": "[CEO열전] ‘6조 클럽’ 연 현신균 LG CNS 사장···‘AI·로봇’으로 새 판 짠다",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1ZeTM4TDJ0T0lreXJ2LXVXanVKMU9jMWVUWW1zR2FadW01S01lc1NkRTB6RVQ2ZmhCU1RQcWdRUGJYbzFpbWJBaHBzdTduREh1WXZldmdnMFJsMnMxT211a0Jlc09GTlBnRWU0?oc=5",
+      "publisher": "CNB뉴스",
+      "pubDate": "Thu, 03 Dec 2026 03:23:44 GMT",
+      "keyVisual": null,
+      "activityType": "언론보도",
+      "eventDate": null,
+      "location": null,
+      "format": "언론보도",
+      "slogan": null,
+      "keyMessage": "현신균 LG CNS 사장이 연 매출 6조 원을 달성한 성과를 바탕으로 AI와 로봇(RX) 사업을 중심으로 신성장 동력을 확보하고 전략적 새 판을 짜고 있다.",
+      "anomaly": {
+        "statisticalSpike": false,
+        "llmNote": null
+      },
+      "processedAt": "2026-12-04T10:32:04.841Z"
+    },
+    {
+      "id": "701b3b4f73ece201",
+      "company": "삼성SDS",
+      "category": "IT 서비스",
+      "sourceType": "news",
+      "title": "엔비디아, 해외 GPU 위치 추적 의무화…네이버·삼성SDS도 영향권?",
+      "link": "https://www.newspim.com/news/view/20261202000683",
+      "publisher": "뉴스핌",
+      "pubDate": "Wed, 02 Dec 2026 23:01:00 GMT",
+      "keyVisual": "https://img.newspim.com/news/2026/12/02/2612021146338390_521_tc.jpg",
+      "activityType": "언론보도",
+      "eventDate": null,
+      "location": null,
+      "format": null,
+      "slogan": null,
+      "keyMessage": "엔비디아가 해외 클라우드 사업자에 GPU 위치 및 운영 정보 수집 소프트웨어 의무화를 추진함에 따라, 정부 AI 인프라 사업을 수행하는 삼성SDS 등 국내 기업의 운영·보안 부담과 소버린 AI 통제권 영향 가능성이 제기되고 있습니다.",
+      "anomaly": {
+        "statisticalSpike": false,
+        "llmNote": "자사의 내부 마케팅이나 경영 활동 발표와 달리 엔비디아의 정책 변화에 따른 외부 규제 리스크 및 AI 인프라 사업에 대한 영향을 다루고 있다는 점이 다릅니다."
+      },
+      "processedAt": "2026-12-04T10:31:33.114Z"
+    },
+    {
+      "id": "39a757991db1ede3",
+      "company": "삼성SDS",
+      "category": "IT 서비스",
+      "sourceType": "news",
+      "title": "[글로벌 이슈K] 아마존·오픈AI, 기업 AX 직접 공략…삼성SDS·LG CNS '경쟁자' 등장 ",
+      "link": "https://www.newspim.com/news/view/20261202000512",
+      "publisher": "뉴스핌",
+      "pubDate": "Wed, 02 Dec 2026 01:57:00 GMT",
+      "keyVisual": "https://img.newspim.com/news/2026/12/02/2612021115383310_838_tc.jpg",
+      "activityType": "언론보도",
+      "eventDate": null,
+      "location": null,
+      "format": null,
+      "slogan": null,
+      "keyMessage": "AWS와 오픈AI 등 글로벌 빅테크의 직접 시스템 구축 진입에 대응하여 삼성SDS는 현장 맞춤형 구축 역량과 자체 플랫폼 패브릭스를 바탕으로 AX 사업 경쟁력을 강화하고 있습니다.",
+      "anomaly": {
+        "statisticalSpike": false,
+        "llmNote": null
+      },
+      "processedAt": "2026-12-04T10:30:37.919Z"
+    },
+    {
+      "id": "ad6a95a653cec2ae",
+      "company": "삼성SDS",
+      "category": "IT 서비스",
+      "sourceType": "news",
+      "title": "[리포트 브리핑]삼성에스디에스, '안정적인 AI DC 사업자' 목표가 300,000원 - 미래에셋증권",
+      "link": "https://www.newspim.com/news/view/20261201001301",
+      "publisher": "뉴스핌",
+      "pubDate": "Tue, 01 Dec 2026 10:43:00 GMT",
+      "keyVisual": "https://img.newspim.com/etc/newspim_sns_logo_201x201_v1.jpg",
+      "activityType": "언론보도",
+      "eventDate": null,
+      "location": null,
+      "format": "증권사 리포트 및 언론보도",
+      "slogan": null,
+      "keyMessage": "삼성SDS는 풍부한 캡티브 수요와 안정적인 AI 데이터센터(DC) 사업자로서 평가받고 있으며, 미국 헬릭스 투자를 발판으로 데이터센터 구축 및 운영 역량을 글로벌 AI 인프라 시장으로 확대하고 있습니다.",
+      "anomaly": {
+        "statisticalSpike": false,
+        "llmNote": null
+      },
+      "processedAt": "2026-12-04T10:31:58.016Z"
+    },
     {
       "id": "9f6783a0be0a91a2",
       "company": "삼성SDS",
