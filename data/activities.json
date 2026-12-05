@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T10:33:26.444Z",
+  "updatedAt": "2026-12-05T08:01:24.734Z",
   "categories": [
     "IT 서비스",
     "디지털 금융"
@@ -94,6 +94,50 @@
   ],
   "activities": [
     {
+      "id": "c8a6bd331defab5d",
+      "company": "LG CNS",
+      "category": "IT 서비스",
+      "sourceType": "news",
+      "title": "[AWS 리인벤트 2026] LG CNS “AI 전환 처음부터 다시 설계” SI 40년 문법을 바꾸는 이유",
+      "link": "https://www.econovill.com/news/articleView.html?idxno",
+      "publisher": "ER 이코노믹리뷰",
+      "pubDate": "Fri, 04 Dec 2026 09:00:00 GMT",
+      "keyVisual": null,
+      "activityType": "행사·컨퍼런스",
+      "eventDate": null,
+      "location": null,
+      "format": null,
+      "slogan": null,
+      "keyMessage": "LG CNS가 AWS 리인벤트 2026에서 기존 40년 SI 사업 방식을 벗어나 AI 전환을 처음부터 다시 설계하겠다는 전략적 비전을 제시했다.",
+      "anomaly": {
+        "statisticalSpike": false,
+        "llmNote": null
+      },
+      "processedAt": "2026-12-05T02:46:09.610Z"
+    },
+    {
+      "id": "5b91b3d1800fbb8e",
+      "company": "SK AX",
+      "category": "IT 서비스",
+      "sourceType": "news",
+      "title": "SK AX도 ‘FDE’ 조직 신설···IT서비스 3사, 현장형 조직 경쟁",
+      "link": "https://www.sisajournal-e.com/news/articleViewAmp.html?idxno",
+      "publisher": "시사저널e",
+      "pubDate": "Fri, 04 Dec 2026 07:38:05 GMT",
+      "keyVisual": null,
+      "activityType": "언론보도",
+      "eventDate": null,
+      "location": null,
+      "format": null,
+      "slogan": null,
+      "keyMessage": "SK AX가 현장 중심의 사업 수행 강화를 위해 'FDE' 조직을 신설하고 IT서비스 업계의 현장형 조직 경쟁에 합류했습니다.",
+      "anomaly": {
+        "statisticalSpike": false,
+        "llmNote": "기존의 AI 교육 및 산학협력 중심 활동과 달리, 현장형 조직(FDE) 신설을 통한 사업 수행 체계 개편 소식을 다루고 있습니다."
+      },
+      "processedAt": "2026-12-05T08:00:05.935Z"
+    },
+    {
       "id": "81e4c613497ef8bb",
       "company": "삼성SDS",
       "category": "IT 서비스",
@@ -114,6 +158,28 @@
         "llmNote": "기존의 주식 소각, 노조 이슈 등 재무·경영 관련 소식들과 달리 AI 시대 SI 서비스의 책임을 다루는 사고 리더십(Thought Leadership) 콘텐츠를 게시했다는 점이 다릅니다."
       },
       "processedAt": "2026-12-04T10:31:23.843Z"
+    },
+    {
+      "id": "da307ffc69c2a02f",
+      "company": "SK AX",
+      "category": "IT 서비스",
+      "sourceType": "news",
+      "title": "SK AX, 제조AI·‘AX FDE’ 전면에…2027년 조직개편",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1TRVBvYjZackZfXzAzallDVHV5ZndxU0JlTEpicURQZEhvQUZva0tqLURyWllNZHB2aUJBUHpaYkdpbDR3SzRpUkN2X2l6RnVKNzhvQlJ4cXJwS0piQkQ0cmNkUUhxbHNfck1Z?oc=5",
+      "publisher": "시사오늘",
+      "pubDate": "Fri, 04 Dec 2026 06:29:51 GMT",
+      "keyVisual": null,
+      "activityType": "기타",
+      "eventDate": null,
+      "location": null,
+      "format": null,
+      "slogan": null,
+      "keyMessage": "SK AX가 제조 AI 및 'AX FDE'를 전면에 내세워 2027년 조직개편을 단행했습니다.",
+      "anomaly": {
+        "statisticalSpike": false,
+        "llmNote": "기존의 산학협력 활동과 달리 제조 AI 및 'AX FDE' 중심의 사업 전략 전환과 조직개편을 다루고 있다는 점에서 차이가 있습니다."
+      },
+      "processedAt": "2026-12-05T08:00:32.117Z"
     },
     {
       "id": "ef6b2ec2469604e0",
@@ -158,6 +224,28 @@
         "llmNote": null
       },
       "processedAt": "2026-12-04T10:33:11.993Z"
+    },
+    {
+      "id": "5be6c17c540b5a68",
+      "company": "LG CNS",
+      "category": "IT 서비스",
+      "sourceType": "news",
+      "title": "숙명여대, 마이크로소프트·LG CNS 현직자 초청 AI 진로 특강",
+      "link": "https://www.etoday.co.kr/news/view/2656909",
+      "publisher": "이투데이",
+      "pubDate": "Fri, 04 Dec 2026 01:35:00 GMT",
+      "keyVisual": "https://img.etoday.co.kr/pto_db/2026/12/20261204103258_2428432_1200_800.jpg",
+      "activityType": "행사·컨퍼런스",
+      "eventDate": "2026-10-29 ~ 2026-12-03",
+      "location": "숙명여자대학교 미래창조관",
+      "format": "오프라인 강연",
+      "slogan": null,
+      "keyMessage": "LG CNS 현직자가 숙명여대 'AI tech 산업 탐색 아카데미'에 강연자로 나서 국내 대기업의 AI 산업 생태계와 직무 환경 변화를 소개했다.",
+      "anomaly": {
+        "statisticalSpike": false,
+        "llmNote": null
+      },
+      "processedAt": "2026-12-05T02:46:30.300Z"
     },
     {
       "id": "631cc5554df051a6",
@@ -292,6 +380,50 @@
       "processedAt": "2026-12-04T10:31:06.513Z"
     },
     {
+      "id": "a1e8ea178d6b4b9f",
+      "company": "LG CNS",
+      "category": "IT 서비스",
+      "sourceType": "news",
+      "title": "\"맨먼스 아닌 산출물로\"…LG CNS·메가존의 파트너 체계 변화 대응 전략은? [AWS 리인벤트 2026]",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5sOXk2cl81STdXVFlqbElKN2lhSVB2V2o4S3I3YnUzNUVYTkczaDdDMkU1RVNiOWExUTRyQkN0WldKZDlUTXFJODRvUDduSy13bnItVHAwb1c3UkZPUHJaejdn?oc=5",
+      "publisher": "디지털데일리",
+      "pubDate": "Fri, 04 Dec 2026 00:38:36 GMT",
+      "keyVisual": null,
+      "activityType": "행사·컨퍼런스",
+      "eventDate": null,
+      "location": null,
+      "format": null,
+      "slogan": null,
+      "keyMessage": "AWS 리인벤트 2026에서 LG CNS와 메가존이 기존 맨먼스(투입 인력) 중심이 아닌 산출물 기반의 파트너 체계 변화에 대한 대응 전략을 논의했다.",
+      "anomaly": {
+        "statisticalSpike": false,
+        "llmNote": null
+      },
+      "processedAt": "2026-12-05T02:46:21.100Z"
+    },
+    {
+      "id": "687aca7a5da086c4",
+      "company": "삼성SDS",
+      "category": "IT 서비스",
+      "sourceType": "news",
+      "title": "[특징주] 삼성에스디에스 주가, 12%대↑... 9거래일 연속 상승세",
+      "link": "https://www.ggilbo.com/news/articleView.html?idxno",
+      "publisher": "금강일보",
+      "pubDate": "Fri, 04 Dec 2026 00:15:19 GMT",
+      "keyVisual": null,
+      "activityType": "언론보도",
+      "eventDate": null,
+      "location": null,
+      "format": "언론 보도",
+      "slogan": null,
+      "keyMessage": "삼성SDS의 주가가 9거래일 연속 상승세를 이어가며 12%대 이상 급등했습니다.",
+      "anomaly": {
+        "statisticalSpike": false,
+        "llmNote": null
+      },
+      "processedAt": "2026-12-05T02:45:40.645Z"
+    },
+    {
       "id": "027bfd6376548528",
       "company": "LG CNS",
       "category": "IT 서비스",
@@ -314,6 +446,72 @@
       "processedAt": "2026-12-04T10:32:25.213Z"
     },
     {
+      "id": "4659793a03752d15",
+      "company": "SK AX",
+      "category": "IT 서비스",
+      "sourceType": "news",
+      "title": "[인사] SK AX",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9xc2V6NUc1QUFWcm1LN2xYUUpVLXZxNnJ2Z2otaHpHZWJaenJnUXV3d0ZramRYTlUxVmpIWnNIRkdIS0NrSVNqQUl6YWRsaW9TenduYTZHN2J4UnVGaTlkQXYxalNfcm9YbTRCdXBzdkLSAXRBVV95cUxQUjItOXJtNV9Wa2pweUlSWUFkSl9nalVqckxYcWloMjloT00yMDBzMjEwXzZITl82d1JfdmFfcy1lUDRGbDN4a3lURHRhZmhJblRZcXJwckhiLXR0NkRkN013T01CeFQxSlpuWVMzbjI0bi1KTg?oc=5",
+      "publisher": "IT조선",
+      "pubDate": "Thu, 03 Dec 2026 09:14:43 GMT",
+      "keyVisual": null,
+      "activityType": "언론보도",
+      "eventDate": null,
+      "location": null,
+      "format": null,
+      "slogan": null,
+      "keyMessage": "SK AX의 인사 소식을 알리는 보도 내용입니다.",
+      "anomaly": {
+        "statisticalSpike": false,
+        "llmNote": "기존의 AI·AX 산학협력 및 사업 활동과 달리 임직원 인사 관련 소식을 전하고 있습니다."
+      },
+      "processedAt": "2026-12-05T08:00:39.569Z"
+    },
+    {
+      "id": "d3cb6499d2e7426f",
+      "company": "SK AX",
+      "category": "IT 서비스",
+      "sourceType": "news",
+      "title": "IT세상을 바꾸는 힘 지디넷코리아",
+      "link": "https://zdnet.co.kr/error/",
+      "publisher": "지디넷코리아",
+      "pubDate": "Thu, 03 Dec 2026 08:20:02 GMT",
+      "keyVisual": "https://zdnet.co.kr/images/default_img.jpg?ver=20220902",
+      "activityType": "기타",
+      "eventDate": null,
+      "location": null,
+      "format": null,
+      "slogan": null,
+      "keyMessage": "기사 본문에 뉴스레터 구독 안내 문구만 포함되어 있어 SK AX의 구체적인 마케팅 활동 내용과 핵심 메시지를 확인할 수 없습니다.",
+      "anomaly": {
+        "statisticalSpike": false,
+        "llmNote": null
+      },
+      "processedAt": "2026-12-05T08:00:14.311Z"
+    },
+    {
+      "id": "02a7c0670d0486de",
+      "company": "SK AX",
+      "category": "IT 서비스",
+      "sourceType": "news",
+      "title": "SK AX, 제조현장 AI 전담조직 신설…로봇·생산시스템 통합 | 연합뉴스",
+      "link": "https://www.yna.co.kr/view/AKR20261203160200017",
+      "publisher": "연합뉴스",
+      "pubDate": "Thu, 03 Dec 2026 07:52:36 GMT",
+      "keyVisual": "https://img7.yna.co.kr/etc/inner/KR/2026/12/03/AKR20261203160200017_01_i_P4.jpg",
+      "activityType": "언론보도",
+      "eventDate": "2026년 12월 03일",
+      "location": null,
+      "format": "보도자료 배포",
+      "slogan": null,
+      "keyMessage": "SK AX가 제조 현장의 인공지능 전환(AX) 지원과 피지컬 AI 사업 강화를 위해 전담 조직 및 고객사 현장 지원(FDE) 조직을 신설하는 조직개편을 단행했다.",
+      "anomaly": {
+        "statisticalSpike": false,
+        "llmNote": null
+      },
+      "processedAt": "2026-12-05T08:00:24.013Z"
+    },
+    {
       "id": "c88660928e1c5fe6",
       "company": "LG CNS",
       "category": "IT 서비스",
@@ -334,6 +532,94 @@
         "llmNote": "국내 임원 인사 및 데이터센터 수상 소식 위주였던 최근 활동과 달리, 글로벌 대형 컨퍼런스에 직접 참여해 해외 파트너와의 AI 사업 성과를 발표하고 공동 사업 확대를 논의했다는 점이 특이합니다."
       },
       "processedAt": "2026-12-04T10:32:15.773Z"
+    },
+    {
+      "id": "dd8fdbc72701c4aa",
+      "company": "SK AX",
+      "category": "IT 서비스",
+      "sourceType": "news",
+      "title": "SK AX, 피지컬 AI 전담 조직 신설…로봇 사업 강화",
+      "link": "https://www.sedaily.com/article/20122333",
+      "publisher": "서울경제",
+      "pubDate": "Thu, 03 Dec 2026 05:41:50 GMT",
+      "keyVisual": "https://wimg.sedaily.com/news/cms/2026/12/03/news-p.v1.20260104.709f2e2935cf4dfeb21c7da4a0af845d_Z1.jpg",
+      "activityType": "언론보도",
+      "eventDate": "2026-12-03",
+      "location": null,
+      "format": "보도자료 배포",
+      "slogan": null,
+      "keyMessage": "SK AX가 피지컬 AI 전담 조직 신설 및 AX FDE 구축 등 2027년 조직개편을 단행하여 그룹 제조 멤버사의 자율형 공장 구축과 AX 가속화를 추진한다.",
+      "anomaly": {
+        "statisticalSpike": false,
+        "llmNote": "기존 산학협력 활동과 달리 피지컬 AI 전담 조직 신설 및 로봇 사업 강화를 위한 대규모 내부 조직개편 내용을 다루고 있습니다."
+      },
+      "processedAt": "2026-12-05T08:01:03.551Z"
+    },
+    {
+      "id": "df746d69284b222f",
+      "company": "SK AX",
+      "category": "IT 서비스",
+      "sourceType": "news",
+      "title": "SK AX, 제조 AI·FDE 전문조직 신설…신임 임원 3명 선임",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5kbGxGQ0o0Y2I0RldHdzRlbkh4akpfUnNsWjFhUWNhbTJfQ1c4bmNkUnNBam03VHB4UjA5dVpmNHB5bllnMTd1V0xaYmljMnRBamFhdjFHbzhzalc2WjNJZU15bTNJZw?oc=5",
+      "publisher": "디일렉",
+      "pubDate": "Thu, 03 Dec 2026 05:39:04 GMT",
+      "keyVisual": null,
+      "activityType": "언론보도",
+      "eventDate": null,
+      "location": null,
+      "format": null,
+      "slogan": null,
+      "keyMessage": "SK AX가 제조 AI와 FDE 전문조직을 신설하고 신임 임원 3명을 선임했습니다.",
+      "anomaly": {
+        "statisticalSpike": false,
+        "llmNote": "기존 산학협력 중심의 활동과 달리 내부 전문조직 신설 및 임원 선임을 통한 기술 역량 강화 소식입니다."
+      },
+      "processedAt": "2026-12-05T08:00:55.415Z"
+    },
+    {
+      "id": "cb40e85472911cb6",
+      "company": "SK AX",
+      "category": "IT 서비스",
+      "sourceType": "news",
+      "title": "[인사] SK AX",
+      "link": "https://www.ebn.co.kr/news/articleView.html?idxno",
+      "publisher": "ebn.co.kr",
+      "pubDate": "Thu, 03 Dec 2026 05:05:38 GMT",
+      "keyVisual": null,
+      "activityType": "언론보도",
+      "eventDate": null,
+      "location": null,
+      "format": null,
+      "slogan": null,
+      "keyMessage": "SK AX의 인사 소식을 알리는 언론보도입니다.",
+      "anomaly": {
+        "statisticalSpike": false,
+        "llmNote": null
+      },
+      "processedAt": "2026-12-05T08:00:46.979Z"
+    },
+    {
+      "id": "08c70a451131fe09",
+      "company": "SK AX",
+      "category": "IT 서비스",
+      "sourceType": "news",
+      "title": "[2027 SK그룹 임원인사·조직개편] SK AX, 피지컬 AI 전담 조직 신설·FDE 신설…AX 경쟁력 강화",
+      "link": "https://www.etnews.com/20261203000275",
+      "publisher": "전자신문",
+      "pubDate": "Thu, 03 Dec 2026 05:00:02 GMT",
+      "keyVisual": "https://img.etnews.com/news/article/2026/12/03/news-p.v1.20261203.ffa2b34516914535afd5df3f476c756b_P1.jpg",
+      "activityType": "언론보도",
+      "eventDate": null,
+      "location": null,
+      "format": "보도자료 배포",
+      "slogan": null,
+      "keyMessage": "SK AX가 피지컬 AI 전담 조직 및 AX FDE 조직을 신설하는 조직개편을 단행하고 고객사의 AI 전환(AX) 지원을 대폭 강화한다.",
+      "anomaly": {
+        "statisticalSpike": false,
+        "llmNote": "기존의 산학협력 중심 활동에서 벗어나 피지컬 AI 및 FDE 조직을 신설하며 고객 현장 중심의 대대적인 AX 조직개편을 단행했다는 점에서 차별화됩니다."
+      },
+      "processedAt": "2026-12-05T08:01:11.209Z"
     },
     {
       "id": "e3329c3178e1d4bc",
@@ -378,6 +664,28 @@
         "llmNote": "자사의 내부 마케팅이나 경영 활동 발표와 달리 엔비디아의 정책 변화에 따른 외부 규제 리스크 및 AI 인프라 사업에 대한 영향을 다루고 있다는 점이 다릅니다."
       },
       "processedAt": "2026-12-04T10:31:33.114Z"
+    },
+    {
+      "id": "c0a6679a3bc74f7a",
+      "company": "LG CNS",
+      "category": "IT 서비스",
+      "sourceType": "news",
+      "title": "LG CNS·서울아산병원, 479억원대 병원 IT 소송 종결…상호 청구 포기",
+      "link": "https://www.ebn.co.kr/news/articleView.html?idxno",
+      "publisher": "www.ebn.co.kr",
+      "pubDate": "Wed, 02 Dec 2026 07:11:48 GMT",
+      "keyVisual": null,
+      "activityType": "언론보도",
+      "eventDate": null,
+      "location": null,
+      "format": null,
+      "slogan": null,
+      "keyMessage": "LG CNS와 서울아산병원이 479억 원 규모의 병원 IT 소송에서 상호 청구를 포기하며 분쟁을 종결했습니다.",
+      "anomaly": {
+        "statisticalSpike": false,
+        "llmNote": "최근 AI·로봇 사업 성과 및 행사 참가 위주의 활동과 달리 고객사와의 대규모 법적 분쟁 종결에 관한 소식입니다."
+      },
+      "processedAt": "2026-12-05T02:46:37.817Z"
     },
     {
       "id": "39a757991db1ede3",
@@ -1940,6 +2248,28 @@
         "llmNote": null
       },
       "processedAt": "2026-11-30T02:27:21.439Z"
+    },
+    {
+      "id": "741ef557b83a928f",
+      "company": "삼성SDS",
+      "category": "IT 서비스",
+      "sourceType": "news",
+      "title": "[2027 삼성 인사] 삼성SDS, AX·클라우드 핵심 인재 발탁…임원 10명 승진",
+      "link": "https://www.etnews.com/20261124000384",
+      "publisher": "전자신문",
+      "pubDate": "Tue, 24 Nov 2026 08:00:00 GMT",
+      "keyVisual": "https://img.etnews.com/news/article/2026/07/08/news-p.v1.20260708.840aa184d04c4a479229cfad3dff5495_P2.png",
+      "activityType": "언론보도",
+      "eventDate": null,
+      "location": null,
+      "format": "보도자료 배포",
+      "slogan": null,
+      "keyMessage": "삼성SDS가 AX(인공지능 전환), 클라우드, 디지털 물류 등 주요 사업 분야에서 성과를 낸 인재 10명을 승진시키는 정기 임원 인사를 단행했다.",
+      "anomaly": {
+        "statisticalSpike": false,
+        "llmNote": null
+      },
+      "processedAt": "2026-12-05T02:45:56.420Z"
     },
     {
       "id": "b610ff5aa6d3fb66",
