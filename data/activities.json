@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T08:01:24.734Z",
+  "updatedAt": "2026-12-06T08:01:17.940Z",
   "categories": [
     "IT 서비스",
     "디지털 금융"
@@ -94,6 +94,116 @@
   ],
   "activities": [
     {
+      "id": "7076d2b6e708060a",
+      "company": "네이버",
+      "category": "IT 서비스",
+      "sourceType": "news",
+      "title": "네이버페이도 내년부터 단말기서 상시 '포인트 적립'…토스와 경쟁",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9KVVdFMnhiN1p3QVpycURMS1ozUktWNUpTMHJBY3g1NTkwUDdCbjluOEVDMTIzSmVkYl91cWh0N1RGTVdnaEpqTGxDQmdqdw?oc=5",
+      "publisher": "전자신문",
+      "pubDate": "Sun, 06 Dec 2026 01:00:00 GMT",
+      "keyVisual": null,
+      "activityType": "신제품·서비스 출시",
+      "eventDate": "내년",
+      "location": null,
+      "format": null,
+      "slogan": null,
+      "keyMessage": "네이버페이가 내년부터 오프라인 단말기에서 상시 포인트 적립 서비스를 제공하며 토스와의 오프라인 결제 시장 경쟁을 강화합니다.",
+      "anomaly": {
+        "statisticalSpike": false,
+        "llmNote": null
+      },
+      "processedAt": "2026-12-06T02:04:16.175Z"
+    },
+    {
+      "id": "6ae5d257539c789a",
+      "company": "네이버",
+      "category": "IT 서비스",
+      "sourceType": "news",
+      "title": "네이버, AI탭에도 광고 넣는다…AI 수익화 박차",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9CNTdMUnlHdGVha0tyNllXNU95Vm4zSTJkV1VwbDFWcnoyZFBNdm4zS2kza0FJaHJMWEptVG8yYlNnSm5Cc1dyZmp2YU5GUQ?oc=5",
+      "publisher": "전자신문",
+      "pubDate": "Sat, 05 Dec 2026 08:09:30 GMT",
+      "keyVisual": null,
+      "activityType": "신제품·서비스 출시",
+      "eventDate": null,
+      "location": null,
+      "format": null,
+      "slogan": null,
+      "keyMessage": "네이버가 AI 서비스 수익화를 본격화하기 위해 AI 탭 영역에 광고 상품을 도입합니다.",
+      "anomaly": {
+        "statisticalSpike": false,
+        "llmNote": null
+      },
+      "processedAt": "2026-12-06T08:00:23.754Z"
+    },
+    {
+      "id": "d4f90e2cad807c5c",
+      "company": "네이버",
+      "category": "IT 서비스",
+      "sourceType": "news",
+      "title": "네이버페이, '페이스사인' 결제 혜택 확대…오프라인 시장 공략 | 아주경제",
+      "link": "https://www.ajunews.com/view/20261204154324979",
+      "publisher": "아주경제",
+      "pubDate": "Sat, 05 Dec 2026 01:00:00 GMT",
+      "keyVisual": "https://image.ajunews.com/content/image/2026/12/04/20261204154542919289.png",
+      "activityType": "기타",
+      "eventDate": null,
+      "location": null,
+      "format": "오프라인 결제 프로모션",
+      "slogan": null,
+      "keyMessage": "네이버페이가 안면인식 기술 기반 결제 서비스인 '페이스사인'의 이용 혜택을 확대하는 총 6000만원 규모의 포인트 프로모션을 진행하며 오프라인 결제 시장 공략을 강화한다.",
+      "anomaly": {
+        "statisticalSpike": false,
+        "llmNote": "기존의 예약 기획전이나 제휴 대출 상품 출시와 달리 안면인식(바이오인증) 기술 기반의 오프라인 결제 서비스 저변 확대를 위한 대규모 프로모션을 전개한다는 점에서 차별화됩니다."
+      },
+      "processedAt": "2026-12-06T08:01:00.433Z"
+    },
+    {
+      "id": "f9f1fd31f54ed44a",
+      "company": "네이버",
+      "category": "IT 서비스",
+      "sourceType": "news",
+      "title": "쿠팡 '물류망'·네이버 '멤버십'·카카오 '카톡'...이커머스 3사 3색 고객 쟁탈전 가속",
+      "link": "https://www.thebigdata.co.kr/view.php?ud",
+      "publisher": "빅데이터뉴스",
+      "pubDate": "Sat, 05 Dec 2026 00:00:00 GMT",
+      "keyVisual": null,
+      "activityType": "언론보도",
+      "eventDate": null,
+      "location": null,
+      "format": null,
+      "slogan": null,
+      "keyMessage": "네이버가 멤버십 혜택을 강점으로 내세워 쿠팡, 카카오 등 주요 이커머스 경쟁사들과 본격적인 고객 확보 경쟁을 펼치고 있습니다.",
+      "anomaly": {
+        "statisticalSpike": false,
+        "llmNote": null
+      },
+      "processedAt": "2026-12-06T08:01:06.158Z"
+    },
+    {
+      "id": "4f53a572f77d50c7",
+      "company": "네이버",
+      "category": "IT 서비스",
+      "sourceType": "news",
+      "title": "뉴나, 회전형 카시트 ‘프루 에어’ 출시 기념 네이버 쇼핑 라이브 진행",
+      "link": "https://sports.khan.co.kr/article/202612050804003",
+      "publisher": "스포츠경향",
+      "pubDate": "Fri, 04 Dec 2026 23:04:00 GMT",
+      "keyVisual": "https://images.khan.co.kr/article/2026/12/05/news-p.v1.20261205.e2d96848c0a641499576a08ca32d49fe_P1.jpg",
+      "activityType": "행사·컨퍼런스",
+      "eventDate": "12월 8일",
+      "location": null,
+      "format": "온라인 쇼핑 라이브 방송",
+      "slogan": "모두의 바람을 담아낸 완성작",
+      "keyMessage": "유아용품 브랜드 뉴나가 신생아 회전형 카시트 '프루 에어' 출시를 기념하여 12월 8일 네이버 쇼핑 라이브를 통해 특별 방송과 풍성한 혜택 이벤트를 진행한다.",
+      "anomaly": {
+        "statisticalSpike": false,
+        "llmNote": "네이버의 최근 주요 활동인 AI 전략이나 서비스 연동 발표와 달리 외부 브랜드의 네이버 쇼핑라이브 진행을 다룬 보도이다."
+      },
+      "processedAt": "2026-12-06T08:00:35.024Z"
+    },
+    {
       "id": "c8a6bd331defab5d",
       "company": "LG CNS",
       "category": "IT 서비스",
@@ -116,6 +226,50 @@
       "processedAt": "2026-12-05T02:46:09.610Z"
     },
     {
+      "id": "f22f82363362f352",
+      "company": "LG CNS",
+      "category": "IT 서비스",
+      "sourceType": "news",
+      "title": "[AWS 리인벤트 2026] 파트너들 “사람 수 대신 성과로 계약하는 시대 온다”",
+      "link": "https://www.econovill.com/news/articleView.html?idxno",
+      "publisher": "ER 이코노믹리뷰",
+      "pubDate": "Fri, 04 Dec 2026 08:35:00 GMT",
+      "keyVisual": null,
+      "activityType": "언론보도",
+      "eventDate": null,
+      "location": null,
+      "format": null,
+      "slogan": null,
+      "keyMessage": "AWS 리인벤트 2026에서 기존 투입 인력 수 중심이 아닌 성과와 산출물 기반으로 계약 방식을 전환하는 파트너 체계의 변화가 논의되었다.",
+      "anomaly": {
+        "statisticalSpike": false,
+        "llmNote": null
+      },
+      "processedAt": "2026-12-06T02:03:15.610Z"
+    },
+    {
+      "id": "f7493662109e2679",
+      "company": "네이버",
+      "category": "IT 서비스",
+      "sourceType": "news",
+      "title": "토스 vs 네이버, 얼굴결제 이어 뉴스도 '격돌'",
+      "link": "https://www.hankyung.com/article/2026120405261",
+      "publisher": "한국경제",
+      "pubDate": "Fri, 04 Dec 2026 08:29:47 GMT",
+      "keyVisual": "https://img.hankyung.com/photo/202612/AA.46641443.1.jpg",
+      "activityType": "언론보도",
+      "eventDate": null,
+      "location": null,
+      "format": null,
+      "slogan": null,
+      "keyMessage": "토스가 뉴스, 결제, 커머스 시장으로 사업을 확장하며 도전하자 네이버는 안면인식 결제 적용처 확대 및 물류 자회사 설립 등으로 맞대응하며 경쟁 구도를 형성하고 있습니다.",
+      "anomaly": {
+        "statisticalSpike": false,
+        "llmNote": "자사의 신규 서비스나 프로모션 발표 위주였던 최근 활동들과 달리 경쟁사 토스와의 시장 주도권 경쟁 구도를 집중적으로 다룬 언론보도입니다."
+      },
+      "processedAt": "2026-12-06T08:00:06.574Z"
+    },
+    {
       "id": "5b91b3d1800fbb8e",
       "company": "SK AX",
       "category": "IT 서비스",
@@ -132,7 +286,7 @@
       "slogan": null,
       "keyMessage": "SK AX가 현장 중심의 사업 수행 강화를 위해 'FDE' 조직을 신설하고 IT서비스 업계의 현장형 조직 경쟁에 합류했습니다.",
       "anomaly": {
-        "statisticalSpike": false,
+        "statisticalSpike": true,
         "llmNote": "기존의 AI 교육 및 산학협력 중심 활동과 달리, 현장형 조직(FDE) 신설을 통한 사업 수행 체계 개편 소식을 다루고 있습니다."
       },
       "processedAt": "2026-12-05T08:00:05.935Z"
@@ -176,7 +330,7 @@
       "slogan": null,
       "keyMessage": "SK AX가 제조 AI 및 'AX FDE'를 전면에 내세워 2027년 조직개편을 단행했습니다.",
       "anomaly": {
-        "statisticalSpike": false,
+        "statisticalSpike": true,
         "llmNote": "기존의 산학협력 활동과 달리 제조 AI 및 'AX FDE' 중심의 사업 전략 전환과 조직개편을 다루고 있다는 점에서 차이가 있습니다."
       },
       "processedAt": "2026-12-05T08:00:32.117Z"
@@ -462,10 +616,32 @@
       "slogan": null,
       "keyMessage": "SK AX의 인사 소식을 알리는 보도 내용입니다.",
       "anomaly": {
-        "statisticalSpike": false,
+        "statisticalSpike": true,
         "llmNote": "기존의 AI·AX 산학협력 및 사업 활동과 달리 임직원 인사 관련 소식을 전하고 있습니다."
       },
       "processedAt": "2026-12-05T08:00:39.569Z"
+    },
+    {
+      "id": "3ae901dfc9e42adb",
+      "company": "LG CNS",
+      "category": "IT 서비스",
+      "sourceType": "news",
+      "title": "LG CNS, AWS와 AI 협력 확대…산업별 AX 사업 강화",
+      "link": "https://www.opinionnews.co.kr/news/articleView.html?idxno",
+      "publisher": "오피니언뉴스",
+      "pubDate": "Thu, 03 Dec 2026 08:21:30 GMT",
+      "keyVisual": null,
+      "activityType": "파트너십·제휴",
+      "eventDate": null,
+      "location": null,
+      "format": null,
+      "slogan": null,
+      "keyMessage": "LG CNS가 AWS와의 AI 기술 협력을 확대하여 산업별 AI 전환(AX) 사업 강화를 추진한다.",
+      "anomaly": {
+        "statisticalSpike": false,
+        "llmNote": null
+      },
+      "processedAt": "2026-12-06T02:03:41.730Z"
     },
     {
       "id": "d3cb6499d2e7426f",
@@ -484,10 +660,54 @@
       "slogan": null,
       "keyMessage": "기사 본문에 뉴스레터 구독 안내 문구만 포함되어 있어 SK AX의 구체적인 마케팅 활동 내용과 핵심 메시지를 확인할 수 없습니다.",
       "anomaly": {
-        "statisticalSpike": false,
+        "statisticalSpike": true,
         "llmNote": null
       },
       "processedAt": "2026-12-05T08:00:14.311Z"
+    },
+    {
+      "id": "cb4dded9d2030164",
+      "company": "LG CNS",
+      "category": "IT 서비스",
+      "sourceType": "news",
+      "title": "LG CNS, 美 'AWS 리인벤트'서 AX 성과 공개&hellip;내년 추진전략 논의",
+      "link": "https://m.ddaily.co.kr/page/view/2026120316453751334",
+      "publisher": "디지털데일리",
+      "pubDate": "Thu, 03 Dec 2026 08:11:36 GMT",
+      "keyVisual": "/photos/2026/12/03/2026120307514523401_l.jpg",
+      "activityType": "행사·컨퍼런스",
+      "eventDate": "2026년 11월 30일~12월 4일",
+      "location": "미국 라스베이거스",
+      "format": "오프라인 컨퍼런스 및 기자간담회",
+      "slogan": null,
+      "keyMessage": "LG CNS가 미국 'AWS 리인벤트 2026'에 참가해 생성형 AI 및 에이전틱 AI 사업 성과를 소개하고, AWS와의 협력을 AI 전반으로 확대하는 내년도 전략을 발표했다.",
+      "anomaly": {
+        "statisticalSpike": false,
+        "llmNote": null
+      },
+      "processedAt": "2026-12-06T02:03:23.941Z"
+    },
+    {
+      "id": "1c9a3de6e2aa3b8b",
+      "company": "SK AX",
+      "category": "IT 서비스",
+      "sourceType": "news",
+      "title": "SK AX, 제조 AI 전담조직 신설…고객사 현장에 AI 엔지니어 투입",
+      "link": "https://news.bizwatch.co.kr/article/mobile/2026/12/03/0031",
+      "publisher": "비즈워치",
+      "pubDate": "Thu, 03 Dec 2026 08:06:03 GMT",
+      "keyVisual": "https://cdn.bizwatch.co.kr/news/photo/2025/05/13/8aa0554afe9111db722b429a849403e9.jpg",
+      "activityType": "언론보도",
+      "eventDate": null,
+      "location": null,
+      "format": "보도자료 배포",
+      "slogan": null,
+      "keyMessage": "SK AX는 제조 AI 전담조직과 현장 맞춤형 엔지니어 조직인 'AX FDE'를 신설하여 고객사의 인공지능 전환(AX) 성과를 신속히 확산하는 조직개편을 단행했습니다.",
+      "anomaly": {
+        "statisticalSpike": true,
+        "llmNote": null
+      },
+      "processedAt": "2026-12-06T02:03:48.076Z"
     },
     {
       "id": "02a7c0670d0486de",
@@ -506,10 +726,32 @@
       "slogan": null,
       "keyMessage": "SK AX가 제조 현장의 인공지능 전환(AX) 지원과 피지컬 AI 사업 강화를 위해 전담 조직 및 고객사 현장 지원(FDE) 조직을 신설하는 조직개편을 단행했다.",
       "anomaly": {
-        "statisticalSpike": false,
+        "statisticalSpike": true,
         "llmNote": null
       },
       "processedAt": "2026-12-05T08:00:24.013Z"
+    },
+    {
+      "id": "42c4c2086f8f7c1c",
+      "company": "LG CNS",
+      "category": "IT 서비스",
+      "sourceType": "news",
+      "title": "뉴스토마토 :: 대한민국 대표 경제전문 멀티미디어 뉴스통신 채널",
+      "link": "https://www.newstomato.com/default.aspx",
+      "publisher": "뉴스토마토",
+      "pubDate": "Thu, 03 Dec 2026 07:30:27 GMT",
+      "keyVisual": "/images/logo.png",
+      "activityType": "기타",
+      "eventDate": null,
+      "location": null,
+      "format": null,
+      "slogan": null,
+      "keyMessage": "제공된 뉴스 본문에 LG CNS의 마케팅 활동이나 관련 소식이 포함되어 있지 않아 정보를 확인할 수 없습니다.",
+      "anomaly": {
+        "statisticalSpike": false,
+        "llmNote": null
+      },
+      "processedAt": "2026-12-06T02:03:06.701Z"
     },
     {
       "id": "c88660928e1c5fe6",
@@ -534,6 +776,72 @@
       "processedAt": "2026-12-04T10:32:15.773Z"
     },
     {
+      "id": "09ceea472b49061b",
+      "company": "SK AX",
+      "category": "IT 서비스",
+      "sourceType": "news",
+      "title": "SK AX, 2027년 조직개편 단행…제조현장 AX 전담 조직 신설",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE13ZVJmQVBPdkxFNW5TSXptZWdYNnVIeWdYMGRIRWtPYnlaYkpmY05Gd3VOZXMzY0RJdmdjSlg1c2lhcTE3SUVobGxuQWd3U2lWYVVLS2VYY2hxNG9qRTYydE5MNHY?oc=5",
+      "publisher": "매일일보",
+      "pubDate": "Thu, 03 Dec 2026 06:54:09 GMT",
+      "keyVisual": null,
+      "activityType": "언론보도",
+      "eventDate": null,
+      "location": null,
+      "format": null,
+      "slogan": null,
+      "keyMessage": "SK AX가 제조 현장의 인공지능 전환(AX)을 전담하는 조직을 신설하는 2027년 조직개편을 단행했습니다.",
+      "anomaly": {
+        "statisticalSpike": true,
+        "llmNote": null
+      },
+      "processedAt": "2026-12-06T02:03:59.316Z"
+    },
+    {
+      "id": "192abe128b7f21d4",
+      "company": "LG CNS",
+      "category": "IT 서비스",
+      "sourceType": "news",
+      "title": "LG CNS, ‘AWS 리인벤트 2026’서 에이전틱 AI 사업 성과 대방출",
+      "link": "https://www.econovill.com/news/articleView.html?idxno",
+      "publisher": "ER 이코노믹리뷰",
+      "pubDate": "Thu, 03 Dec 2026 06:41:52 GMT",
+      "keyVisual": null,
+      "activityType": "행사·컨퍼런스",
+      "eventDate": null,
+      "location": null,
+      "format": null,
+      "slogan": null,
+      "keyMessage": "LG CNS가 'AWS 리인벤트 2026'에서 에이전틱 AI 사업 성과를 대대적으로 공개했다.",
+      "anomaly": {
+        "statisticalSpike": false,
+        "llmNote": null
+      },
+      "processedAt": "2026-12-06T02:03:33.180Z"
+    },
+    {
+      "id": "2b3eab18699b00f6",
+      "company": "삼성SDS",
+      "category": "IT 서비스",
+      "sourceType": "news",
+      "title": "공공 AX 시장 노리는 삼성SDS, 특화 모델까지 눈 넓히는 까닭",
+      "link": "https://v.daum.net/v/pH3Y7Kd809",
+      "publisher": "Daum",
+      "pubDate": "Thu, 03 Dec 2026 06:32:55 GMT",
+      "keyVisual": "https://img1.daumcdn.net/thumb/S800x400/?fname=https://t1.daumcdn.net/news/202612/03/bloter/20261203153255421gmuf.png",
+      "activityType": "기타",
+      "eventDate": null,
+      "location": null,
+      "format": null,
+      "slogan": null,
+      "keyMessage": "공공 AX 시장 노리는 삼성SDS, 특화 모델까지 눈 넓히는 까닭",
+      "anomaly": {
+        "statisticalSpike": false,
+        "llmNote": null
+      },
+      "processedAt": "2026-12-06T02:02:54.889Z"
+    },
+    {
       "id": "dd8fdbc72701c4aa",
       "company": "SK AX",
       "category": "IT 서비스",
@@ -550,7 +858,7 @@
       "slogan": null,
       "keyMessage": "SK AX가 피지컬 AI 전담 조직 신설 및 AX FDE 구축 등 2027년 조직개편을 단행하여 그룹 제조 멤버사의 자율형 공장 구축과 AX 가속화를 추진한다.",
       "anomaly": {
-        "statisticalSpike": false,
+        "statisticalSpike": true,
         "llmNote": "기존 산학협력 활동과 달리 피지컬 AI 전담 조직 신설 및 로봇 사업 강화를 위한 대규모 내부 조직개편 내용을 다루고 있습니다."
       },
       "processedAt": "2026-12-05T08:01:03.551Z"
@@ -572,7 +880,7 @@
       "slogan": null,
       "keyMessage": "SK AX가 제조 AI와 FDE 전문조직을 신설하고 신임 임원 3명을 선임했습니다.",
       "anomaly": {
-        "statisticalSpike": false,
+        "statisticalSpike": true,
         "llmNote": "기존 산학협력 중심의 활동과 달리 내부 전문조직 신설 및 임원 선임을 통한 기술 역량 강화 소식입니다."
       },
       "processedAt": "2026-12-05T08:00:55.415Z"
@@ -594,7 +902,7 @@
       "slogan": null,
       "keyMessage": "SK AX의 인사 소식을 알리는 언론보도입니다.",
       "anomaly": {
-        "statisticalSpike": false,
+        "statisticalSpike": true,
         "llmNote": null
       },
       "processedAt": "2026-12-05T08:00:46.979Z"
@@ -616,7 +924,7 @@
       "slogan": null,
       "keyMessage": "SK AX가 피지컬 AI 전담 조직 및 AX FDE 조직을 신설하는 조직개편을 단행하고 고객사의 AI 전환(AX) 지원을 대폭 강화한다.",
       "anomaly": {
-        "statisticalSpike": false,
+        "statisticalSpike": true,
         "llmNote": "기존의 산학협력 중심 활동에서 벗어나 피지컬 AI 및 FDE 조직을 신설하며 고객 현장 중심의 대대적인 AX 조직개편을 단행했다는 점에서 차별화됩니다."
       },
       "processedAt": "2026-12-05T08:01:11.209Z"
@@ -2270,6 +2578,50 @@
         "llmNote": null
       },
       "processedAt": "2026-12-05T02:45:56.420Z"
+    },
+    {
+      "id": "a9059a7b83f8a4f4",
+      "company": "삼성SDS",
+      "category": "IT 서비스",
+      "sourceType": "news",
+      "title": "삼성SDS, AX·AI 사업 확대 방점···문관휘·이제나 부사장 발탁",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE10ZU4tSWhueW9vVEEyVTc4MGp0czFzY2xmajMyQlJVdl93cjhtMlpnOXdMSTRNSzVraGRWa045a3BNUmVTT3V2OHRRTkhEd1lHc2RhV28zTFVGTkZDaGFzRHluRm10QWllTFE?oc=5",
+      "publisher": "뉴스웨이",
+      "pubDate": "Tue, 24 Nov 2026 08:00:00 GMT",
+      "keyVisual": null,
+      "activityType": "언론보도",
+      "eventDate": null,
+      "location": null,
+      "format": null,
+      "slogan": null,
+      "keyMessage": "삼성SDS가 AX 및 AI 사업 확대를 위해 문관휘, 이제나 부사장을 발탁하는 인사를 단행했습니다.",
+      "anomaly": {
+        "statisticalSpike": false,
+        "llmNote": null
+      },
+      "processedAt": "2026-12-06T02:02:21.018Z"
+    },
+    {
+      "id": "d9c2750320eb9ebb",
+      "company": "삼성SDS",
+      "category": "IT 서비스",
+      "sourceType": "news",
+      "title": "삼성SDS 부사장 4명·상무 6명 승진, AX·클라우드 포함 신사업 부문 강화",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1EUlpHM3dpY2Z6NzVQc01lbjZIeVBfS2FSSHU1UWZWNXVmWTFkejFneVc2bGgzX2xEVG1QTjNObS1DekoyRVhIZE5ZdW9nUHk4VzBuQy1ZYnlmdlEydl9uaG4tR2gwVlc5NkhFS2ZkMHR0Z1E?oc=5",
+      "publisher": "비즈니스포스트",
+      "pubDate": "Tue, 24 Nov 2026 08:00:00 GMT",
+      "keyVisual": null,
+      "activityType": "언론보도",
+      "eventDate": null,
+      "location": null,
+      "format": "보도자료 배포",
+      "slogan": null,
+      "keyMessage": "삼성SDS가 부사장 4명과 상무 6명 승진 인사를 실시하여 AX 및 클라우드 등 신사업 부문의 역량을 강화했습니다.",
+      "anomaly": {
+        "statisticalSpike": false,
+        "llmNote": null
+      },
+      "processedAt": "2026-12-06T02:03:00.238Z"
     },
     {
       "id": "b610ff5aa6d3fb66",
