@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T08:01:17.940Z",
+  "updatedAt": "2026-12-07T08:00:23.335Z",
   "categories": [
     "IT 서비스",
     "디지털 금융"
@@ -93,6 +93,314 @@
     "기타"
   ],
   "activities": [
+    {
+      "id": "f256ffac85baef85",
+      "company": "삼성SDS",
+      "category": "IT 서비스",
+      "sourceType": "news",
+      "title": "삼성SDS 주가 장중 14%대 올라, '암호체계 교체' 기대감에 LGCNS도 8%대 강세",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBMMFlaSU5td0JtOUhSUnBMWUxSSHVFZ2pQQms5aTE2WjYydldQZ1dXOTgxOWt3dHZuVVVXVzg5VXctQWh2OXVLcDduNG9fMDdsUjZ4SnZ1ckR1NnBRUEUzY1l6LUdjekExb28wOVUwYThuTnM?oc=5",
+      "publisher": "비즈니스포스트",
+      "pubDate": "Mon, 07 Dec 2026 02:00:29 GMT",
+      "keyVisual": null,
+      "activityType": "언론보도",
+      "eventDate": null,
+      "location": null,
+      "format": null,
+      "slogan": null,
+      "keyMessage": "삼성SDS 주가가 암호체계 교체에 대한 기대감으로 장중 14%대 강세를 나타냈습니다.",
+      "anomaly": {
+        "statisticalSpike": false,
+        "llmNote": "기존의 AI 인프라 투자 및 주주환원 관련 이슈와 달리 '암호체계 교체' 기대감이 주가 상승의 주요 요인으로 부각되었습니다."
+      },
+      "processedAt": "2026-12-07T02:14:12.560Z"
+    },
+    {
+      "id": "a376d738ed69ca58",
+      "company": "삼성SDS",
+      "category": "IT 서비스",
+      "sourceType": "news",
+      "title": "삼성SDS, AI 데이터센터 신사업 가시화 기대…목표가 30만원↑-삼성 By 인포스탁데일리",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE90S1FCTl9yRG9xRDJsMFNPYTF3aEdtWjl4a1dJREcxQ1ZWSDgwVnVxWFRWVlFrSnlYU0Z4el9UMV9uWHNiTDdoU3ZRZjR5NmhYVGgyekNUeEVwZm1SV1ZDY1pWajF3T1N3eWpZdFFQUm0?oc=5",
+      "publisher": "Investing.com 한국어",
+      "pubDate": "Mon, 07 Dec 2026 01:55:00 GMT",
+      "keyVisual": null,
+      "activityType": "언론보도",
+      "eventDate": null,
+      "location": null,
+      "format": null,
+      "slogan": null,
+      "keyMessage": "삼성SDS의 AI 데이터센터 신사업 가시화에 대한 기대감으로 목표주가가 30만원으로 상향 조정되었습니다.",
+      "anomaly": {
+        "statisticalSpike": false,
+        "llmNote": null
+      },
+      "processedAt": "2026-12-07T02:14:19.216Z"
+    },
+    {
+      "id": "4bba39ef4e8224a7",
+      "company": "삼성SDS",
+      "category": "IT 서비스",
+      "sourceType": "news",
+      "title": "AI 보안 위협에 IT 투자 확대 기대…삼성SDS 11%↑[핫종목]",
+      "link": "https://www.news1.kr/finance/market-exr/6378083",
+      "publisher": "뉴스1",
+      "pubDate": "Mon, 07 Dec 2026 01:34:09 GMT",
+      "keyVisual": "https://i3n.news1.kr/system/photos/2026/12/7/8250192/high.jpg",
+      "activityType": "언론보도",
+      "eventDate": null,
+      "location": null,
+      "format": null,
+      "slogan": null,
+      "keyMessage": "AI 보안 위협에 따른 IT 투자 확대 기대감으로 삼성SDS의 주가가 11% 상승했다.",
+      "anomaly": {
+        "statisticalSpike": false,
+        "llmNote": null
+      },
+      "processedAt": "2026-12-07T02:14:41.373Z"
+    },
+    {
+      "id": "dd6e4c12275d74be",
+      "company": "삼성SDS",
+      "category": "IT 서비스",
+      "sourceType": "news",
+      "title": "[특징주] “암호체계 무력화되면 PQC 수혜 기대” 평가에...삼성SDS·LG CNS 급등 ",
+      "link": "https://biz.chosun.com/stock/stock_general/2026/12/07/PTE2SVX6NNBMZAS36XGZRUV7N4/",
+      "publisher": "Chosunbiz",
+      "pubDate": "Mon, 07 Dec 2026 01:03:00 GMT",
+      "keyVisual": "https://biz.chosun.com/resizer/v2/GAYGGNBRG5QTKOBZGZSWCNRWHE.jpg?auth=74955c01c80635eb08f4d6a7c49de1e29dab239e98681a6a8934bfaad3d69248&width=1200&height=630&smart=true",
+      "activityType": "언론보도",
+      "eventDate": "2026-12-07",
+      "location": null,
+      "format": null,
+      "slogan": null,
+      "keyMessage": "AI 암호체계 무력화 우려에 따른 양자내성암호(PQC) 전환 수혜 기대감으로 삼성SDS 주가가 급등했으며, 오픈AI·구글·앤트로픽 등 글로벌 프런티어 AI 기업들과의 사이버 보안 협력 성과가 조명받았습니다.",
+      "anomaly": {
+        "statisticalSpike": false,
+        "llmNote": "기존 AI 인프라 및 자사주 소각 중심의 호재와 달리 글로벌 프런티어 AI 기업들과의 사이버 보안 및 양자내성암호(PQC) 협업이 핵심 수혜 요인으로 언급된 점이 특이합니다."
+      },
+      "processedAt": "2026-12-07T02:15:25.736Z"
+    },
+    {
+      "id": "dd6e4c12275d74be",
+      "company": "LG CNS",
+      "category": "IT 서비스",
+      "sourceType": "news",
+      "title": "[특징주] “암호체계 무력화되면 PQC 수혜 기대” 평가에...삼성SDS·LG CNS 급등 ",
+      "link": "https://biz.chosun.com/stock/stock_general/2026/12/07/PTE2SVX6NNBMZAS36XGZRUV7N4/",
+      "publisher": "Chosunbiz",
+      "pubDate": "Mon, 07 Dec 2026 01:03:00 GMT",
+      "keyVisual": "https://biz.chosun.com/resizer/v2/GAYGGNBRG5QTKOBZGZSWCNRWHE.jpg?auth=74955c01c80635eb08f4d6a7c49de1e29dab239e98681a6a8934bfaad3d69248&width=1200&height=630&smart=true",
+      "activityType": "언론보도",
+      "eventDate": "2026-12-07",
+      "location": null,
+      "format": null,
+      "slogan": null,
+      "keyMessage": "양자내성암호(PQC) 전환 가속화 우려 속에서 LG CNS가 네이버클라우드 컨소시엄 참여를 통한 사이버 보안 특화 AI 파운데이션 모델 개발 사업 수혜주로 언급되었다.",
+      "anomaly": {
+        "statisticalSpike": false,
+        "llmNote": null
+      },
+      "processedAt": "2026-12-07T02:16:15.678Z"
+    },
+    {
+      "id": "2f346a32557484f1",
+      "company": "삼성SDS",
+      "category": "IT 서비스",
+      "sourceType": "news",
+      "title": "마켓in",
+      "link": "https://marketin.edaily.co.kr/",
+      "publisher": "마켓인",
+      "pubDate": "Mon, 07 Dec 2026 00:47:10 GMT",
+      "keyVisual": "https://marketin.edaily.co.kr/_next/static/media/marketin02_thumb_400x226.c6833b9d.png",
+      "activityType": "기타",
+      "eventDate": null,
+      "location": null,
+      "format": null,
+      "slogan": null,
+      "keyMessage": "제35회 및 제37회 SRE 설문조사 결과에 따른 기업 신용등급 및 M&A 관련 마켓 정보를 다루고 있으며 삼성SDS의 직접적인 마케팅 활동은 언급되지 않았습니다.",
+      "anomaly": {
+        "statisticalSpike": false,
+        "llmNote": null
+      },
+      "processedAt": "2026-12-07T02:15:33.575Z"
+    },
+    {
+      "id": "2f346a32557484f1",
+      "company": "LG CNS",
+      "category": "IT 서비스",
+      "sourceType": "news",
+      "title": "마켓in",
+      "link": "https://marketin.edaily.co.kr/",
+      "publisher": "마켓인",
+      "pubDate": "Mon, 07 Dec 2026 00:47:10 GMT",
+      "keyVisual": "https://marketin.edaily.co.kr/_next/static/media/marketin02_thumb_400x226.c6833b9d.png",
+      "activityType": "기타",
+      "eventDate": null,
+      "location": null,
+      "format": null,
+      "slogan": null,
+      "keyMessage": "제시된 본문에 LG CNS의 마케팅이나 사업 활동에 관한 정보가 포함되어 있지 않으며, 신용등급 및 M&A 관련 동향만을 다루고 있습니다.",
+      "anomaly": {
+        "statisticalSpike": false,
+        "llmNote": "기존의 AI 전략 발표나 IT 서비스 사업 활동 내용과 달리 본문에 LG CNS와 관련된 내용이 전혀 언급되지 않은 점이 특이합니다."
+      },
+      "processedAt": "2026-12-07T02:15:57.570Z"
+    },
+    {
+      "id": "10ba296f53d2354f",
+      "company": "삼성SDS",
+      "category": "IT 서비스",
+      "sourceType": "news",
+      "title": "[특징주] AI 보안 투자 확대 기대에 삼성SDS 9%대 상승",
+      "link": "https://www.etoday.co.kr/news/view/2657563",
+      "publisher": "이투데이",
+      "pubDate": "Mon, 07 Dec 2026 00:45:00 GMT",
+      "keyVisual": "https://img.etoday.co.kr/pto_db/2026/12/20261204093617_2428369_600_400.jpg",
+      "activityType": "언론보도",
+      "eventDate": "2026-12-07",
+      "location": null,
+      "format": null,
+      "slogan": null,
+      "keyMessage": "AI발 사이버 보안 우려 확산과 양자내성암호(PQC) 전환 가속화에 따른 IT 투자 확대 기대감으로 삼성SDS 주가가 9%대 상승했다.",
+      "anomaly": {
+        "statisticalSpike": false,
+        "llmNote": "기존 AI 인프라 투자 및 주주환원 중심 활동과 달리 글로벌 프론티어 AI 기업들과의 사이버 보안 협력 및 양자내성암호(PQC) 솔루션 수혜가 부각되었다."
+      },
+      "processedAt": "2026-12-07T02:14:47.076Z"
+    },
+    {
+      "id": "b709b46d60b7e50e",
+      "company": "삼성SDS",
+      "category": "IT 서비스",
+      "sourceType": "news",
+      "title": "美 빅테크 \"양자내성암호 도입해야\"… 삼성SDS, 9%대 ↑ - 머니투데이",
+      "link": "https://www.mt.co.kr/stock/2026/12/07/2026120709085311452",
+      "publisher": "머니투데이",
+      "pubDate": "Mon, 07 Dec 2026 00:26:05 GMT",
+      "keyVisual": "https://thumb.mt.co.kr/cdn-cgi/image/w=1200,h=628,fit=cover,bg=white,f=auto,quality=high,sharpen=2,g=face/21/2026/12/2026120709085311452_1.jpg",
+      "activityType": "언론보도",
+      "eventDate": null,
+      "location": null,
+      "format": null,
+      "slogan": null,
+      "keyMessage": "미국 빅테크 기업들의 양자내성암호(PQC) 도입 촉구에 따라 PQC 관련 솔루션을 준비하고 프론티어 AI 기업들과 사이버 보안 협력을 강화해온 삼성SDS가 주목받으며 주가 강세를 보였습니다.",
+      "anomaly": {
+        "statisticalSpike": false,
+        "llmNote": "기존 AI 인프라 투자 및 주주환원 이슈 중심의 활동들과 달리 양자내성암호(PQC) 및 사이버 보안 협력 역량이 주요 모멘텀으로 조명된 점이 특이합니다."
+      },
+      "processedAt": "2026-12-07T02:15:11.524Z"
+    },
+    {
+      "id": "b8a8fcd4e8eb79fd",
+      "company": "삼성SDS",
+      "category": "IT 서비스",
+      "sourceType": "news",
+      "title": "코인 박살낸 악재가 여기엔 200% 호재…삼성SDS·LG CNS 주가 영향은 [오늘 나온 보고서]",
+      "link": "https://stock.mk.co.kr/news/view/1212244",
+      "publisher": "매일경제 마켓",
+      "pubDate": "Mon, 07 Dec 2026 00:03:01 GMT",
+      "keyVisual": "https://wimg.mk.co.kr/news/cms/202612/07/news-p.v1.20261207.7b448b98dc984ea38d6f07619c2718ae_P1.jpg",
+      "activityType": "언론보도",
+      "eventDate": null,
+      "location": null,
+      "format": null,
+      "slogan": null,
+      "keyMessage": "AI 기술 발전에 따른 사이버 보안 우려와 양자내성암호 전환 가속화로 인해 글로벌 프론티어 AI 기업들과 보안 협력을 강화 중인 삼성SDS의 수혜가 전망된다.",
+      "anomaly": {
+        "statisticalSpike": false,
+        "llmNote": "기존의 AI 인프라 투자 및 주주환원 중심 이슈와 달리, 글로벌 주요 AI 기업들과의 사이버 보안 협력 및 양자내성암호(PQC) 기술 관련 수혜에 초점이 맞춰져 있습니다."
+      },
+      "processedAt": "2026-12-07T02:15:03.597Z"
+    },
+    {
+      "id": "b8a8fcd4e8eb79fd",
+      "company": "LG CNS",
+      "category": "IT 서비스",
+      "sourceType": "news",
+      "title": "코인 박살낸 악재가 여기엔 200% 호재…삼성SDS·LG CNS 주가 영향은 [오늘 나온 보고서]",
+      "link": "https://stock.mk.co.kr/news/view/1212244",
+      "publisher": "매일경제 마켓",
+      "pubDate": "Mon, 07 Dec 2026 00:03:01 GMT",
+      "keyVisual": "https://wimg.mk.co.kr/news/cms/202612/07/news-p.v1.20261207.7b448b98dc984ea38d6f07619c2718ae_P1.jpg",
+      "activityType": "언론보도",
+      "eventDate": null,
+      "location": null,
+      "format": null,
+      "slogan": null,
+      "keyMessage": "AI 발전으로 인한 양자내성암호(PQC) 전환 가속화와 보안 컴퓨팅 수요 확대로, 보안 특화 AI 모델 개발 및 CSP 사업을 준비 중인 LG CNS의 수혜가 기대된다는 분석이 제시되었다.",
+      "anomaly": {
+        "statisticalSpike": false,
+        "llmNote": null
+      },
+      "processedAt": "2026-12-07T02:16:09.613Z"
+    },
+    {
+      "id": "87b06515655a8f3b",
+      "company": "삼성SDS",
+      "category": "IT 서비스",
+      "sourceType": "news",
+      "title": "“내년 M&A 추진할 것”…삼성SDS 목표가 30만↑",
+      "link": "https://www.sedaily.com/article/20123412",
+      "publisher": "서울경제",
+      "pubDate": "Sun, 06 Dec 2026 23:36:57 GMT",
+      "keyVisual": "https://wimg.sedaily.com/news/cms/2026/12/07/news-p.v1.20261126.0dbe198d7d0d4550925f1d7cd92f8997_Z1.jpg",
+      "activityType": "언론보도",
+      "eventDate": "2026-12-07",
+      "location": null,
+      "format": "보도자료 배포",
+      "slogan": null,
+      "keyMessage": "삼성SDS 경영진이 유휴 현금을 활용한 내년도 성장형 M&A 추진 의지를 피력함에 따라 증권가에서 기업가치 재평가와 함께 목표주가를 상향 조정했습니다.",
+      "anomaly": {
+        "statisticalSpike": false,
+        "llmNote": "기존의 AI 데이터센타 투자 및 주주환원 중심 소식과 달리, JP모건 출신 전문가 영입을 통해 해외 기업 M&A를 본격적으로 추진하겠다는 방침을 드러낸 점이 특이합니다."
+      },
+      "processedAt": "2026-12-07T02:14:27.599Z"
+    },
+    {
+      "id": "3914152dbb83c86f",
+      "company": "LG CNS",
+      "category": "IT 서비스",
+      "sourceType": "news",
+      "title": "중기중앙회, AX선도모델 구축사업 도입기업 모집…삼성전자·LG CNS·메가존 참여",
+      "link": "https://www.etnews.com/20261206000115",
+      "publisher": "전자신문",
+      "pubDate": "Sun, 06 Dec 2026 13:04:53 GMT",
+      "keyVisual": "https://img.etnews.com/news/article/2026/12/06/news-p.v1.20261206.e96046aa4b1948b397329caa180e2fec_P1.png",
+      "activityType": "파트너십·제휴",
+      "eventDate": null,
+      "location": null,
+      "format": null,
+      "slogan": null,
+      "keyMessage": "LG CNS가 중소기업중앙회, 삼성전자, 메가존과 함께 중소기업 현장에 AI 및 제조혁신 역량을 지원하는 '2027년 상생형 AX선도모델 구축사업'에 참여해 도입기업을 모집한다.",
+      "anomaly": {
+        "statisticalSpike": false,
+        "llmNote": "삼성전자, 메가존 등 타 대기업 및 MSP와 함께 중소기업의 AI 전환(AX)을 지원하는 정부 연계 상생형 프로젝트에 공동 참여한 점이 특징입니다."
+      },
+      "processedAt": "2026-12-07T02:16:27.498Z"
+    },
+    {
+      "id": "84ddae95d909008f",
+      "company": "LG CNS",
+      "category": "IT 서비스",
+      "sourceType": "news",
+      "title": "삼성전자·LG CNS 등 中企 AI전환 지원...\"과제당 최대 18억원\" - 머니투데이",
+      "link": "https://www.mt.co.kr/living/2026/12/06/2026120613363867874",
+      "publisher": "머니투데이",
+      "pubDate": "Sun, 06 Dec 2026 04:44:25 GMT",
+      "keyVisual": "https://thumb.mt.co.kr/cdn-cgi/image/w=1200,h=870,fit=cover,bg=white,f=auto,quality=high,sharpen=2,g=face/21/2026/12/2026120613363867874_1.jpg",
+      "activityType": "파트너십·제휴",
+      "eventDate": null,
+      "location": "서울 여의도 중소기업중앙회 2층 상생룸",
+      "format": null,
+      "slogan": null,
+      "keyMessage": "LG CNS가 중소기업중앙회, 삼성전자, 메가존과 협력하여 국내 중소·중견 제조기업의 AI 전환(AX)을 지원하는 '상생형 AX선도모델 구축사업'에 참여한다.",
+      "anomaly": {
+        "statisticalSpike": false,
+        "llmNote": "삼성전자, 메가존 등 타 기업 및 유관기관과 협력하여 중소기업의 AI 전환을 체계적으로 지원하는 상생협력 사업에 참여했다는 점이 특이합니다."
+      },
+      "processedAt": "2026-12-07T08:00:08.502Z"
+    },
     {
       "id": "7076d2b6e708060a",
       "company": "네이버",
@@ -708,6 +1016,28 @@
         "llmNote": null
       },
       "processedAt": "2026-12-06T02:03:48.076Z"
+    },
+    {
+      "id": "4b66ad4a5fc738ab",
+      "company": "삼성SDS",
+      "category": "IT 서비스",
+      "sourceType": "news",
+      "title": "\"반등장서 뭘 살까\"…증권가가 다시 본 셀트리온·삼성SDS",
+      "link": "https://www.hankyung.com/article/202612037113i",
+      "publisher": "한국경제",
+      "pubDate": "Thu, 03 Dec 2026 08:00:00 GMT",
+      "keyVisual": "https://img.hankyung.com/photo/202612/01.46476850.1.jpg",
+      "activityType": "언론보도",
+      "eventDate": "2026-12-06",
+      "location": null,
+      "format": null,
+      "slogan": null,
+      "keyMessage": "국내 증권사 23곳을 대상으로 한 2027년 유망 종목 조사에서 삼성SDS가 기업용 AI 전환 수혜주로 꼽히며 점수가 크게 상향 조정되었습니다.",
+      "anomaly": {
+        "statisticalSpike": false,
+        "llmNote": null
+      },
+      "processedAt": "2026-12-07T02:15:41.347Z"
     },
     {
       "id": "02a7c0670d0486de",
