@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T08:04:08.819Z",
+  "updatedAt": "2026-12-09T08:06:14.673Z",
   "categories": [
     "IT 서비스",
     "디지털 금융"
@@ -94,6 +94,402 @@
   ],
   "activities": [
     {
+      "id": "2eeb56bc8ee2ee83",
+      "company": "네이버",
+      "category": "IT 서비스",
+      "sourceType": "news",
+      "title": "이해진, 네이버 새 성장축으로 ‘AI 팩토리’·‘사우디 사업’ 강조",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1OczRvZGp3Y3hKXy1YbS1FX3VRcThIc0xyLWNnMjlUNWhoakhLXzE1N3lJbkNpLWdfUzdKV0lPMzFzTGNRZDlwWW1oVzVrM21QdVHSAVNBVV95cUxQWEcydjBwYUlVZVIxaXU5bXotSDVRazZvRExkNkVjV1FmNG5vOGhiWktNSkVpWEVxTVNnMnF0Y1BEdGoxeDVfdXFuMkJkVXFSLUUtRQ?oc=5",
+      "publisher": "서울경제",
+      "pubDate": "Wed, 09 Dec 2026 07:13:38 GMT",
+      "keyVisual": null,
+      "activityType": "언론보도",
+      "eventDate": null,
+      "location": null,
+      "format": null,
+      "slogan": null,
+      "keyMessage": "이해진 네이버 글로벌투자책임자가 회사의 새로운 성장 동력으로 'AI 팩토리'와 '사우디 사업'을 강조했습니다.",
+      "anomaly": {
+        "statisticalSpike": false,
+        "llmNote": "최근 소셜·지자체 홍보나 커머스 경쟁 관련 이슈와 달리, 창업자가 직접 AI 팩토리 및 사우디 사업 등 대규모 미래 성장 전략을 강조했습니다."
+      },
+      "processedAt": "2026-12-09T08:05:51.666Z"
+    },
+    {
+      "id": "51344f3ce78730bd",
+      "company": "네이버",
+      "category": "IT 서비스",
+      "sourceType": "news",
+      "title": "네이버웹툰, 게임·애니로 'IP 선순환'…오프 플랫폼 확장",
+      "link": "https://www.etnews.com/20261209000383",
+      "publisher": "전자신문",
+      "pubDate": "Wed, 09 Dec 2026 06:24:33 GMT",
+      "keyVisual": "https://img.etnews.com/news/article/2026/12/09/news-p.v1.20261209.79e7a29669a040c4ae03aea9b8908cae_P1.jpg",
+      "activityType": "기타",
+      "eventDate": null,
+      "location": null,
+      "format": null,
+      "slogan": null,
+      "keyMessage": "네이버웹툰, 게임·애니로 'IP 선순환'…오프 플랫폼 확장",
+      "anomaly": {
+        "statisticalSpike": false,
+        "llmNote": null
+      },
+      "processedAt": "2026-12-09T08:04:54.229Z"
+    },
+    {
+      "id": "aa1c47e0e5718618",
+      "company": "네이버",
+      "category": "IT 서비스",
+      "sourceType": "news",
+      "title": "이해진 네이버 의장, AI 팩토리·사우디 진출 사업 중요성 강조 | 연합뉴스",
+      "link": "https://www.yna.co.kr/view/AKR20261209115200017",
+      "publisher": "연합뉴스",
+      "pubDate": "Wed, 09 Dec 2026 05:34:08 GMT",
+      "keyVisual": "https://img2.yna.co.kr/photo/yna/YH/2026/06/05/PYH2026060515320001300_P4.jpg",
+      "activityType": "행사·컨퍼런스",
+      "eventDate": "2026년 12월 3일~4일",
+      "location": "강원 춘천 데이터센터 '각 춘천'",
+      "format": "오프라인 워크숍",
+      "slogan": null,
+      "keyMessage": "이해진 네이버 이사회 의장이 그룹 연례 워크숍에서 AI 인프라 사업('AI 팩토리')과 사우디아라비아 진출 사업의 중요성을 강조하며 수익원 다변화와 전략적 대응을 주문했다.",
+      "anomaly": {
+        "statisticalSpike": false,
+        "llmNote": "블로그 메이트 선정이나 커머스 시장 경쟁 이슈 위주였던 최근 소식들과 달리, 본사 및 계열사 최상위 경영진이 집결하여 AI 인프라와 사우디 사업 등 대형 해외/인프라 전략을 논의했다는 점에서 차별화됩니다."
+      },
+      "processedAt": "2026-12-09T08:05:44.652Z"
+    },
+    {
+      "id": "b2920b8028cd9666",
+      "company": "네이버",
+      "category": "IT 서비스",
+      "sourceType": "news",
+      "title": "네이버, AI 시대 '발품 콘텐츠' 가치 높인다…창작자 지원 '메이트' 6개월 연장",
+      "link": "https://www.etnews.com/20261209000262",
+      "publisher": "전자신문",
+      "pubDate": "Wed, 09 Dec 2026 04:47:26 GMT",
+      "keyVisual": "https://img.etnews.com/news/article/2026/12/09/news-p.v1.20261209.1fc743b408c742e788f113036ee5541e_P1.jpg",
+      "activityType": "언론보도",
+      "eventDate": null,
+      "location": "경기 성남시 네이버 본사",
+      "format": "인터뷰",
+      "slogan": null,
+      "keyMessage": "네이버가 AI 시대에 직접 경험한 지식과 전문성을 갖춘 창작자를 지원하는 '네이버 메이트'의 시범 운영 기간을 내년 6월까지 연장하고 정교한 선정 모델을 구축한다.",
+      "anomaly": {
+        "statisticalSpike": false,
+        "llmNote": null
+      },
+      "processedAt": "2026-12-09T08:03:50.908Z"
+    },
+    {
+      "id": "34f4e5057d3e2f07",
+      "company": "네이버",
+      "category": "IT 서비스",
+      "sourceType": "news",
+      "title": "[단독] 네이버, 이해진 의장 주재 전략 워크숍… “창업자가 뛰지 않으면 안 될 만큼 업계 급변”",
+      "link": "https://www.chosun.com/economy/tech_it/2026/12/09/YQDWKSOAH5CETDI2HKJOXXKAQM/",
+      "publisher": "조선일보",
+      "pubDate": "Wed, 09 Dec 2026 01:54:00 GMT",
+      "keyVisual": "https://www.chosun.com/resizer/v2/MNSWCOJUMQ2GGZRTGY2DSZDDGU.jpg?auth=4f4605edcb3d7becbfb4eb8fa3f69ce6d6a2ee3c194a5f28267a00238ad6597e&width=1200&height=630&smart=true",
+      "activityType": "기타",
+      "eventDate": null,
+      "location": null,
+      "format": null,
+      "slogan": null,
+      "keyMessage": "[단독] 네이버, 이해진 의장 주재 전략 워크숍… “창업자가 뛰지 않으면 안 될 만큼 업계 급변”",
+      "anomaly": {
+        "statisticalSpike": false,
+        "llmNote": null
+      },
+      "processedAt": "2026-12-09T08:05:25.818Z"
+    },
+    {
+      "id": "e2bfebf3d5e2d3d3",
+      "company": "네이버",
+      "category": "IT 서비스",
+      "sourceType": "news",
+      "title": "AI가 못 만드는 '사람 냄새'…네이버, 창작자에 80억 풀었다",
+      "link": "https://www.news1.kr/it-science/internet-platform/6380240",
+      "publisher": "뉴스1",
+      "pubDate": "Wed, 09 Dec 2026 01:16:07 GMT",
+      "keyVisual": "https://i3n.news1.kr/system/photos/2026/12/8/8253653/high.jpg",
+      "activityType": "언론보도",
+      "eventDate": null,
+      "location": null,
+      "format": null,
+      "slogan": null,
+      "keyMessage": "네이버가 AI가 대체할 수 없는 인간 창작자의 가치를 높이 평가하고 창작자 지원을 위해 80억 원을 투입했습니다.",
+      "anomaly": {
+        "statisticalSpike": false,
+        "llmNote": null
+      },
+      "processedAt": "2026-12-09T08:03:42.582Z"
+    },
+    {
+      "id": "20ed2bdf489a9dc8",
+      "company": "네이버",
+      "category": "IT 서비스",
+      "sourceType": "news",
+      "title": "IT세상을 바꾸는 힘 지디넷코리아",
+      "link": "https://zdnet.co.kr/error/",
+      "publisher": "지디넷코리아",
+      "pubDate": "Wed, 09 Dec 2026 01:00:03 GMT",
+      "keyVisual": "https://zdnet.co.kr/images/default_img.jpg?ver=20220902",
+      "activityType": "기타",
+      "eventDate": null,
+      "location": null,
+      "format": null,
+      "slogan": null,
+      "keyMessage": "지디넷코리아의 뉴스레터 구독 신청 안내 내용으로 네이버의 직접적인 마케팅 활동 정보는 포함되어 있지 않습니다.",
+      "anomaly": {
+        "statisticalSpike": false,
+        "llmNote": null
+      },
+      "processedAt": "2026-12-09T08:03:33.946Z"
+    },
+    {
+      "id": "f09d5308ff3ba3b0",
+      "company": "네이버",
+      "category": "IT 서비스",
+      "sourceType": "news",
+      "title": "\"軍 AI데이터센터 완공 전까지 민간 인프라 활용\"…네이버, '하이브리드' 해법 제안",
+      "link": "https://www.newsis.com/view/NISX20261209_0003901414",
+      "publisher": "뉴시스",
+      "pubDate": "Wed, 09 Dec 2026 01:00:00 GMT",
+      "keyVisual": "https://img1.newsis.com/2026/07/16/NISI20260716_0002188307_web.jpg",
+      "activityType": "행사·컨퍼런스",
+      "eventDate": null,
+      "location": "경기 고양시 킨텍스",
+      "format": "포럼 발표",
+      "slogan": null,
+      "keyMessage": "네이버클라우드가 국방 AI 전용 데이터센터 완공 전 인프라 공백을 메우기 위해 민간 데이터센터와 군 폐쇄망을 병행 활용하는 하이브리드 인프라 구축 방안을 제안했습니다.",
+      "anomaly": {
+        "statisticalSpike": false,
+        "llmNote": "기존 지자체 블로그 제휴나 커머스 관련 소식과 달리 국방 분야 AI 인프라 구축을 위한 B2G 하이브리드 전략을 공식 제안했다는 점에서 차별화됩니다."
+      },
+      "processedAt": "2026-12-09T08:06:03.004Z"
+    },
+    {
+      "id": "33a16e146858e1c3",
+      "company": "LG CNS",
+      "category": "IT 서비스",
+      "sourceType": "news",
+      "title": "한화證 \"LG CNS, 내년 영업익 15% 증가…목표가 11만 원\"",
+      "link": "https://www.news1.kr/finance/general-stock/6380556",
+      "publisher": "뉴스1",
+      "pubDate": "Wed, 09 Dec 2026 00:58:24 GMT",
+      "keyVisual": "https://i3n.news1.kr/system/photos/2026/2/18/7754682/high.jpg",
+      "activityType": "언론보도",
+      "eventDate": null,
+      "location": null,
+      "format": null,
+      "slogan": null,
+      "keyMessage": "한화증권은 LG CNS의 내년 영업이익이 15% 증가할 것으로 전망하며 목표주가 11만 원을 제시했다.",
+      "anomaly": {
+        "statisticalSpike": false,
+        "llmNote": "최근 보안 사고 및 대응 관련 보도가 주를 이루었던 것과 달리 증권사의 실적 전망과 목표주가를 다룬 보도라는 점에서 차이가 있습니다."
+      },
+      "processedAt": "2026-12-09T08:00:54.382Z"
+    },
+    {
+      "id": "9e549611518ac128",
+      "company": "LG CNS",
+      "category": "IT 서비스",
+      "sourceType": "news",
+      "title": "LG CNS, 서비스형 GPU·데이터센터에 주목…목표주가 11만원으로 상향",
+      "link": "https://www.fnnews.com/news/202612090840043961",
+      "publisher": "파이낸셜뉴스",
+      "pubDate": "Wed, 09 Dec 2026 00:41:21 GMT",
+      "keyVisual": "https://image.fnnews.com/resource/media/image/2026/12/07/202612071209248114_e.jpg",
+      "activityType": "언론보도",
+      "eventDate": null,
+      "location": null,
+      "format": "보도자료 배포",
+      "slogan": null,
+      "keyMessage": "증권가에서 LG CNS의 서비스형 GPU(GPUaaS) 구축 및 데이터센터 확장, 금융 차세대 시스템 수주 등 AI·클라우드 기반 중장기 성장 동력을 긍정적으로 평가하며 목표주가를 상향 조정했다.",
+      "anomaly": {
+        "statisticalSpike": false,
+        "llmNote": "최근 보안 사고 및 양자 보안 이슈 중심의 보도와 달리 LG CNS의 GPUaaS 투자 및 데이터센터 사업 등 미래 성장 동력과 증권가 재무 전망을 다루고 있습니다."
+      },
+      "processedAt": "2026-12-09T08:02:05.297Z"
+    },
+    {
+      "id": "7d2afb01d7067c0a",
+      "company": "삼성SDS",
+      "category": "IT 서비스",
+      "sourceType": "news",
+      "title": "KB증권 \"삼성SDS, PQC 전환 가속화…보안 사업 수혜 기대\"",
+      "link": "https://www.news1.kr/finance/market-exr/6380537",
+      "publisher": "뉴스1",
+      "pubDate": "Wed, 09 Dec 2026 00:06:55 GMT",
+      "keyVisual": "https://i3n.news1.kr/system/photos/2026/11/25/8232223/high.jpg",
+      "activityType": "언론보도",
+      "eventDate": null,
+      "location": null,
+      "format": null,
+      "slogan": null,
+      "keyMessage": "KB증권은 양자내성암호(PQC) 전환 가속화에 따라 삼성SDS의 보안 사업 수혜가 기대된다고 전망했다.",
+      "anomaly": {
+        "statisticalSpike": false,
+        "llmNote": null
+      },
+      "processedAt": "2026-12-09T08:00:15.378Z"
+    },
+    {
+      "id": "99b4844010865dfa",
+      "company": "LG CNS",
+      "category": "IT 서비스",
+      "sourceType": "news",
+      "title": "[오늘의 증권가 콜] HD현대·LG CNS, 자회사 가치 상승과 AI 인프라에 목표주가 ‘미소’",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBFUHB5Q3VTRzBHeUp0b2wxMkpPQVd1cUtqMXBXbVctak5hZFdKZ2ZQeVVVQXU2SHZsS3E2Z1pfSW9pZDJBemZya1dnNjlqUVY0Y3EzSEw2RTh3Zw?oc=5",
+      "publisher": "한국경제",
+      "pubDate": "Tue, 08 Dec 2026 23:07:34 GMT",
+      "keyVisual": null,
+      "activityType": "기타",
+      "eventDate": null,
+      "location": null,
+      "format": null,
+      "slogan": null,
+      "keyMessage": "[오늘의 증권가 콜] HD현대·LG CNS, 자회사 가치 상승과 AI 인프라에 목표주가 ‘미소’",
+      "anomaly": {
+        "statisticalSpike": false,
+        "llmNote": null
+      },
+      "processedAt": "2026-12-09T08:01:39.681Z"
+    },
+    {
+      "id": "70d986c0d7977edf",
+      "company": "삼성SDS",
+      "category": "IT 서비스",
+      "sourceType": "news",
+      "title": "삼성SDS, 12월 IT서비스 상장기업 브랜드평판 1위...현대오토에버·NHN 순",
+      "link": "https://www.thebigdata.co.kr/view.php?ud",
+      "publisher": "빅데이터뉴스",
+      "pubDate": "Tue, 08 Dec 2026 22:50:59 GMT",
+      "keyVisual": null,
+      "activityType": "언론보도",
+      "eventDate": null,
+      "location": null,
+      "format": null,
+      "slogan": null,
+      "keyMessage": "삼성SDS가 12월 IT서비스 상장기업 브랜드평판 조사에서 1위를 차지했습니다.",
+      "anomaly": {
+        "statisticalSpike": false,
+        "llmNote": "기존 활동들이 주가, 실적 전망, AI 보안 및 클라우드 사업 관련 분석 위주였던 것과 달리 기업 브랜드평판 1위 선정 소식을 다루고 있습니다."
+      },
+      "processedAt": "2026-12-09T05:17:55.879Z"
+    },
+    {
+      "id": "707296c602dfcdae",
+      "company": "네이버",
+      "category": "IT 서비스",
+      "sourceType": "news",
+      "title": "[단독] 네이버, ‘AI슬롭’ 거르는 시스템 개발...저품질 게시물 노출 90% 감소",
+      "link": "https://www.chosun.com/economy/tech_it/2026/12/09/WCUBVVDWIJBYJDEWJE7H2PUSJ4/",
+      "publisher": "조선일보",
+      "pubDate": "Tue, 08 Dec 2026 21:07:27 GMT",
+      "keyVisual": "https://www.chosun.com/resizer/v2/BIUSMFD445HSBJOHLOPSKNJCFY.png?auth=5e965e40471ec6089ac24e3fb53e70636a5d016c1f13a82c8be6f23c52c36b1c&width=1200&height=630&smart=true",
+      "activityType": "기타",
+      "eventDate": null,
+      "location": null,
+      "format": null,
+      "slogan": null,
+      "keyMessage": "[단독] 네이버, ‘AI슬롭’ 거르는 시스템 개발...저품질 게시물 노출 90% 감소",
+      "anomaly": {
+        "statisticalSpike": false,
+        "llmNote": null
+      },
+      "processedAt": "2026-12-09T08:04:22.854Z"
+    },
+    {
+      "id": "b203e2aa1a01217a",
+      "company": "삼성SDS",
+      "category": "IT 서비스",
+      "sourceType": "news",
+      "title": "[빅데이터로본다] IT서비스 상장기업 2026년 12월 브랜드평판... 1위 삼성SDS, 2위 현대오토에버, 3위 NHN",
+      "link": "https://www.dtoday.co.kr/news/articleView.html?idxno",
+      "publisher": "일간투데이",
+      "pubDate": "Tue, 08 Dec 2026 19:19:29 GMT",
+      "keyVisual": null,
+      "activityType": "언론보도",
+      "eventDate": "2026년 12월",
+      "location": null,
+      "format": null,
+      "slogan": null,
+      "keyMessage": "삼성SDS가 2026년 12월 IT서비스 상장기업 브랜드평판 조사에서 1위를 차지했습니다.",
+      "anomaly": {
+        "statisticalSpike": false,
+        "llmNote": "최근 주가 상승 및 AI 보안 실적 전망 위주의 언론보도와 달리 기업 브랜드평판 조사 결과를 다룬 보도입니다."
+      },
+      "processedAt": "2026-12-09T05:17:38.241Z"
+    },
+    {
+      "id": "b3824d1fbf73896d",
+      "company": "LG CNS",
+      "category": "IT 서비스",
+      "sourceType": "news",
+      "title": "[단독] LG CNS 해킹 직후 못 보던 파일…협박글 남겼다",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBGaGItdXlqNC05TXVKbHZLUnJyZUotdUN2d0dEeVFibTBiRG9ibE9sSXhxVTAyZW1Mal81VGIyWTB2Mi1XNWwzR2lQZ3pCX1ZtOGV4UWl2SGx5Mkk3MllmTG9Ycm5iUXh6a0HSAWZBVV95cUxOQ05ORWtDTUtjVnRPRzZQZnBZdDhuY19VU0dtWkZoNjVrMFJodnlZdjFzMVFIbmpQMTBnUUVJTnFsbk93bmN1N2U0czVPckQ2TENLWWlTakhIYVVpbFNQVVJwWHBTUUE?oc=5",
+      "publisher": "SBS 뉴스",
+      "pubDate": "Tue, 08 Dec 2026 10:59:22 GMT",
+      "keyVisual": null,
+      "activityType": "기타",
+      "eventDate": null,
+      "location": null,
+      "format": null,
+      "slogan": null,
+      "keyMessage": "[단독] LG CNS 해킹 직후 못 보던 파일…협박글 남겼다",
+      "anomaly": {
+        "statisticalSpike": false,
+        "llmNote": null
+      },
+      "processedAt": "2026-12-09T08:02:35.711Z"
+    },
+    {
+      "id": "37cda6f0be0bb99c",
+      "company": "LG CNS",
+      "category": "IT 서비스",
+      "sourceType": "news",
+      "title": "NHN클라우드·LG CNS 잇단 사이버 침해…국가·기업 정보자산 '위협' - 글로벌이코노믹",
+      "link": "https://www.g-enews.com/article/IT-Science/2026/12/2026120810283035623d7a510102_1",
+      "publisher": "글로벌이코노믹",
+      "pubDate": "Tue, 08 Dec 2026 08:30:00 GMT",
+      "keyVisual": "https://nimage.g-enews.com/phpwas/restmb_allidxmake.php?idx=5&simg=20261208115832036683d7a51010222114721494.jpg",
+      "activityType": "기타",
+      "eventDate": null,
+      "location": null,
+      "format": null,
+      "slogan": null,
+      "keyMessage": "NHN클라우드·LG CNS 잇단 사이버 침해…국가·기업 정보자산 '위협' - 글로벌이코노믹",
+      "anomaly": {
+        "statisticalSpike": false,
+        "llmNote": null
+      },
+      "processedAt": "2026-12-09T08:03:17.030Z"
+    },
+    {
+      "id": "8e957468a39fff94",
+      "company": "삼성SDS",
+      "category": "IT 서비스",
+      "sourceType": "news",
+      "title": "[종목이 보영] 삼성SDS, 데이터센터 가동 전부터 클라우드로 웃는다",
+      "link": "https://www.straightnews.co.kr/news/articleView.html?idxno",
+      "publisher": "스트레이트뉴스",
+      "pubDate": "Tue, 08 Dec 2026 08:24:41 GMT",
+      "keyVisual": null,
+      "activityType": "언론보도",
+      "eventDate": null,
+      "location": null,
+      "format": null,
+      "slogan": null,
+      "keyMessage": "삼성SDS가 데이터센터 가동 전부터 클라우드 사업 성장에 힘입어 긍정적인 실적 기대감을 모으고 있다는 내용의 언론보도입니다.",
+      "anomaly": {
+        "statisticalSpike": false,
+        "llmNote": null
+      },
+      "processedAt": "2026-12-09T08:00:05.744Z"
+    },
+    {
       "id": "3bb2293b17071b0c",
       "company": "카카오",
       "category": "IT 서비스",
@@ -136,6 +532,28 @@
         "llmNote": null
       },
       "processedAt": "2026-12-08T08:01:21.641Z"
+    },
+    {
+      "id": "0323b120a10e999c",
+      "company": "LG CNS",
+      "category": "IT 서비스",
+      "sourceType": "news",
+      "title": "AI 데이터센터에 보안까지…삼성SDS·LG CNS 눈길",
+      "link": "https://www.hankyung.com/article/202612086916i",
+      "publisher": "한국경제",
+      "pubDate": "Tue, 08 Dec 2026 07:14:03 GMT",
+      "keyVisual": "https://img.hankyung.com/photo/202612/01.46674309.1.jpg",
+      "activityType": "언론보도",
+      "eventDate": "2026-12-08",
+      "location": null,
+      "format": null,
+      "slogan": null,
+      "keyMessage": "AI 데이터센터와 보안 사업이 국내 IT 서비스 기업의 새로운 성장동력으로 부상하면서 LG CNS 등의 내년도 실적 개선이 기대된다는 전망이 나왔다.",
+      "anomaly": {
+        "statisticalSpike": false,
+        "llmNote": null
+      },
+      "processedAt": "2026-12-09T08:02:44.078Z"
     },
     {
       "id": "deddf2dcd41f3a51",
@@ -556,6 +974,28 @@
       "processedAt": "2026-12-08T08:00:58.934Z"
     },
     {
+      "id": "b5c01660e6ddeaf4",
+      "company": "LG CNS",
+      "category": "IT 서비스",
+      "sourceType": "news",
+      "title": "LG엔솔, 사이버 공격에 셧다운...LG CNS도 공격 정황",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1pS3JrSkthZTR6QXZhQ2d5YXBWaXZPSWFudTJQaHRqdzZoUHdVdG9va0EyRGxDNE40NDBUb2kyS1dsamIwWnMyeGo3ZEpHdWJJUzdneDRMWjNFT0p1NUE?oc=5",
+      "publisher": "YTN",
+      "pubDate": "Mon, 07 Dec 2026 23:19:00 GMT",
+      "keyVisual": null,
+      "activityType": "기타",
+      "eventDate": null,
+      "location": null,
+      "format": null,
+      "slogan": null,
+      "keyMessage": "LG엔솔, 사이버 공격에 셧다운...LG CNS도 공격 정황",
+      "anomaly": {
+        "statisticalSpike": false,
+        "llmNote": null
+      },
+      "processedAt": "2026-12-09T08:00:46.565Z"
+    },
+    {
       "id": "5cea951e7c9ea08e",
       "company": "삼성SDS",
       "category": "IT 서비스",
@@ -840,6 +1280,28 @@
         "llmNote": null
       },
       "processedAt": "2026-12-08T08:00:29.973Z"
+    },
+    {
+      "id": "ce9093d5d35310ef",
+      "company": "LG CNS",
+      "category": "IT 서비스",
+      "sourceType": "news",
+      "title": "LG CNS, 2349억 LG AI연구원 학습 인프라 공급계약 [공시pick]",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB4dU9IWm9EcVpVVVZ3ekNWWV9BRnFmZndhdFQ4WTBoN2h1XzZTYktYMmRnRklwUl90aTlWVXZ6SjRZUXBscmRMS2plZXAzeFllM08zS253RUxIc1ctcXZr?oc=5",
+      "publisher": "조세일보",
+      "pubDate": "Mon, 07 Dec 2026 06:08:07 GMT",
+      "keyVisual": null,
+      "activityType": "파트너십·제휴",
+      "eventDate": null,
+      "location": null,
+      "format": null,
+      "slogan": null,
+      "keyMessage": "LG CNS가 LG AI연구원과 2,349억 원 규모의 AI 학습 인프라 공급 계약을 체결했습니다.",
+      "anomaly": {
+        "statisticalSpike": false,
+        "llmNote": "최근 보안 침해사고 조사 등 악재 및 보안 이슈 위주였던 보도 흐름과 달리 대규모 AI 인프라 공급 계약 수주 소식입니다."
+      },
+      "processedAt": "2026-12-09T08:03:23.495Z"
     },
     {
       "id": "cc07dc83eecb45b6",
@@ -1192,6 +1654,28 @@
         "llmNote": null
       },
       "processedAt": "2026-12-07T02:16:09.613Z"
+    },
+    {
+      "id": "173ea2f2b29a047b",
+      "company": "삼성SDS",
+      "category": "IT 서비스",
+      "sourceType": "news",
+      "title": "코인 박살낸 악재가 여기엔 200% 호재…삼성SDS·LG CNS 주가 영향은 [오늘 나온 보고서] - 매일경제",
+      "link": "https://www.mk.co.kr/news/stock/12227408",
+      "publisher": "매일경제",
+      "pubDate": "Mon, 07 Dec 2026 00:03:01 GMT",
+      "keyVisual": "https://pimg.mk.co.kr/news/cms/202612/07/news-p.v1.20261207.7b448b98dc984ea38d6f07619c2718ae_R.jpg",
+      "activityType": "언론보도",
+      "eventDate": "2026.12.07",
+      "location": null,
+      "format": null,
+      "slogan": null,
+      "keyMessage": "AI발 사이버 보안 우려 및 양자내성암호(PQC) 전환 가속화로 삼성SDS 등 국내 주요 SI 및 클라우드 기업의 수혜와 IT 투자 확대가 기대된다는 하나증권의 분석이 나왔다.",
+      "anomaly": {
+        "statisticalSpike": false,
+        "llmNote": null
+      },
+      "processedAt": "2026-12-09T05:17:47.719Z"
     },
     {
       "id": "8fbad4f509041514",
