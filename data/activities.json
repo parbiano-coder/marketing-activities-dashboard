@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T08:06:14.673Z",
+  "updatedAt": "2026-12-10T09:13:50.959Z",
   "categories": [
     "IT 서비스",
     "디지털 금융"
@@ -94,6 +94,204 @@
   ],
   "activities": [
     {
+      "id": "824676a0106eac11",
+      "company": "네이버",
+      "category": "IT 서비스",
+      "sourceType": "news",
+      "title": "뮤즈, 무료·인스타로 韓 시장 공략…네이버·카카오·통신사와 AI 에이전트 대전",
+      "link": "https://www.etnews.com/20261210000308",
+      "publisher": "전자신문",
+      "pubDate": "Thu, 10 Dec 2026 04:53:47 GMT",
+      "keyVisual": "https://img.etnews.com/news/article/2026/12/10/news-p.v1.20261210.03f4801b4089494f897f7d9b83e2a471_P1.png",
+      "activityType": "언론보도",
+      "eventDate": null,
+      "location": null,
+      "format": null,
+      "slogan": null,
+      "keyMessage": "메타 '뮤즈' 출시 등 글로벌 빅테크의 AI 에이전트 시장 선점 경쟁이 격화되는 가운데, 네이버는 이달 '통합 AI 에이전트'를 선보이며 시장 대응에 나선다.",
+      "anomaly": {
+        "statisticalSpike": false,
+        "llmNote": null
+      },
+      "processedAt": "2026-12-10T09:13:39.150Z"
+    },
+    {
+      "id": "a7ba420af0c28eed",
+      "company": "삼성SDS",
+      "category": "IT 서비스",
+      "sourceType": "news",
+      "title": "삼성SDS, AI보안 수혜 기대 13거래일째↑…30만원 눈앞[핫종목]",
+      "link": "https://www.news1.kr/finance/general-stock/6382217",
+      "publisher": "뉴스1",
+      "pubDate": "Thu, 10 Dec 2026 01:18:01 GMT",
+      "keyVisual": "https://i3n.news1.kr/system/photos/2025/2/14/7132874/high.jpg",
+      "activityType": "언론보도",
+      "eventDate": null,
+      "location": null,
+      "format": null,
+      "slogan": null,
+      "keyMessage": "삼성SDS가 AI 보안 수혜 기대감에 힘입어 13거래일 연속 주가 상승세를 나타내며 30만원 선을 앞두고 있다는 내용의 언론보도입니다.",
+      "anomaly": {
+        "statisticalSpike": false,
+        "llmNote": null
+      },
+      "processedAt": "2026-12-10T09:11:32.532Z"
+    },
+    {
+      "id": "830e9ca540d65644",
+      "company": "네이버",
+      "category": "IT 서비스",
+      "sourceType": "news",
+      "title": "네이버, 대형 물류센터 10여곳 구축하고 새벽배송…쿠팡과 배송 경쟁 본격화",
+      "link": "https://www.khan.co.kr/article/202612101000001",
+      "publisher": "경향신문",
+      "pubDate": "Thu, 10 Dec 2026 01:00:00 GMT",
+      "keyVisual": "https://img.khan.co.kr/news/2026/12/10/news-p.v1.20261210.6d9a34a17dc4445cb5a143d23eac3502_P1.jpg",
+      "activityType": "신제품·서비스 출시",
+      "eventDate": "10일",
+      "location": "경기 성남시 네이버 1784 사옥",
+      "format": "오프라인 기자간담회",
+      "slogan": null,
+      "keyMessage": "네이버가 물류 전문 자회사 '네이버로직스'를 신설하고 대형 물류센터 구축을 통해 새벽배송을 확대하는 등 이커머스 배송 경쟁력 강화 전략을 발표했다.",
+      "anomaly": {
+        "statisticalSpike": false,
+        "llmNote": "최근 AI 팩토리 및 사우디 진출, IP 확장 등 기술·글로벌 전략에 집중하던 흐름과 달리 물류 자회사를 신설하고 물리적 배송망 확대를 직접 추진하는 이커머스 물류 전략을 발표한 점이 특이하다."
+      },
+      "processedAt": "2026-12-10T09:13:33.613Z"
+    },
+    {
+      "id": "f8710aa33ae59154",
+      "company": "LG CNS",
+      "category": "IT 서비스",
+      "sourceType": "news",
+      "title": "남의 불행에 남몰래 웃는 주주들…AI해킹 반사이익 종목 어디길래 [오늘 나온 보고서]",
+      "link": "https://stock.mk.co.kr/news/view/1214749",
+      "publisher": "매일경제 마켓",
+      "pubDate": "Thu, 10 Dec 2026 00:07:53 GMT",
+      "keyVisual": "https://stock.mk.co.kr/uploads/20261210/1796869593_96a84659759db9416384.jpg",
+      "activityType": "언론보도",
+      "eventDate": null,
+      "location": null,
+      "format": null,
+      "slogan": null,
+      "keyMessage": "대신증권은 AI 해킹 급증에 따른 기업들의 보안 투자 확대가 LG CNS의 중장기 수주 파이프라인 확장으로 이어질 것으로 평가하며 목표주가를 상향 조정했다.",
+      "anomaly": {
+        "statisticalSpike": false,
+        "llmNote": null
+      },
+      "processedAt": "2026-12-10T09:12:32.878Z"
+    },
+    {
+      "id": "1fe5ad507190e843",
+      "company": "LG CNS",
+      "category": "IT 서비스",
+      "sourceType": "news",
+      "title": "\"LG CNS, 해킹이 IT작업 수요 깨워…목표가↑\"-대신 - 머니투데이",
+      "link": "https://www.mt.co.kr/stock/2026/12/10/2026121008552088518",
+      "publisher": "머니투데이",
+      "pubDate": "Wed, 09 Dec 2026 23:56:26 GMT",
+      "keyVisual": "https://thumb.mt.co.kr/cdn-cgi/image/f=avif/21/2026/12/2026121008552088518_1.jpg",
+      "activityType": "언론보도",
+      "eventDate": null,
+      "location": null,
+      "format": null,
+      "slogan": null,
+      "keyMessage": "대신증권이 사이버 공격 발생에 따른 IT 및 보안 인프라 개편 수요 확대를 기대하며 LG CNS의 목표주가를 11만원으로 상향 조정했다.",
+      "anomaly": {
+        "statisticalSpike": false,
+        "llmNote": null
+      },
+      "processedAt": "2026-12-10T09:12:04.005Z"
+    },
+    {
+      "id": "6db0bffa8928a6fb",
+      "company": "LG CNS",
+      "category": "IT 서비스",
+      "sourceType": "news",
+      "title": "[오늘의 증권가 콜]AI 보안·로봇·K-뷰티 ‘맑음’…LG CNS, 레인보우로보틱스, 동국제약 목표주가 줄상향",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBnRDZSZ0Fna0xMT2ZNSzZTWXlYV2duQXItY1RMdS1Md0JtTkttRERsUkdzX3lscmJjd1pROG52MzlveDVhbTVUZUpKRlgxS3R0bk1oT3d0SEZKUQ?oc=5",
+      "publisher": "한국경제",
+      "pubDate": "Wed, 09 Dec 2026 23:11:34 GMT",
+      "keyVisual": null,
+      "activityType": "언론보도",
+      "eventDate": null,
+      "location": null,
+      "format": null,
+      "slogan": null,
+      "keyMessage": "증권가에서 LG CNS의 목표주가를 상향 조정하며 긍정적인 실적 및 성장 전망을 제시했다.",
+      "anomaly": {
+        "statisticalSpike": false,
+        "llmNote": null
+      },
+      "processedAt": "2026-12-10T09:12:21.709Z"
+    },
+    {
+      "id": "7ebfa76285a2f5b3",
+      "company": "LG CNS",
+      "category": "IT 서비스",
+      "sourceType": "news",
+      "title": "LG CNS 내부망 ‘Read me’ 파일, 공격을 한국어로 ‘기술 작업’이라 적었다",
+      "link": "https://www.wikitree.co.kr/articles/1181885",
+      "publisher": "위키트리",
+      "pubDate": "Wed, 09 Dec 2026 13:03:00 GMT",
+      "keyVisual": "https://cdnweb01.wikitree.co.kr/webdata/editor/202612/09/img_20261209220746_f414e6b1.jpeg",
+      "activityType": "언론보도",
+      "eventDate": "2026-12-09",
+      "location": null,
+      "format": "언론 보도",
+      "slogan": null,
+      "keyMessage": "LG CNS 클라우드PC 관리 서버에서 랜섬웨어 정황이 담긴 'Read me' 파일이 발견되어 당국이 경위를 조사 중이며, LG CNS는 즉시 시스템을 차단하고 복구 및 보안 점검에 나섰다.",
+      "anomaly": {
+        "statisticalSpike": false,
+        "llmNote": null
+      },
+      "processedAt": "2026-12-10T09:13:14.817Z"
+    },
+    {
+      "id": "3d08beb6ada1136f",
+      "company": "LG CNS",
+      "category": "IT 서비스",
+      "sourceType": "news",
+      "title": "LG엔솔, 해킹으로 초유의 셧다운… LG CNS도 사이버 공격",
+      "link": "https://weekly.donga.com/economy/article/all/11/6495118/1",
+      "publisher": "주간동아",
+      "pubDate": "Wed, 09 Dec 2026 09:02:13 GMT",
+      "keyVisual": "https://dimg.donga.com/ugc/CDB/WEEKLY/Article/6b/19/19/14/6b1919142278a0a0a0a.jpg",
+      "activityType": "언론보도",
+      "eventDate": "12월 7일",
+      "location": null,
+      "format": null,
+      "slogan": null,
+      "keyMessage": "LG CNS가 일부 클라우드 PC 환경에서 사이버 침해 의심 정황을 확인하고 비상 대응 체계에 돌입해 조사를 받고 있다.",
+      "anomaly": {
+        "statisticalSpike": false,
+        "llmNote": null
+      },
+      "processedAt": "2026-12-10T09:11:56.017Z"
+    },
+    {
+      "id": "cf078c2425a9fcdf",
+      "company": "LG CNS",
+      "category": "IT 서비스",
+      "sourceType": "news",
+      "title": "[종합]LG 해킹 사태 나흘째…서비스 정상화 시점 ‘안갯속’",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9BZnk2dk1aZzRFaXlUX3laSUxtckZieklqdVFBQUVXUFZ0S3Z5QldLM2pwbzhPLXowc252WUhPRmc1cXZzd3N3bm1PVHRMLWhfbGRDRURld09WVUlReG9YUQ?oc=5",
+      "publisher": "메트로신문",
+      "pubDate": "Wed, 09 Dec 2026 07:21:52 GMT",
+      "keyVisual": null,
+      "activityType": "언론보도",
+      "eventDate": null,
+      "location": null,
+      "format": null,
+      "slogan": null,
+      "keyMessage": "LG CNS 해킹 사태 발생 나흘째에도 서비스 정상화 시점이 불투명한 상황을 전하고 있다.",
+      "anomaly": {
+        "statisticalSpike": false,
+        "llmNote": null
+      },
+      "processedAt": "2026-12-10T09:13:05.618Z"
+    },
+    {
       "id": "2eeb56bc8ee2ee83",
       "company": "네이버",
       "category": "IT 서비스",
@@ -114,6 +312,28 @@
         "llmNote": "최근 소셜·지자체 홍보나 커머스 경쟁 관련 이슈와 달리, 창업자가 직접 AI 팩토리 및 사우디 사업 등 대규모 미래 성장 전략을 강조했습니다."
       },
       "processedAt": "2026-12-09T08:05:51.666Z"
+    },
+    {
+      "id": "1f666697bdc942a0",
+      "company": "LG CNS",
+      "category": "IT 서비스",
+      "sourceType": "news",
+      "title": "LG CNS, 그룹 AI 인프라 계약 4247억원···모델 학습부터 피지컬 AI까지",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1IVk1ZZmtoN1hNcklNc09scjlsSG1UcjlLN2pPd0RzTVZsQWRpMUJ6d0pJb1ZDUXp0UkZDX3IxUDE4TVpVNmlmT01EQnRrV1drQVJjQ2tzaDVkNmlWRWVxbFBpVVdnSExnMExJTm5B?oc=5",
+      "publisher": "폴리뉴스 Polinews",
+      "pubDate": "Wed, 09 Dec 2026 06:32:53 GMT",
+      "keyVisual": null,
+      "activityType": "언론보도",
+      "eventDate": null,
+      "location": null,
+      "format": null,
+      "slogan": null,
+      "keyMessage": "LG CNS가 4,247억 원 규모의 그룹 AI 인프라 계약을 체결하여 AI 모델 학습부터 피지컬 AI 분야까지 구축 범위를 확대합니다.",
+      "anomaly": {
+        "statisticalSpike": false,
+        "llmNote": null
+      },
+      "processedAt": "2026-12-10T09:12:49.372Z"
     },
     {
       "id": "51344f3ce78730bd",
@@ -158,6 +378,28 @@
         "llmNote": "블로그 메이트 선정이나 커머스 시장 경쟁 이슈 위주였던 최근 소식들과 달리, 본사 및 계열사 최상위 경영진이 집결하여 AI 인프라와 사우디 사업 등 대형 해외/인프라 전략을 논의했다는 점에서 차별화됩니다."
       },
       "processedAt": "2026-12-09T08:05:44.652Z"
+    },
+    {
+      "id": "d79fed41dbc8a9e8",
+      "company": "LG CNS",
+      "category": "IT 서비스",
+      "sourceType": "news",
+      "title": "LG CNS, 운영 매출 2조 시대에 보안 비상…현신균 경영 리스크 부상(1부)",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1NQ21tajYxaERMbWVOYTNpem5sSjlUVXN6SjI1QWhEanp6dlMtX2ljdy16QXhvdWc1M3hrV0lhei1Ea2pWdmtvRU9JTmhkR3RjMlZuWWppSGFfYUlBYjJ4WWFxel9JV0liMlFF?oc=5",
+      "publisher": "https://www.the-today.com/",
+      "pubDate": "Wed, 09 Dec 2026 05:25:24 GMT",
+      "keyVisual": null,
+      "activityType": "언론보도",
+      "eventDate": null,
+      "location": null,
+      "format": null,
+      "slogan": null,
+      "keyMessage": "LG CNS가 매출 2조 원 시대를 맞이했으나 보안 문제 발생과 함께 경영 리스크가 부각되고 있다는 보도 내용입니다.",
+      "anomaly": {
+        "statisticalSpike": false,
+        "llmNote": null
+      },
+      "processedAt": "2026-12-10T09:12:40.732Z"
     },
     {
       "id": "b2920b8028cd9666",
@@ -446,6 +688,28 @@
       "processedAt": "2026-12-09T08:02:35.711Z"
     },
     {
+      "id": "5340b6a3af453f6c",
+      "company": "삼성SDS",
+      "category": "IT 서비스",
+      "sourceType": "news",
+      "title": "LG그룹 덮친 해킹 사태… 삼성SDS에 쏠리는 눈",
+      "link": "https://www.sisaweek.com/news/articleView.html?idxno",
+      "publisher": "시사위크",
+      "pubDate": "Tue, 08 Dec 2026 08:35:50 GMT",
+      "keyVisual": null,
+      "activityType": "언론보도",
+      "eventDate": null,
+      "location": null,
+      "format": null,
+      "slogan": null,
+      "keyMessage": "LG그룹의 해킹 사태 발생에 따라 삼성SDS의 보안 사업 및 경쟁력에 관심이 집중되고 있다는 언론보도입니다.",
+      "anomaly": {
+        "statisticalSpike": false,
+        "llmNote": "자체 브랜드 평판이나 실적·클라우드 성장 전망 위주의 최근 보도와 달리 타 그룹의 해킹 사고로 인해 반사이익 및 보안 역량이 조명되었다는 차이점이 있습니다."
+      },
+      "processedAt": "2026-12-10T09:11:26.153Z"
+    },
+    {
       "id": "37cda6f0be0bb99c",
       "company": "LG CNS",
       "category": "IT 서비스",
@@ -638,7 +902,7 @@
       "slogan": null,
       "keyMessage": "SK AX, 현장 중심 조직 재편으로 AX 사업 확대 속도",
       "anomaly": {
-        "statisticalSpike": true,
+        "statisticalSpike": false,
         "llmNote": null
       },
       "processedAt": "2026-12-08T07:04:15.558Z"
@@ -974,6 +1238,28 @@
       "processedAt": "2026-12-08T08:00:58.934Z"
     },
     {
+      "id": "a16ef675c17a686a",
+      "company": "삼성SDS",
+      "category": "IT 서비스",
+      "sourceType": "news",
+      "title": "해킹이 부른 AI 보안 전쟁…삼성SDS가 웃는 이유는?",
+      "link": "https://www.fnnews.com/news/202612080842175915",
+      "publisher": "파이낸셜뉴스",
+      "pubDate": "Mon, 07 Dec 2026 23:44:45 GMT",
+      "keyVisual": "https://image.fnnews.com/resource/media/image/2025/06/20/202506201004283005_e.jpg",
+      "activityType": "언론보도",
+      "eventDate": null,
+      "location": null,
+      "format": null,
+      "slogan": null,
+      "keyMessage": "AI 전환 시대를 맞아 사이버 보안 위협이 급증함에 따라 삼성SDS의 보안, MSP 대외 매출 및 AI 인프라 사업의 성장 가능성과 실적 개선이 주목받고 있다.",
+      "anomaly": {
+        "statisticalSpike": false,
+        "llmNote": null
+      },
+      "processedAt": "2026-12-10T09:11:40.371Z"
+    },
+    {
       "id": "b5c01660e6ddeaf4",
       "company": "LG CNS",
       "category": "IT 서비스",
@@ -1016,6 +1302,28 @@
         "llmNote": null
       },
       "processedAt": "2026-12-08T07:00:12.546Z"
+    },
+    {
+      "id": "aa732d328ce2aad6",
+      "company": "삼성SDS",
+      "category": "IT 서비스",
+      "sourceType": "news",
+      "title": "메리츠證, “삼성SDS, AI 보안 시대의 핵심 수혜주⋯목표가 32만원↑”",
+      "link": "https://www.etoday.co.kr/news/view/2657972",
+      "publisher": "이투데이",
+      "pubDate": "Mon, 07 Dec 2026 23:06:00 GMT",
+      "keyVisual": "https://img.etoday.co.kr/pto_db/2026/12/20261208075700_2429867_1199_513.png",
+      "activityType": "언론보도",
+      "eventDate": "2026-12-08",
+      "location": null,
+      "format": "보도자료 배포",
+      "slogan": null,
+      "keyMessage": "메리츠증권은 AI 보안 수요 확대와 클라우드 사업 성장에 힘입어 삼성SDS를 AI 보안 시대의 핵심 수혜주로 평가하고 목표주가를 32만원으로 상향했다.",
+      "anomaly": {
+        "statisticalSpike": false,
+        "llmNote": null
+      },
+      "processedAt": "2026-12-10T09:11:48.642Z"
     },
     {
       "id": "d4a426cf6126f79a",
@@ -1760,7 +2068,7 @@
       "slogan": null,
       "keyMessage": "SK AX가 제조 현장 자동화에 집중하며 인공지능 전환(AX)을 가속화하고 있음을 알리는 언론보도입니다.",
       "anomaly": {
-        "statisticalSpike": true,
+        "statisticalSpike": false,
         "llmNote": null
       },
       "processedAt": "2026-12-08T07:05:23.609Z"
@@ -2002,7 +2310,7 @@
       "slogan": null,
       "keyMessage": "SK AX가 현장 중심의 사업 수행 강화를 위해 'FDE' 조직을 신설하고 IT서비스 업계의 현장형 조직 경쟁에 합류했습니다.",
       "anomaly": {
-        "statisticalSpike": true,
+        "statisticalSpike": false,
         "llmNote": "기존의 AI 교육 및 산학협력 중심 활동과 달리, 현장형 조직(FDE) 신설을 통한 사업 수행 체계 개편 소식을 다루고 있습니다."
       },
       "processedAt": "2026-12-05T08:00:05.935Z"
@@ -2046,7 +2354,7 @@
       "slogan": null,
       "keyMessage": "SK AX가 제조 AI 및 'AX FDE'를 전면에 내세워 2027년 조직개편을 단행했습니다.",
       "anomaly": {
-        "statisticalSpike": true,
+        "statisticalSpike": false,
         "llmNote": "기존의 산학협력 활동과 달리 제조 AI 및 'AX FDE' 중심의 사업 전략 전환과 조직개편을 다루고 있다는 점에서 차이가 있습니다."
       },
       "processedAt": "2026-12-05T08:00:32.117Z"
@@ -2090,10 +2398,32 @@
       "slogan": null,
       "keyMessage": "SK AX도 ‘FDE’ 조직 신설···IT서비스 3사, 현장형 조직 경쟁",
       "anomaly": {
-        "statisticalSpike": true,
+        "statisticalSpike": false,
         "llmNote": null
       },
       "processedAt": "2026-12-08T07:05:14.649Z"
+    },
+    {
+      "id": "7256e10e93d64cdf",
+      "company": "SK AX",
+      "category": "IT 서비스",
+      "sourceType": "news",
+      "title": "SK AX, 현장 AI 조직 신설…3분기 영업익 804억",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA4QWVVcjZFaGVReVI5YkxqbHV1QklxZm1TQzNCM3NRaUdVS2FxeGJWdndFWHM5Ym8wRmZTRXJ0OXZYZG5nZjJrc2phSUozN1lseXZfZ0cwdjVKZkltb2R2MXA4VUVNUlE?oc=5",
+      "publisher": "자본시장뉴스",
+      "pubDate": "Fri, 04 Dec 2026 04:30:00 GMT",
+      "keyVisual": null,
+      "activityType": "언론보도",
+      "eventDate": null,
+      "location": null,
+      "format": "보도자료 배포",
+      "slogan": null,
+      "keyMessage": "SK AX가 현장 AI 조직을 신설하고 3분기 영업이익 804억 원을 달성했음을 알리는 언론보도입니다.",
+      "anomaly": {
+        "statisticalSpike": false,
+        "llmNote": null
+      },
+      "processedAt": "2026-12-10T09:13:20.363Z"
     },
     {
       "id": "95841e67202da2a1",
@@ -2354,7 +2684,7 @@
       "slogan": null,
       "keyMessage": "SK AX의 인사 소식을 알리는 보도 내용입니다.",
       "anomaly": {
-        "statisticalSpike": true,
+        "statisticalSpike": false,
         "llmNote": "기존의 AI·AX 산학협력 및 사업 활동과 달리 임직원 인사 관련 소식을 전하고 있습니다."
       },
       "processedAt": "2026-12-05T08:00:39.569Z"
@@ -2398,7 +2728,7 @@
       "slogan": null,
       "keyMessage": "기사 본문에 뉴스레터 구독 안내 문구만 포함되어 있어 SK AX의 구체적인 마케팅 활동 내용과 핵심 메시지를 확인할 수 없습니다.",
       "anomaly": {
-        "statisticalSpike": true,
+        "statisticalSpike": false,
         "llmNote": null
       },
       "processedAt": "2026-12-05T08:00:14.311Z"
@@ -2420,7 +2750,7 @@
       "slogan": null,
       "keyMessage": "SK AX가 제조 AI 및 AX FDE 조직을 신설하는 2027년 인사 및 조직개편을 단행했습니다.",
       "anomaly": {
-        "statisticalSpike": true,
+        "statisticalSpike": false,
         "llmNote": null
       },
       "processedAt": "2026-12-08T07:04:43.311Z"
@@ -2464,7 +2794,7 @@
       "slogan": null,
       "keyMessage": "SK AX는 제조 AI 전담조직과 현장 맞춤형 엔지니어 조직인 'AX FDE'를 신설하여 고객사의 인공지능 전환(AX) 성과를 신속히 확산하는 조직개편을 단행했습니다.",
       "anomaly": {
-        "statisticalSpike": true,
+        "statisticalSpike": false,
         "llmNote": null
       },
       "processedAt": "2026-12-06T02:03:48.076Z"
@@ -2508,7 +2838,7 @@
       "slogan": null,
       "keyMessage": "SK AX가 제조 현장의 인공지능 전환(AX) 지원과 피지컬 AI 사업 강화를 위해 전담 조직 및 고객사 현장 지원(FDE) 조직을 신설하는 조직개편을 단행했다.",
       "anomaly": {
-        "statisticalSpike": true,
+        "statisticalSpike": false,
         "llmNote": null
       },
       "processedAt": "2026-12-05T08:00:24.013Z"
@@ -2574,7 +2904,7 @@
       "slogan": null,
       "keyMessage": "SK AX가 제조 현장의 인공지능 전환(AX)을 전담하는 조직을 신설하는 2027년 조직개편을 단행했습니다.",
       "anomaly": {
-        "statisticalSpike": true,
+        "statisticalSpike": false,
         "llmNote": null
       },
       "processedAt": "2026-12-06T02:03:59.316Z"
@@ -2640,7 +2970,7 @@
       "slogan": null,
       "keyMessage": "SK AX가 피지컬 AI 전담 조직 신설 및 AX FDE 구축 등 2027년 조직개편을 단행하여 그룹 제조 멤버사의 자율형 공장 구축과 AX 가속화를 추진한다.",
       "anomaly": {
-        "statisticalSpike": true,
+        "statisticalSpike": false,
         "llmNote": "기존 산학협력 활동과 달리 피지컬 AI 전담 조직 신설 및 로봇 사업 강화를 위한 대규모 내부 조직개편 내용을 다루고 있습니다."
       },
       "processedAt": "2026-12-05T08:01:03.551Z"
@@ -2662,7 +2992,7 @@
       "slogan": null,
       "keyMessage": "SK AX가 제조 AI와 FDE 전문조직을 신설하고 신임 임원 3명을 선임했습니다.",
       "anomaly": {
-        "statisticalSpike": true,
+        "statisticalSpike": false,
         "llmNote": "기존 산학협력 중심의 활동과 달리 내부 전문조직 신설 및 임원 선임을 통한 기술 역량 강화 소식입니다."
       },
       "processedAt": "2026-12-05T08:00:55.415Z"
@@ -2684,7 +3014,7 @@
       "slogan": null,
       "keyMessage": "SK AX의 인사 소식을 알리는 언론보도입니다.",
       "anomaly": {
-        "statisticalSpike": true,
+        "statisticalSpike": false,
         "llmNote": null
       },
       "processedAt": "2026-12-05T08:00:46.979Z"
@@ -2706,7 +3036,7 @@
       "slogan": null,
       "keyMessage": "SK AX가 피지컬 AI 전담 조직 및 AX FDE 조직을 신설하는 조직개편을 단행하고 고객사의 AI 전환(AX) 지원을 대폭 강화한다.",
       "anomaly": {
-        "statisticalSpike": true,
+        "statisticalSpike": false,
         "llmNote": "기존의 산학협력 중심 활동에서 벗어나 피지컬 AI 및 FDE 조직을 신설하며 고객 현장 중심의 대대적인 AX 조직개편을 단행했다는 점에서 차별화됩니다."
       },
       "processedAt": "2026-12-05T08:01:11.209Z"
