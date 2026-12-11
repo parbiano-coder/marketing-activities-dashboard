@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T09:13:50.959Z",
+  "updatedAt": "2026-12-11T10:49:58.483Z",
   "categories": [
     "IT 서비스",
     "디지털 금융"
@@ -94,6 +94,270 @@
   ],
   "activities": [
     {
+      "id": "b5630045d633e95a",
+      "company": "네이버",
+      "category": "IT 서비스",
+      "sourceType": "news",
+      "title": "[단독] 네이버, AI 에이전트 ‘버드’ 다음 주 출시한다",
+      "link": "https://www.chosun.com/economy/tech_it/2026/12/11/TIHUFCEZAJBF5LT7TCRRUKWK4M/",
+      "publisher": "조선일보",
+      "pubDate": "Fri, 11 Dec 2026 06:46:05 GMT",
+      "keyVisual": "https://www.chosun.com/resizer/v2/HAYDONLFG5RDKNTGGMYWMOBRME.jpg?auth=502ce9c66c061363f454e8a4870f99651b6e5976e09369f4ac73a13579680c93&width=720&height=378&smart=true",
+      "activityType": "신제품·서비스 출시",
+      "eventDate": null,
+      "location": null,
+      "format": null,
+      "slogan": null,
+      "keyMessage": "네이버가 신규 AI 에이전트 서비스인 '버드'를 다음 주에 공식 출시할 예정이다.",
+      "anomaly": {
+        "statisticalSpike": true,
+        "llmNote": null
+      },
+      "processedAt": "2026-12-11T10:49:08.764Z"
+    },
+    {
+      "id": "a98c8a9b4941aab5",
+      "company": "LG CNS",
+      "category": "IT 서비스",
+      "sourceType": "news",
+      "title": "LG CNS·엔솔·전자 침해 연관성 파악…정부, 민관합동조사단 출범",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9pSmZSWmx0dVJHdERFLUp4S04zUVR5SU8xdkVHRTVLeFRWVkpnTk1RTlRXRnpYdHE4RDFRaTJ2M1A2c28wSGpGNVlSMTB5cjduZDU1aEN5TXl0UFB0dXFkUEJxRWVyYnV3QlNnd3Nn?oc=5",
+      "publisher": "알파경제",
+      "pubDate": "Fri, 11 Dec 2026 06:17:32 GMT",
+      "keyVisual": null,
+      "activityType": "언론보도",
+      "eventDate": null,
+      "location": null,
+      "format": null,
+      "slogan": null,
+      "keyMessage": "LG CNS, LG에너지솔루션, LG전자 사이버 침해 간 연관성을 파악하기 위해 정부가 민관합동조사단을 출범했습니다.",
+      "anomaly": {
+        "statisticalSpike": false,
+        "llmNote": null
+      },
+      "processedAt": "2026-12-11T10:47:20.570Z"
+    },
+    {
+      "id": "e37a36114db98c44",
+      "company": "삼성SDS",
+      "category": "IT 서비스",
+      "sourceType": "news",
+      "title": "AI 해킹 확산에 기업 보안 점검 늘어…삼성SDS·LG CNS, '특수' 앞 시험대",
+      "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxObHBEODJQdVJFbU9MUmFXazlPZm1kd09OWlRxZWhFMWYtc1FyOXVDRVllNEprYU5wZFloYTZ1NWltQU8wU1k3eFh3VlpTWXhqXzE3R1lMSkhJVDJEajlFZUFQSmY1U0sxQUx6a0Q2THduYzRsQkpFWWJwZXNldkYwRWZBRlFQdmhTTzNOZ0V4b3h1dXBiMGJURl9GSF9HVFdfN2J2dVNqaTNlQ01EYkR1R3BTNUxLZlZfTlI2Ymkwd0NnWFZDQ3hPQmlDLTdZWFRNM2ZIYm4xMXpNeFNWY2tXRDhuZmxKNV9ENThiemZnMnZyNlhwX2d2aw?oc=5",
+      "publisher": "데일리안",
+      "pubDate": "Fri, 11 Dec 2026 05:57:00 GMT",
+      "keyVisual": null,
+      "activityType": "언론보도",
+      "eventDate": null,
+      "location": null,
+      "format": null,
+      "slogan": null,
+      "keyMessage": "AI 해킹 확산으로 기업 보안 점검 수요가 증가함에 따라 삼성SDS와 LG CNS가 보안 특수를 맞아 시험대에 올랐다는 언론보도입니다.",
+      "anomaly": {
+        "statisticalSpike": false,
+        "llmNote": null
+      },
+      "processedAt": "2026-12-11T10:46:37.350Z"
+    },
+    {
+      "id": "e37a36114db98c44",
+      "company": "LG CNS",
+      "category": "IT 서비스",
+      "sourceType": "news",
+      "title": "AI 해킹 확산에 기업 보안 점검 늘어…삼성SDS·LG CNS, '특수' 앞 시험대",
+      "link": "https://www.dailian.co.kr/news/view/1726300/AI-%ED%95%B4%ED%82%B9-%ED%99%95%EC%82%B0-%EA%B8%B0%EC%97%85-%EB%B3%B4%EC%95%88-%EC%A0%90%EA%B2%80-%EB%8A%98%EC%96%B4-2026",
+      "publisher": "데일리안",
+      "pubDate": "Fri, 11 Dec 2026 05:57:00 GMT",
+      "keyVisual": "https://cdnimage.dailian.co.kr/news/202612/news_1796968474018_1726300_m_1.png",
+      "activityType": "기타",
+      "eventDate": null,
+      "location": null,
+      "format": null,
+      "slogan": null,
+      "keyMessage": "AI 해킹 확산에 기업 보안 점검 늘어…삼성SDS·LG CNS, '특수' 앞 시험대",
+      "anomaly": {
+        "statisticalSpike": false,
+        "llmNote": null
+      },
+      "processedAt": "2026-12-11T10:49:03.210Z"
+    },
+    {
+      "id": "cf0facc897e9cf4b",
+      "company": "LG CNS",
+      "category": "IT 서비스",
+      "sourceType": "news",
+      "title": "LG CNS·LG엔솔 6일, LG전자 8일…해킹 신고 ‘이틀 차’ 이유는",
+      "link": "https://newsfield.net/lg-cns%C2%B7lg%EC%97%94%EC%86%94-6%EC%9D%BC-lg%EC%A0%84%EC%9E%90-8%EC%9D%BC%ED%95%B4%ED%82%B9-%EC%8B%A0%EA%B3%A0-%EC%9D%B4%ED%8B%80-%EC%B0%A8-%EC%9D%B4%EC%9C%A0%EB%8A%94/",
+      "publisher": "뉴스필드",
+      "pubDate": "Fri, 11 Dec 2026 05:24:03 GMT",
+      "keyVisual": "https://newsfield.net/wp-content/uploads/2026/12/LG%EC%A0%84%EC%9E%90_%EB%B3%B4%EC%95%88%EC%82%AC%EA%B3%A0_%ED%95%B5%EC%8B%AC%ED%91%9C%EC%8B%9C.png",
+      "activityType": "언론보도",
+      "eventDate": null,
+      "location": null,
+      "format": null,
+      "slogan": null,
+      "keyMessage": "LG CNS를 비롯한 LG 계열사의 사이버 침해사고와 관련해 정부가 민관합동조사단을 구성하고 사고 원인 및 계열사간 신고 시점 차이 경위에 대한 조사에 착수했다.",
+      "anomaly": {
+        "statisticalSpike": false,
+        "llmNote": null
+      },
+      "processedAt": "2026-12-11T10:48:06.794Z"
+    },
+    {
+      "id": "4224bd59246db956",
+      "company": "네이버",
+      "category": "IT 서비스",
+      "sourceType": "news",
+      "title": "인트라밴, 네이버 정비 예약 서비스 출범… 차주·정비소 수수료 없이 연결",
+      "link": "https://www.donga.com/news/List/article/all/20261211/135183887/2",
+      "publisher": "동아일보",
+      "pubDate": "Fri, 11 Dec 2026 05:17:47 GMT",
+      "keyVisual": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/11/135183849.2.png",
+      "activityType": "파트너십·제휴",
+      "eventDate": "12월 22일",
+      "location": "경기 하남시 인트라밴 본사",
+      "format": "기자간담회 및 서비스 연동",
+      "slogan": null,
+      "keyMessage": "네이버 스마트플레이스와 인트라밴의 정비관리 솔루션을 연동하여 차주와 정비소를 수수료 없이 연결하는 자동차 정비 예약 서비스를 출범했다.",
+      "anomaly": {
+        "statisticalSpike": true,
+        "llmNote": "최근 AI 인프라, 글로벌 진출, 물류 커머스 중심의 대형 전략 발표와 달리 오프라인 자동차 정비 시장으로 스마트플레이스 예약 생태계를 확장하는 파트너십 활동이다."
+      },
+      "processedAt": "2026-12-11T10:49:28.156Z"
+    },
+    {
+      "id": "e247ce3767f3de6d",
+      "company": "LG CNS",
+      "category": "IT 서비스",
+      "sourceType": "news",
+      "title": "LG CNS·LG엔솔·LG전자 침해조사 민관합동조사단 구성",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5YdUFPM2xpNHVoUHJjdEY3TG1iSEYySHNmd2RtNkFicjdhTjRQUVIzcEw3ZUZjWms3SFRnT3hDQklDOGtnbHhCenpIRnR6Rl9VV2VsdEM0V2J5UWhNamQ4a2F0RmRPTDN3NVJV?oc=5",
+      "publisher": "보안뉴스",
+      "pubDate": "Fri, 11 Dec 2026 02:01:16 GMT",
+      "keyVisual": null,
+      "activityType": "언론보도",
+      "eventDate": null,
+      "location": null,
+      "format": null,
+      "slogan": null,
+      "keyMessage": "LG CNS, LG엔솔, LG전자의 사이버 침해 사건 조사를 위해 민관합동조사단이 구성되었다.",
+      "anomaly": {
+        "statisticalSpike": false,
+        "llmNote": null
+      },
+      "processedAt": "2026-12-11T10:47:05.171Z"
+    },
+    {
+      "id": "e82071142c24eb36",
+      "company": "네이버",
+      "category": "IT 서비스",
+      "sourceType": "news",
+      "title": "네이버페이, 스타벅스 QR 결제 지원…20% 할인·적립",
+      "link": "https://www.news1.kr/it-science/internet-platform/6383597",
+      "publisher": "뉴스1",
+      "pubDate": "Fri, 11 Dec 2026 00:57:00 GMT",
+      "keyVisual": "https://i3n.news1.kr/system/photos/2026/12/11/8258787/high.jpg",
+      "activityType": "신제품·서비스 출시",
+      "eventDate": null,
+      "location": null,
+      "format": null,
+      "slogan": null,
+      "keyMessage": "네이버페이가 스타벅스에서 QR 결제 서비스를 지원하며 20% 할인 및 적립 혜택을 제공한다.",
+      "anomaly": {
+        "statisticalSpike": true,
+        "llmNote": "최근 AI 인프라, 물류 자회사 신설, 해외 사업 등 B2B·글로벌 전략 중심 발표와 달리 B2C 핀테크 결제 제휴 및 프로모션 활동입니다."
+      },
+      "processedAt": "2026-12-11T10:49:45.427Z"
+    },
+    {
+      "id": "21a4ac66c54a5bcb",
+      "company": "네이버",
+      "category": "IT 서비스",
+      "sourceType": "news",
+      "title": "스타벅스, 매장에 네이버페이 QR 결제 도입 - 머니투데이",
+      "link": "https://www.mt.co.kr/living/2026/12/11/2026121109003429508",
+      "publisher": "머니투데이",
+      "pubDate": "Fri, 11 Dec 2026 00:17:18 GMT",
+      "keyVisual": "https://thumb.mt.co.kr/cdn-cgi/image/f=avif/21/2026/12/2026121109003429508_1.jpg",
+      "activityType": "파트너십·제휴",
+      "eventDate": null,
+      "location": null,
+      "format": "오프라인 결제 도입 및 공동 프로모션",
+      "slogan": null,
+      "keyMessage": "스타벅스 코리아가 매장 결제 수단으로 네이버페이 QR 결제를 새로 도입하고 포인트 적립 및 음료 할인 등 공동 프로모션을 진행한다.",
+      "anomaly": {
+        "statisticalSpike": true,
+        "llmNote": "AI 인프라, 물류, 글로벌 진출 등 B2B 및 대형 전략 중심인 최근 활동과 달리, 금융·결제 부문의 실생활 오프라인 사용자 접점 확대를 위한 제휴 마케팅 활동입니다."
+      },
+      "processedAt": "2026-12-11T10:49:35.430Z"
+    },
+    {
+      "id": "41de50f2f30584ef",
+      "company": "삼성SDS",
+      "category": "IT 서비스",
+      "sourceType": "news",
+      "title": "[역사속 오늘리뷰] 삼성SDS, 네이버 무료 보급 나서",
+      "link": "https://www.financialreview.co.kr/news/articleView.html?idxno",
+      "publisher": "파이낸셜리뷰",
+      "pubDate": "Fri, 11 Dec 2026 00:03:25 GMT",
+      "keyVisual": null,
+      "activityType": "언론보도",
+      "eventDate": null,
+      "location": null,
+      "format": null,
+      "slogan": null,
+      "keyMessage": "삼성SDS가 과거 네이버를 무료로 보급했던 역사적 사실을 조명한 기사입니다.",
+      "anomaly": {
+        "statisticalSpike": false,
+        "llmNote": "최근 주요 관심사인 AI·보안 사업 및 주가·브랜드평판 관련 보도와 달리 과거의 서비스 보급 역사를 조명한 회고성 기사입니다."
+      },
+      "processedAt": "2026-12-11T10:46:56.272Z"
+    },
+    {
+      "id": "8d4e7291d7d9f591",
+      "company": "네이버",
+      "category": "IT 서비스",
+      "sourceType": "news",
+      "title": "KBS 뉴스",
+      "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd",
+      "publisher": "KBS 뉴스",
+      "pubDate": "Thu, 10 Dec 2026 21:57:00 GMT",
+      "keyVisual": "//news.kbs.co.kr/resource/image/common/img_meta.png",
+      "activityType": "기타",
+      "eventDate": null,
+      "location": null,
+      "format": null,
+      "slogan": null,
+      "keyMessage": "제공된 본문은 네이버의 마케팅 활동에 관한 내용이 없으며 KBS 뉴스의 저작권 및 웹사이트 하단 정보만 포함하고 있습니다.",
+      "anomaly": {
+        "statisticalSpike": true,
+        "llmNote": null
+      },
+      "processedAt": "2026-12-11T10:49:18.232Z"
+    },
+    {
+      "id": "0ee5f8827908f37d",
+      "company": "LG CNS",
+      "category": "IT 서비스",
+      "sourceType": "news",
+      "title": "서울Pn",
+      "link": "https://go.seoul.co.kr/",
+      "publisher": "서울Pn",
+      "pubDate": "Thu, 10 Dec 2026 13:03:12 GMT",
+      "keyVisual": "//imggo.seoul.co.kr/img/go_share.png",
+      "activityType": "기타",
+      "eventDate": null,
+      "location": null,
+      "format": null,
+      "slogan": null,
+      "keyMessage": "제시된 기사 본문에 LG CNS와 관련된 마케팅 활동 내용이 명시되어 있지 않습니다.",
+      "anomaly": {
+        "statisticalSpike": false,
+        "llmNote": "최근 활동들이 LG CNS의 보안 파이프라인 및 침해 이슈 중심인 것과 달리 해당 기사에는 LG CNS 관련 내용이 전혀 언급되어 있지 않습니다."
+      },
+      "processedAt": "2026-12-11T10:47:12.065Z"
+    },
+    {
       "id": "824676a0106eac11",
       "company": "네이버",
       "category": "IT 서비스",
@@ -110,7 +374,7 @@
       "slogan": null,
       "keyMessage": "메타 '뮤즈' 출시 등 글로벌 빅테크의 AI 에이전트 시장 선점 경쟁이 격화되는 가운데, 네이버는 이달 '통합 AI 에이전트'를 선보이며 시장 대응에 나선다.",
       "anomaly": {
-        "statisticalSpike": false,
+        "statisticalSpike": true,
         "llmNote": null
       },
       "processedAt": "2026-12-10T09:13:39.150Z"
@@ -154,7 +418,7 @@
       "slogan": null,
       "keyMessage": "네이버가 물류 전문 자회사 '네이버로직스'를 신설하고 대형 물류센터 구축을 통해 새벽배송을 확대하는 등 이커머스 배송 경쟁력 강화 전략을 발표했다.",
       "anomaly": {
-        "statisticalSpike": false,
+        "statisticalSpike": true,
         "llmNote": "최근 AI 팩토리 및 사우디 진출, IP 확장 등 기술·글로벌 전략에 집중하던 흐름과 달리 물류 자회사를 신설하고 물리적 배송망 확대를 직접 추진하는 이커머스 물류 전략을 발표한 점이 특이하다."
       },
       "processedAt": "2026-12-10T09:13:33.613Z"
@@ -308,7 +572,7 @@
       "slogan": null,
       "keyMessage": "이해진 네이버 글로벌투자책임자가 회사의 새로운 성장 동력으로 'AI 팩토리'와 '사우디 사업'을 강조했습니다.",
       "anomaly": {
-        "statisticalSpike": false,
+        "statisticalSpike": true,
         "llmNote": "최근 소셜·지자체 홍보나 커머스 경쟁 관련 이슈와 달리, 창업자가 직접 AI 팩토리 및 사우디 사업 등 대규모 미래 성장 전략을 강조했습니다."
       },
       "processedAt": "2026-12-09T08:05:51.666Z"
@@ -352,7 +616,7 @@
       "slogan": null,
       "keyMessage": "네이버웹툰, 게임·애니로 'IP 선순환'…오프 플랫폼 확장",
       "anomaly": {
-        "statisticalSpike": false,
+        "statisticalSpike": true,
         "llmNote": null
       },
       "processedAt": "2026-12-09T08:04:54.229Z"
@@ -374,7 +638,7 @@
       "slogan": null,
       "keyMessage": "이해진 네이버 이사회 의장이 그룹 연례 워크숍에서 AI 인프라 사업('AI 팩토리')과 사우디아라비아 진출 사업의 중요성을 강조하며 수익원 다변화와 전략적 대응을 주문했다.",
       "anomaly": {
-        "statisticalSpike": false,
+        "statisticalSpike": true,
         "llmNote": "블로그 메이트 선정이나 커머스 시장 경쟁 이슈 위주였던 최근 소식들과 달리, 본사 및 계열사 최상위 경영진이 집결하여 AI 인프라와 사우디 사업 등 대형 해외/인프라 전략을 논의했다는 점에서 차별화됩니다."
       },
       "processedAt": "2026-12-09T08:05:44.652Z"
@@ -418,7 +682,7 @@
       "slogan": null,
       "keyMessage": "네이버가 AI 시대에 직접 경험한 지식과 전문성을 갖춘 창작자를 지원하는 '네이버 메이트'의 시범 운영 기간을 내년 6월까지 연장하고 정교한 선정 모델을 구축한다.",
       "anomaly": {
-        "statisticalSpike": false,
+        "statisticalSpike": true,
         "llmNote": null
       },
       "processedAt": "2026-12-09T08:03:50.908Z"
@@ -440,7 +704,7 @@
       "slogan": null,
       "keyMessage": "[단독] 네이버, 이해진 의장 주재 전략 워크숍… “창업자가 뛰지 않으면 안 될 만큼 업계 급변”",
       "anomaly": {
-        "statisticalSpike": false,
+        "statisticalSpike": true,
         "llmNote": null
       },
       "processedAt": "2026-12-09T08:05:25.818Z"
@@ -462,7 +726,7 @@
       "slogan": null,
       "keyMessage": "네이버가 AI가 대체할 수 없는 인간 창작자의 가치를 높이 평가하고 창작자 지원을 위해 80억 원을 투입했습니다.",
       "anomaly": {
-        "statisticalSpike": false,
+        "statisticalSpike": true,
         "llmNote": null
       },
       "processedAt": "2026-12-09T08:03:42.582Z"
@@ -484,7 +748,7 @@
       "slogan": null,
       "keyMessage": "지디넷코리아의 뉴스레터 구독 신청 안내 내용으로 네이버의 직접적인 마케팅 활동 정보는 포함되어 있지 않습니다.",
       "anomaly": {
-        "statisticalSpike": false,
+        "statisticalSpike": true,
         "llmNote": null
       },
       "processedAt": "2026-12-09T08:03:33.946Z"
@@ -506,7 +770,7 @@
       "slogan": null,
       "keyMessage": "네이버클라우드가 국방 AI 전용 데이터센터 완공 전 인프라 공백을 메우기 위해 민간 데이터센터와 군 폐쇄망을 병행 활용하는 하이브리드 인프라 구축 방안을 제안했습니다.",
       "anomaly": {
-        "statisticalSpike": false,
+        "statisticalSpike": true,
         "llmNote": "기존 지자체 블로그 제휴나 커머스 관련 소식과 달리 국방 분야 AI 인프라 구축을 위한 B2G 하이브리드 전략을 공식 제안했다는 점에서 차별화됩니다."
       },
       "processedAt": "2026-12-09T08:06:03.004Z"
@@ -622,6 +886,28 @@
       "processedAt": "2026-12-09T05:17:55.879Z"
     },
     {
+      "id": "e1de063b8aa736fd",
+      "company": "삼성SDS",
+      "category": "IT 서비스",
+      "sourceType": "news",
+      "title": "\"삼성전자 살 때 같이 좀 살걸\"…11거래일 연속 오른 '이 종목'[이주의 관.종]",
+      "link": "https://view.asiae.co.kr/article/2026120815351425702",
+      "publisher": "아시아경제",
+      "pubDate": "Tue, 08 Dec 2026 22:12:00 GMT",
+      "keyVisual": "https://cphoto.asiae.co.kr/listimglink/1/2026120910082439641_1796778504.jpg",
+      "activityType": "언론보도",
+      "eventDate": null,
+      "location": null,
+      "format": null,
+      "slogan": null,
+      "keyMessage": "삼성SDS가 AI 보안 분야의 기술 협력, AIDC 인프라 확충, 로봇 SI 등 신성장 동력에 힘입어 11거래일 연속 주가가 상승하며 시장에서 재평가를 받고 있다는 내용의 보도입니다.",
+      "anomaly": {
+        "statisticalSpike": false,
+        "llmNote": null
+      },
+      "processedAt": "2026-12-11T10:46:47.009Z"
+    },
+    {
       "id": "707296c602dfcdae",
       "company": "네이버",
       "category": "IT 서비스",
@@ -638,7 +924,7 @@
       "slogan": null,
       "keyMessage": "[단독] 네이버, ‘AI슬롭’ 거르는 시스템 개발...저품질 게시물 노출 90% 감소",
       "anomaly": {
-        "statisticalSpike": false,
+        "statisticalSpike": true,
         "llmNote": null
       },
       "processedAt": "2026-12-09T08:04:22.854Z"
@@ -686,6 +972,28 @@
         "llmNote": null
       },
       "processedAt": "2026-12-09T08:02:35.711Z"
+    },
+    {
+      "id": "287d8db942606b6b",
+      "company": "LG CNS",
+      "category": "IT 서비스",
+      "sourceType": "news",
+      "title": "LG CNS 클라우드PC 침해 의심...VDI 공급업체 '노심초사'",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBsc0t3dXpwZ1MxaVV5MzM4dDBvQnhna2VlallVanQtX1hhQXZwSmUyNmdoNWU3eERhVkRsbGNZa1VneE5JRmUxZUFDaG9KRGRiY1ozSndla3BENXp0eXZxb1h6WElIUQ?oc=5",
+      "publisher": "디일렉",
+      "pubDate": "Tue, 08 Dec 2026 09:08:56 GMT",
+      "keyVisual": null,
+      "activityType": "언론보도",
+      "eventDate": null,
+      "location": null,
+      "format": null,
+      "slogan": null,
+      "keyMessage": "LG CNS의 클라우드PC 환경에서 사이버 침해 정황이 의심됨에 따라 관련 VDI 공급업체들이 상황을 주시하고 있다.",
+      "anomaly": {
+        "statisticalSpike": false,
+        "llmNote": null
+      },
+      "processedAt": "2026-12-11T10:48:19.709Z"
     },
     {
       "id": "5340b6a3af453f6c",
@@ -858,7 +1166,7 @@
       "slogan": null,
       "keyMessage": "성낙인 창녕군수 \"네이버 메이트 국내여행 부문 첫 선정\"",
       "anomaly": {
-        "statisticalSpike": false,
+        "statisticalSpike": true,
         "llmNote": null
       },
       "processedAt": "2026-12-08T07:06:28.537Z"
@@ -968,7 +1276,7 @@
       "slogan": null,
       "keyMessage": "창녕군 공식 블로그, 네이버 메이트 국내여행 부문 첫 선정",
       "anomaly": {
-        "statisticalSpike": false,
+        "statisticalSpike": true,
         "llmNote": null
       },
       "processedAt": "2026-12-08T07:05:56.250Z"
@@ -1012,7 +1320,7 @@
       "slogan": null,
       "keyMessage": "경남도 블로그, ‘네이버 메이트’ 7회 연속 선정…AI 검색 인용 640만 회 돌파",
       "anomaly": {
-        "statisticalSpike": false,
+        "statisticalSpike": true,
         "llmNote": null
       },
       "processedAt": "2026-12-08T07:06:59.755Z"
@@ -1342,7 +1650,7 @@
       "slogan": null,
       "keyMessage": "세 차례 밀린 네이버-두나무 결합…결국 무산 가능성 커졌다",
       "anomaly": {
-        "statisticalSpike": false,
+        "statisticalSpike": true,
         "llmNote": null
       },
       "processedAt": "2026-12-08T07:07:10.120Z"
@@ -1474,7 +1782,7 @@
       "slogan": null,
       "keyMessage": "\"네이버·쿠팡 긴장하라\"…틱톡, 1조원 들고 한국 쇼핑시장 상륙",
       "anomaly": {
-        "statisticalSpike": false,
+        "statisticalSpike": true,
         "llmNote": null
       },
       "processedAt": "2026-12-08T08:00:01.484Z"
@@ -1496,7 +1804,7 @@
       "slogan": null,
       "keyMessage": "네이버 통합교섭 갈등, 중앙노동위로…노조 \"재심 청구\"",
       "anomaly": {
-        "statisticalSpike": false,
+        "statisticalSpike": true,
         "llmNote": null
       },
       "processedAt": "2026-12-08T08:00:41.919Z"
@@ -1518,7 +1826,7 @@
       "slogan": null,
       "keyMessage": "네이버 '피클' 막고 자체 AI 에이전트 출시 임박, 'AI 비서' 주도권 싸움 본격화",
       "anomaly": {
-        "statisticalSpike": false,
+        "statisticalSpike": true,
         "llmNote": null
       },
       "processedAt": "2026-12-08T08:00:18.543Z"
@@ -1540,7 +1848,7 @@
       "slogan": null,
       "keyMessage": "네이버 허위 방문 후기 2만8천여건, 검색 순위 조작…40대 실형 | 연합뉴스",
       "anomaly": {
-        "statisticalSpike": false,
+        "statisticalSpike": true,
         "llmNote": null
       },
       "processedAt": "2026-12-08T08:00:11.679Z"
@@ -1584,7 +1892,7 @@
       "slogan": null,
       "keyMessage": "네이버 노조, ‘통합 교섭 요구’ 기각되자 중노위에 재심 청구",
       "anomaly": {
-        "statisticalSpike": false,
+        "statisticalSpike": true,
         "llmNote": null
       },
       "processedAt": "2026-12-08T08:00:29.973Z"
@@ -1628,10 +1936,54 @@
       "slogan": null,
       "keyMessage": "- 부산일보",
       "anomaly": {
-        "statisticalSpike": false,
+        "statisticalSpike": true,
         "llmNote": null
       },
       "processedAt": "2026-12-08T08:00:33.366Z"
+    },
+    {
+      "id": "6dc69949242398a9",
+      "company": "LG CNS",
+      "category": "IT 서비스",
+      "sourceType": "news",
+      "title": "LG 계열사 해킹 정황…LG CNS \"클라우드PC 접속 중단\"",
+      "link": "https://news.einfomax.co.kr/news/articleView.html?idxno",
+      "publisher": "연합인포맥스",
+      "pubDate": "Mon, 07 Dec 2026 04:32:00 GMT",
+      "keyVisual": null,
+      "activityType": "언론보도",
+      "eventDate": null,
+      "location": null,
+      "format": null,
+      "slogan": null,
+      "keyMessage": "LG 계열사의 해킹 정황이 포착되어 LG CNS가 클라우드PC 접속을 중단했다.",
+      "anomaly": {
+        "statisticalSpike": false,
+        "llmNote": null
+      },
+      "processedAt": "2026-12-11T10:48:30.716Z"
+    },
+    {
+      "id": "14987c3c271b7a8e",
+      "company": "LG CNS",
+      "category": "IT 서비스",
+      "sourceType": "news",
+      "title": "LG CNS도 사이버 공격 의심‥LG전자 등 관련 계열사들 클라우드 중단",
+      "link": "https://imnews.imbc.com/news/2026/econo/article/6871493_36932.html",
+      "publisher": "MBC 뉴스",
+      "pubDate": "Mon, 07 Dec 2026 04:24:54 GMT",
+      "keyVisual": "https://image.imnews.imbc.com/news/2026/econo/article/__icsFiles/afieldfile/2026/12/07/jse_20261207_11.jpg",
+      "activityType": "언론보도",
+      "eventDate": "2026-12-07",
+      "location": null,
+      "format": "언론보도",
+      "slogan": null,
+      "keyMessage": "LG CNS가 일부 계열사의 클라우드 PC 환경에서 사이버 침해 의심 정황을 확인하고 예방적 조치로 관련 시스템을 차단한 뒤 비상 대응 및 복구 작업을 진행 중이라고 밝혔습니다.",
+      "anomaly": {
+        "statisticalSpike": false,
+        "llmNote": null
+      },
+      "processedAt": "2026-12-11T10:48:14.136Z"
     },
     {
       "id": "ba30b6bd652c590a",
@@ -2134,7 +2486,7 @@
       "slogan": null,
       "keyMessage": "네이버페이가 내년부터 오프라인 단말기에서 상시 포인트 적립 서비스를 제공하며 토스와의 오프라인 결제 시장 경쟁을 강화합니다.",
       "anomaly": {
-        "statisticalSpike": false,
+        "statisticalSpike": true,
         "llmNote": null
       },
       "processedAt": "2026-12-06T02:04:16.175Z"
@@ -2156,7 +2508,7 @@
       "slogan": null,
       "keyMessage": "네이버가 AI 서비스 수익화를 본격화하기 위해 AI 탭 영역에 광고 상품을 도입합니다.",
       "anomaly": {
-        "statisticalSpike": false,
+        "statisticalSpike": true,
         "llmNote": null
       },
       "processedAt": "2026-12-06T08:00:23.754Z"
@@ -2178,7 +2530,7 @@
       "slogan": null,
       "keyMessage": "네이버페이가 안면인식 기술 기반 결제 서비스인 '페이스사인'의 이용 혜택을 확대하는 총 6000만원 규모의 포인트 프로모션을 진행하며 오프라인 결제 시장 공략을 강화한다.",
       "anomaly": {
-        "statisticalSpike": false,
+        "statisticalSpike": true,
         "llmNote": "기존의 예약 기획전이나 제휴 대출 상품 출시와 달리 안면인식(바이오인증) 기술 기반의 오프라인 결제 서비스 저변 확대를 위한 대규모 프로모션을 전개한다는 점에서 차별화됩니다."
       },
       "processedAt": "2026-12-06T08:01:00.433Z"
@@ -2200,7 +2552,7 @@
       "slogan": null,
       "keyMessage": "네이버가 멤버십 혜택을 강점으로 내세워 쿠팡, 카카오 등 주요 이커머스 경쟁사들과 본격적인 고객 확보 경쟁을 펼치고 있습니다.",
       "anomaly": {
-        "statisticalSpike": false,
+        "statisticalSpike": true,
         "llmNote": null
       },
       "processedAt": "2026-12-06T08:01:06.158Z"
@@ -2222,7 +2574,7 @@
       "slogan": "모두의 바람을 담아낸 완성작",
       "keyMessage": "유아용품 브랜드 뉴나가 신생아 회전형 카시트 '프루 에어' 출시를 기념하여 12월 8일 네이버 쇼핑 라이브를 통해 특별 방송과 풍성한 혜택 이벤트를 진행한다.",
       "anomaly": {
-        "statisticalSpike": false,
+        "statisticalSpike": true,
         "llmNote": "네이버의 최근 주요 활동인 AI 전략이나 서비스 연동 발표와 달리 외부 브랜드의 네이버 쇼핑라이브 진행을 다룬 보도이다."
       },
       "processedAt": "2026-12-06T08:00:35.024Z"
