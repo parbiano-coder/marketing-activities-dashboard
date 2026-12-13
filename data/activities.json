@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T10:57:59.930Z",
+  "updatedAt": "2026-12-13T09:04:09.807Z",
   "categories": [
     "IT 서비스",
     "디지털 금융"
@@ -94,6 +94,160 @@
   ],
   "activities": [
     {
+      "id": "2a6698c880a08e68",
+      "company": "카카오",
+      "category": "IT 서비스",
+      "sourceType": "news",
+      "title": "모두의 AI 15일 개시…전화 에이닷올·카카오톡 톡톡박사·TV 이음큐브",
+      "link": "http://www.jemin.com/news/articleView.html?idxno",
+      "publisher": "제민일보",
+      "pubDate": "Sun, 13 Dec 2026 07:28:54 GMT",
+      "keyVisual": null,
+      "activityType": "신제품·서비스 출시",
+      "eventDate": "15일",
+      "location": null,
+      "format": null,
+      "slogan": null,
+      "keyMessage": "카카오톡 톡톡박사를 비롯한 '모두의 AI' 서비스가 15일부터 개시됩니다.",
+      "anomaly": {
+        "statisticalSpike": true,
+        "llmNote": null
+      },
+      "processedAt": "2026-12-13T09:03:02.749Z"
+    },
+    {
+      "id": "06fceea8cd290b0c",
+      "company": "네이버",
+      "category": "IT 서비스",
+      "sourceType": "news",
+      "title": "쿠팡·네이버 시대의 종말‥AI 에이전트 패권 전쟁 [분석 이 뉴스]",
+      "link": "https://imnews.imbc.com/news/2026/econo/article/10000187_36932.html",
+      "publisher": "MBC 뉴스",
+      "pubDate": "Sun, 13 Dec 2026 07:21:47 GMT",
+      "keyVisual": "https://image.imnews.imbc.com/news/2026/econo/article/__icsFiles/afieldfile/2026/12/13/384DI5vg/tmddk307_20261213_162143_e3f21f83.jpg",
+      "activityType": "신제품·서비스 출시",
+      "eventDate": null,
+      "location": null,
+      "format": null,
+      "slogan": null,
+      "keyMessage": "AI 에이전트의 시장 공습에 대응해 네이버는 이용자들을 생태계에 묶어두기 위한 자체 AI 에이전트를 이달 안에 출시할 계획이다.",
+      "anomaly": {
+        "statisticalSpike": true,
+        "llmNote": null
+      },
+      "processedAt": "2026-12-13T09:02:12.196Z"
+    },
+    {
+      "id": "9ea68dd89916513a",
+      "company": "카카오",
+      "category": "IT 서비스",
+      "sourceType": "news",
+      "title": "카카오·티맵 대리기사 건당 500원 지원안에 노조, 보상기준 올려야",
+      "link": "https://www.hani.co.kr/arti/economy/economy_general/1291772.html",
+      "publisher": "한겨레",
+      "pubDate": "Sun, 13 Dec 2026 07:01:00 GMT",
+      "keyVisual": "https://flexible.img.hani.co.kr/flexible/normal/1125/675/imgdb/child/2026/1213/53_17971445786436_20261213501295.webp",
+      "activityType": "언론보도",
+      "eventDate": null,
+      "location": "서울 영등포구 국회의원회관",
+      "format": null,
+      "slogan": null,
+      "keyMessage": "공정거래위원회가 카카오모빌리티와 티맵모빌리티의 대리운전 불공정거래 문제에 대해 대리기사 건당 500원 지원 등을 담은 동의의결 잠정안을 발표했으나, 노동계는 보상 기준과 구조 개선책이 미흡하다며 반발하고 있다.",
+      "anomaly": {
+        "statisticalSpike": true,
+        "llmNote": null
+      },
+      "processedAt": "2026-12-13T09:03:13.131Z"
+    },
+    {
+      "id": "afbddd3dc0cd8035",
+      "company": "네이버",
+      "category": "IT 서비스",
+      "sourceType": "news",
+      "title": "네이버페이, 스타벅스 QR결제 지원…SK주유소 포인트 적립도",
+      "link": "https://www.dailian.co.kr/news/view/1726711/%EB%84%A4%EC%9D%B4%EB%B2%84%ED%8E%98%EC%9D%B4-%EC%8A%A4%ED%83%80%EB%B2%85%EC%8A%A4-QR%EA%B2%B0%EC%A0%9C-%EC%A7%80%EC%9B%90SK-2026",
+      "publisher": "데일리안",
+      "pubDate": "Sun, 13 Dec 2026 05:19:00 GMT",
+      "keyVisual": "https://cdnimage.dailian.co.kr/news/202612/news_1797138268329_1726711_m_1.png",
+      "activityType": "파트너십·제휴",
+      "eventDate": null,
+      "location": null,
+      "format": "보도자료 배포",
+      "slogan": null,
+      "keyMessage": "네이버페이가 스타벅스 매장 QR결제 도입과 SK주유소 포인트 적립 혜택을 통해 오프라인 결제 및 서비스 영역을 대폭 확대한다.",
+      "anomaly": {
+        "statisticalSpike": true,
+        "llmNote": null
+      },
+      "processedAt": "2026-12-13T09:02:48.951Z"
+    },
+    {
+      "id": "3adf600b6918d08b",
+      "company": "네이버",
+      "category": "IT 서비스",
+      "sourceType": "news",
+      "title": "'20대 잡기' 나선 네이버 멤버십…3040 충성 고객은 어떻게?",
+      "link": "https://www.newsis.com/view/NISX20261213_0003906585",
+      "publisher": "뉴시스",
+      "pubDate": "Sun, 13 Dec 2026 01:36:00 GMT",
+      "keyVisual": "https://img1.newsis.com/2026/12/01/NISI20261201_0002306691_web.jpg",
+      "activityType": "신제품·서비스 출시",
+      "eventDate": null,
+      "location": null,
+      "format": null,
+      "slogan": null,
+      "keyMessage": "네이버가 멤버십 개편을 통해 20대 초반 전용 혜택인 '스무살클럽'을 신설하며 미래 충성 고객 확보에 나섰다.",
+      "anomaly": {
+        "statisticalSpike": true,
+        "llmNote": null
+      },
+      "processedAt": "2026-12-13T09:02:19.922Z"
+    },
+    {
+      "id": "bc9e299b72fc20ee",
+      "company": "네이버",
+      "category": "IT 서비스",
+      "sourceType": "news",
+      "title": "네이버 파이낸셜 매출 우상향…더 받는 브랜드 사용료, 기대효과 보니",
+      "link": "https://www.bloter.net/news/articleView.html?idxno",
+      "publisher": "블로터",
+      "pubDate": "Sun, 13 Dec 2026 00:00:00 GMT",
+      "keyVisual": null,
+      "activityType": "언론보도",
+      "eventDate": null,
+      "location": null,
+      "format": null,
+      "slogan": null,
+      "keyMessage": "네이버파이낸셜의 매출 우상향 성장에 따라 네이버가 수취하는 브랜드 사용료 증가와 그에 따른 기대효과가 조명되었다.",
+      "anomaly": {
+        "statisticalSpike": true,
+        "llmNote": null
+      },
+      "processedAt": "2026-12-13T09:02:37.889Z"
+    },
+    {
+      "id": "ecf697fa7aa981c9",
+      "company": "네이버",
+      "category": "IT 서비스",
+      "sourceType": "news",
+      "title": "명품 직매입 카드 꺼낸 네이버 포시마크…직접 소싱으로 수익성 확대 박차",
+      "link": "https://www.theguru.co.kr/news/article.html?no",
+      "publisher": "더구루",
+      "pubDate": "Sat, 12 Dec 2026 22:40:42 GMT",
+      "keyVisual": null,
+      "activityType": "신제품·서비스 출시",
+      "eventDate": null,
+      "location": null,
+      "format": null,
+      "slogan": null,
+      "keyMessage": "네이버의 북미 C2C 자회사 포시마크가 수익성을 확대하기 위해 명품 직접 소싱 및 직매입 서비스를 본격 추진합니다.",
+      "anomaly": {
+        "statisticalSpike": true,
+        "llmNote": "기존의 중고거래 중개 중심 전략에서 벗어나 명품을 직접 소싱·매입하여 수익성을 개선하려는 사업 모델 확장이 돋보입니다."
+      },
+      "processedAt": "2026-12-13T09:02:55.872Z"
+    },
+    {
       "id": "f89ad31307b08fc4",
       "company": "삼성SDS",
       "category": "IT 서비스",
@@ -114,6 +268,28 @@
         "llmNote": null
       },
       "processedAt": "2026-12-12T10:52:40.336Z"
+    },
+    {
+      "id": "3c626b22ec61124e",
+      "company": "삼성SDS",
+      "category": "IT 서비스",
+      "sourceType": "news",
+      "title": "AI發 해킹 공포에 기업들 ‘초비상’…보안株 ‘찐 수혜주’는?",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBFX0tscERMVmVBVWxBQ1lfNFZjU0RnWDBYN2FMY2V2VF9WSUlZWDY1WXRqY0cxRmw4ejlBai1wSWxidlAyM2JVYndYZnVvc3hybkh5bWJIRmlrbXc?oc=5",
+      "publisher": "에너지경제신문",
+      "pubDate": "Sat, 12 Dec 2026 00:00:00 GMT",
+      "keyVisual": null,
+      "activityType": "언론보도",
+      "eventDate": null,
+      "location": null,
+      "format": null,
+      "slogan": null,
+      "keyMessage": "AI 해킹 공포 확산으로 기업들의 보안 점검 수요가 급증하는 가운데 보안 수혜주에 대한 관심이 집중되고 있다는 내용의 언론보도입니다.",
+      "anomaly": {
+        "statisticalSpike": false,
+        "llmNote": null
+      },
+      "processedAt": "2026-12-13T08:59:37.892Z"
     },
     {
       "id": "0a13482c67de3200",
@@ -158,6 +334,72 @@
         "llmNote": "네이버의 직접적인 마케팅 활동이나 서비스 출시가 아닌 자산운용사의 ETF 포트폴리오 변경을 다룬 언론보도입니다."
       },
       "processedAt": "2026-12-12T10:55:21.611Z"
+    },
+    {
+      "id": "603e6c7961efbe64",
+      "company": "LG CNS",
+      "category": "IT 서비스",
+      "sourceType": "news",
+      "title": "[단독] 삼성도 뚫렸나… 협력사 통해 클라우드 해킹 정황 포착",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5UcnVSTUszYXpwYU82eUtZeDJzYjdVZHd1bnRPZnNqUmZhODVDZ2o1MGpqUHEzbjZmVjZHanFJUUxQa0VhaW5fbE45V1lKSEpuQzFBYUtLanJVWDd2N2hta2hwSVVBbGlBQ0l3TjlnOHHSAXRBVV95cUxQcTJ5YmlqcEdSWjg5SmJpSU1mR0NmV21PRnZUdTRhRTVFWGZGRERoeEg3QjRMME5ELWNGSXhRRnM1QTdDTjYwMERRWG5CZDlVbUszMXpFaERPMUg1T1JvOHVVOU9hZnVsS2JvNUFJX0h6c0w0Vg?oc=5",
+      "publisher": "IT조선",
+      "pubDate": "Fri, 11 Dec 2026 12:39:49 GMT",
+      "keyVisual": null,
+      "activityType": "언론보도",
+      "eventDate": null,
+      "location": null,
+      "format": null,
+      "slogan": null,
+      "keyMessage": "삼성 협력사를 통해 클라우드 해킹 정황이 포착되었다는 내용의 보도입니다.",
+      "anomaly": {
+        "statisticalSpike": true,
+        "llmNote": null
+      },
+      "processedAt": "2026-12-13T09:00:06.938Z"
+    },
+    {
+      "id": "07bbdeac260cdccb",
+      "company": "LG CNS",
+      "category": "IT 서비스",
+      "sourceType": "news",
+      "title": "현신균 LG CNS 대표 “시스템 안정성 확보…단계적 복구 추진”",
+      "link": "https://biz.heraldcorp.com/article/10967194",
+      "publisher": "헤럴드경제",
+      "pubDate": "Fri, 11 Dec 2026 09:40:00 GMT",
+      "keyVisual": "https://wimg.heraldcorp.com/news/cms/2026/12/11/news-p.v1.20261211.1ec1799574874f7eaf285a557fe7443a_P1.jpg",
+      "activityType": "기타",
+      "eventDate": null,
+      "location": null,
+      "format": null,
+      "slogan": null,
+      "keyMessage": "현신균 LG CNS 대표 “시스템 안정성 확보…단계적 복구 추진”",
+      "anomaly": {
+        "statisticalSpike": true,
+        "llmNote": null
+      },
+      "processedAt": "2026-12-13T09:01:10.463Z"
+    },
+    {
+      "id": "a8b4cf2f0f7b5cdb",
+      "company": "카카오",
+      "category": "IT 서비스",
+      "sourceType": "news",
+      "title": "[카카오모빌리티 지배력 재편] 美 상장에 미칠 영향은",
+      "link": "https://v.daum.net/v/XCtSNf6bxO",
+      "publisher": "Daum",
+      "pubDate": "Fri, 11 Dec 2026 09:33:07 GMT",
+      "keyVisual": "https://img1.daumcdn.net/thumb/S800x400/?fname=https://t1.daumcdn.net/news/202612/11/bloter/20261211183307474ottc.png",
+      "activityType": "언론보도",
+      "eventDate": null,
+      "location": null,
+      "format": null,
+      "slogan": null,
+      "keyMessage": "카카오모빌리티의 연결대상 회사 제외 추진과 미국 증시(ADR) 상장을 둘러싼 카카오와 TPG 간의 갈등 및 지배구조 재편이 주주 가치에 미치는 영향을 다루고 있습니다.",
+      "anomaly": {
+        "statisticalSpike": true,
+        "llmNote": "일반적인 제품 출시나 파트너십 활동과 달리, 1.5조 원 규모의 ICC 국제중재 신청 등 재무적 투자자와의 심각한 지배구조 갈등 및 법적 분쟁을 다루고 있다는 점이 특이합니다."
+      },
+      "processedAt": "2026-12-13T09:03:56.797Z"
     },
     {
       "id": "f4c98cd2d052efe0",
@@ -264,7 +506,7 @@
       "slogan": null,
       "keyMessage": "정부가 LG CNS, LG에너지솔루션, LG전자의 사이버 침해 간 연관성을 파악하기 위해 민관합동조사단을 출범했습니다.",
       "anomaly": {
-        "statisticalSpike": false,
+        "statisticalSpike": true,
         "llmNote": null
       },
       "processedAt": "2026-12-12T10:52:55.546Z"
@@ -290,6 +532,28 @@
         "llmNote": null
       },
       "processedAt": "2026-12-11T10:49:08.764Z"
+    },
+    {
+      "id": "ccfce66656d8328f",
+      "company": "네이버",
+      "category": "IT 서비스",
+      "sourceType": "news",
+      "title": "[단독]네이버 AI에이전트 이름은 '버드'…\"피클·뮤즈 한번 붙자\"",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBHWUpqck9rdm91RlZ4aEFSS282ZzQwcG9NTnByQVRsbXNBRWRkQ0w4ZHpld0QxRkdLcnk3UXFRMFFIWjk1RDdmdDBJSnNFYTIyZk5HU1IyUWZkNjdfbnhzX0pLZkVSUFJ5?oc=5",
+      "publisher": "뉴스1",
+      "pubDate": "Fri, 11 Dec 2026 06:44:22 GMT",
+      "keyVisual": null,
+      "activityType": "신제품·서비스 출시",
+      "eventDate": null,
+      "location": null,
+      "format": null,
+      "slogan": null,
+      "keyMessage": "네이버가 출시할 AI 에이전트의 명칭이 '버드'로 확인되었으며 본격적인 서비스 경쟁에 나설 예정이다.",
+      "anomaly": {
+        "statisticalSpike": true,
+        "llmNote": null
+      },
+      "processedAt": "2026-12-13T09:01:54.865Z"
     },
     {
       "id": "42b1744a9e854b6b",
@@ -330,10 +594,32 @@
       "slogan": null,
       "keyMessage": "LG CNS, LG에너지솔루션, LG전자 사이버 침해 간 연관성을 파악하기 위해 정부가 민관합동조사단을 출범했습니다.",
       "anomaly": {
-        "statisticalSpike": false,
+        "statisticalSpike": true,
         "llmNote": null
       },
       "processedAt": "2026-12-11T10:47:20.570Z"
+    },
+    {
+      "id": "ca06960059ec83c4",
+      "company": "LG CNS",
+      "category": "IT 서비스",
+      "sourceType": "news",
+      "title": "LG CNS, 클라우드PC 침해에 업무 제동…인프라 역량 시험대",
+      "link": "https://daily.hankooki.com/news/articleView.html?idxno",
+      "publisher": "데일리한국",
+      "pubDate": "Fri, 11 Dec 2026 06:13:44 GMT",
+      "keyVisual": null,
+      "activityType": "기타",
+      "eventDate": null,
+      "location": null,
+      "format": null,
+      "slogan": null,
+      "keyMessage": "LG CNS, 클라우드PC 침해에 업무 제동…인프라 역량 시험대",
+      "anomaly": {
+        "statisticalSpike": true,
+        "llmNote": null
+      },
+      "processedAt": "2026-12-13T09:00:38.438Z"
     },
     {
       "id": "e37a36114db98c44",
@@ -374,10 +660,32 @@
       "slogan": null,
       "keyMessage": "AI 해킹 확산에 기업 보안 점검 늘어…삼성SDS·LG CNS, '특수' 앞 시험대",
       "anomaly": {
-        "statisticalSpike": false,
+        "statisticalSpike": true,
         "llmNote": null
       },
       "processedAt": "2026-12-11T10:49:03.210Z"
+    },
+    {
+      "id": "2dfc9ea5214bccf1",
+      "company": "네이버",
+      "category": "IT 서비스",
+      "sourceType": "news",
+      "title": "쿠팡-네이버 '새벽 배송' 뭐가 다른데",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5leEtSSTZXcUtfRmxBa2FxWUx2TmgtVFFLYnkyV1BTTzhaX2pGeUhMd1Y1STZJUFA0bnlqbUVoYU1EQ3FfUkFBTUNqNjB2ZDM1MEN2UVlxNnk4OGI4X3daMWZkYWRtZExUMFFBNjZXM0F6dw?oc=5",
+      "publisher": "아시아경제",
+      "pubDate": "Fri, 11 Dec 2026 05:52:32 GMT",
+      "keyVisual": null,
+      "activityType": "언론보도",
+      "eventDate": null,
+      "location": null,
+      "format": null,
+      "slogan": null,
+      "keyMessage": "네이버와 쿠팡의 새벽 배송 서비스의 차이점과 특징을 비교 분석한 언론 보도이다.",
+      "anomaly": {
+        "statisticalSpike": true,
+        "llmNote": null
+      },
+      "processedAt": "2026-12-13T09:02:03.642Z"
     },
     {
       "id": "3b48d10e8ef00ee1",
@@ -418,7 +726,7 @@
       "slogan": null,
       "keyMessage": "LG CNS를 비롯한 LG 계열사의 사이버 침해사고와 관련해 정부가 민관합동조사단을 구성하고 사고 원인 및 계열사간 신고 시점 차이 경위에 대한 조사에 착수했다.",
       "anomaly": {
-        "statisticalSpike": false,
+        "statisticalSpike": true,
         "llmNote": null
       },
       "processedAt": "2026-12-11T10:48:06.794Z"
@@ -484,7 +792,7 @@
       "slogan": null,
       "keyMessage": "LG CNS, LG엔솔, LG전자의 사이버 침해 사건 조사를 위해 민관합동조사단이 구성되었다.",
       "anomaly": {
-        "statisticalSpike": false,
+        "statisticalSpike": true,
         "llmNote": null
       },
       "processedAt": "2026-12-11T10:47:05.171Z"
@@ -572,7 +880,7 @@
       "slogan": null,
       "keyMessage": "LG CNS의 정보보호 전담인력 중 외부 의존도가 59%에 달하는 가운데, 최근 계열사 사이버 침해 정황과 맞물려 자체 보안 역량 강화 및 IT 인프라 안정성 확보가 시급한 과제로 떠올랐습니다.",
       "anomaly": {
-        "statisticalSpike": false,
+        "statisticalSpike": true,
         "llmNote": null
       },
       "processedAt": "2026-12-12T10:53:05.569Z"
@@ -600,6 +908,28 @@
       "processedAt": "2026-12-11T10:49:18.232Z"
     },
     {
+      "id": "23d8097db8c4c64f",
+      "company": "카카오",
+      "category": "IT 서비스",
+      "sourceType": "news",
+      "title": "카카오 호출료 플랫폼·사업주 배분, 택시노동자 몫은?",
+      "link": "https://www.labortoday.co.kr/news/articleView.html?idxno",
+      "publisher": "매일노동뉴스",
+      "pubDate": "Thu, 10 Dec 2026 21:30:03 GMT",
+      "keyVisual": null,
+      "activityType": "기타",
+      "eventDate": null,
+      "location": null,
+      "format": null,
+      "slogan": null,
+      "keyMessage": "카카오 호출료 플랫폼·사업주 배분, 택시노동자 몫은?",
+      "anomaly": {
+        "statisticalSpike": true,
+        "llmNote": null
+      },
+      "processedAt": "2026-12-13T09:03:44.680Z"
+    },
+    {
       "id": "0ee5f8827908f37d",
       "company": "LG CNS",
       "category": "IT 서비스",
@@ -616,10 +946,54 @@
       "slogan": null,
       "keyMessage": "제시된 기사 본문에 LG CNS와 관련된 마케팅 활동 내용이 명시되어 있지 않습니다.",
       "anomaly": {
-        "statisticalSpike": false,
+        "statisticalSpike": true,
         "llmNote": "최근 활동들이 LG CNS의 보안 파이프라인 및 침해 이슈 중심인 것과 달리 해당 기사에는 LG CNS 관련 내용이 전혀 언급되어 있지 않습니다."
       },
       "processedAt": "2026-12-11T10:47:12.065Z"
+    },
+    {
+      "id": "930b4e14defa3959",
+      "company": "LG CNS",
+      "category": "IT 서비스",
+      "sourceType": "news",
+      "title": "정부, 'LG 계열사 해킹' 민관합동조사단 구성",
+      "link": "https://daily.hankooki.com/news/articleView.html?idxno",
+      "publisher": "데일리한국",
+      "pubDate": "Thu, 10 Dec 2026 11:23:28 GMT",
+      "keyVisual": null,
+      "activityType": "언론보도",
+      "eventDate": null,
+      "location": null,
+      "format": null,
+      "slogan": null,
+      "keyMessage": "정부가 LG 계열사의 해킹 사고와 관련하여 민관합동조사단을 구성했습니다.",
+      "anomaly": {
+        "statisticalSpike": true,
+        "llmNote": null
+      },
+      "processedAt": "2026-12-13T09:01:47.030Z"
+    },
+    {
+      "id": "f5b444a9642d36f6",
+      "company": "LG CNS",
+      "category": "IT 서비스",
+      "sourceType": "news",
+      "title": "정부, LG엔솔·CNS·전자 해킹사고 민관 합동조사 착수 - 머니투데이",
+      "link": "https://www.mt.co.kr/tech/2026/12/10/2026121018404958385",
+      "publisher": "머니투데이",
+      "pubDate": "Thu, 10 Dec 2026 09:54:33 GMT",
+      "keyVisual": "https://thumb.mt.co.kr/cdn-cgi/image/f=avif/21/2026/12/2026121018404958385_1.jpg",
+      "activityType": "기타",
+      "eventDate": null,
+      "location": null,
+      "format": null,
+      "slogan": null,
+      "keyMessage": "정부, LG엔솔·CNS·전자 해킹사고 민관 합동조사 착수 - 머니투데이",
+      "anomaly": {
+        "statisticalSpike": true,
+        "llmNote": null
+      },
+      "processedAt": "2026-12-13T09:01:41.686Z"
     },
     {
       "id": "824676a0106eac11",
@@ -704,7 +1078,7 @@
       "slogan": null,
       "keyMessage": "대신증권은 AI 해킹 급증에 따른 기업들의 보안 투자 확대가 LG CNS의 중장기 수주 파이프라인 확장으로 이어질 것으로 평가하며 목표주가를 상향 조정했다.",
       "anomaly": {
-        "statisticalSpike": false,
+        "statisticalSpike": true,
         "llmNote": null
       },
       "processedAt": "2026-12-10T09:12:32.878Z"
@@ -726,7 +1100,7 @@
       "slogan": null,
       "keyMessage": "대신증권이 사이버 공격 발생에 따른 IT 및 보안 인프라 개편 수요 확대를 기대하며 LG CNS의 목표주가를 11만원으로 상향 조정했다.",
       "anomaly": {
-        "statisticalSpike": false,
+        "statisticalSpike": true,
         "llmNote": null
       },
       "processedAt": "2026-12-10T09:12:04.005Z"
@@ -748,7 +1122,7 @@
       "slogan": null,
       "keyMessage": "증권가에서 LG CNS의 목표주가를 상향 조정하며 긍정적인 실적 및 성장 전망을 제시했다.",
       "anomaly": {
-        "statisticalSpike": false,
+        "statisticalSpike": true,
         "llmNote": null
       },
       "processedAt": "2026-12-10T09:12:21.709Z"
@@ -770,7 +1144,7 @@
       "slogan": null,
       "keyMessage": "LG CNS 클라우드PC 관리 서버에서 랜섬웨어 정황이 담긴 'Read me' 파일이 발견되어 당국이 경위를 조사 중이며, LG CNS는 즉시 시스템을 차단하고 복구 및 보안 점검에 나섰다.",
       "anomaly": {
-        "statisticalSpike": false,
+        "statisticalSpike": true,
         "llmNote": null
       },
       "processedAt": "2026-12-10T09:13:14.817Z"
@@ -792,7 +1166,7 @@
       "slogan": null,
       "keyMessage": "LG CNS가 일부 클라우드 PC 환경에서 사이버 침해 의심 정황을 확인하고 비상 대응 체계에 돌입해 조사를 받고 있다.",
       "anomaly": {
-        "statisticalSpike": false,
+        "statisticalSpike": true,
         "llmNote": null
       },
       "processedAt": "2026-12-10T09:11:56.017Z"
@@ -814,7 +1188,7 @@
       "slogan": null,
       "keyMessage": "LG CNS 해킹 사태 발생 나흘째에도 서비스 정상화 시점이 불투명한 상황을 전하고 있다.",
       "anomaly": {
-        "statisticalSpike": false,
+        "statisticalSpike": true,
         "llmNote": null
       },
       "processedAt": "2026-12-10T09:13:05.618Z"
@@ -858,7 +1232,7 @@
       "slogan": null,
       "keyMessage": "LG CNS가 4,247억 원 규모의 그룹 AI 인프라 계약을 체결하여 AI 모델 학습부터 피지컬 AI 분야까지 구축 범위를 확대합니다.",
       "anomaly": {
-        "statisticalSpike": false,
+        "statisticalSpike": true,
         "llmNote": null
       },
       "processedAt": "2026-12-10T09:12:49.372Z"
@@ -924,7 +1298,7 @@
       "slogan": null,
       "keyMessage": "LG CNS가 매출 2조 원 시대를 맞이했으나 보안 문제 발생과 함께 경영 리스크가 부각되고 있다는 보도 내용입니다.",
       "anomaly": {
-        "statisticalSpike": false,
+        "statisticalSpike": true,
         "llmNote": null
       },
       "processedAt": "2026-12-10T09:12:40.732Z"
@@ -1078,7 +1452,7 @@
       "slogan": null,
       "keyMessage": "한화증권은 LG CNS의 내년 영업이익이 15% 증가할 것으로 전망하며 목표주가 11만 원을 제시했다.",
       "anomaly": {
-        "statisticalSpike": false,
+        "statisticalSpike": true,
         "llmNote": "최근 보안 사고 및 대응 관련 보도가 주를 이루었던 것과 달리 증권사의 실적 전망과 목표주가를 다룬 보도라는 점에서 차이가 있습니다."
       },
       "processedAt": "2026-12-09T08:00:54.382Z"
@@ -1100,7 +1474,7 @@
       "slogan": null,
       "keyMessage": "증권가에서 LG CNS의 서비스형 GPU(GPUaaS) 구축 및 데이터센터 확장, 금융 차세대 시스템 수주 등 AI·클라우드 기반 중장기 성장 동력을 긍정적으로 평가하며 목표주가를 상향 조정했다.",
       "anomaly": {
-        "statisticalSpike": false,
+        "statisticalSpike": true,
         "llmNote": "최근 보안 사고 및 양자 보안 이슈 중심의 보도와 달리 LG CNS의 GPUaaS 투자 및 데이터센터 사업 등 미래 성장 동력과 증권가 재무 전망을 다루고 있습니다."
       },
       "processedAt": "2026-12-09T08:02:05.297Z"
@@ -1144,7 +1518,7 @@
       "slogan": null,
       "keyMessage": "[오늘의 증권가 콜] HD현대·LG CNS, 자회사 가치 상승과 AI 인프라에 목표주가 ‘미소’",
       "anomaly": {
-        "statisticalSpike": false,
+        "statisticalSpike": true,
         "llmNote": null
       },
       "processedAt": "2026-12-09T08:01:39.681Z"
@@ -1254,7 +1628,7 @@
       "slogan": null,
       "keyMessage": "[단독] LG CNS 해킹 직후 못 보던 파일…협박글 남겼다",
       "anomaly": {
-        "statisticalSpike": false,
+        "statisticalSpike": true,
         "llmNote": null
       },
       "processedAt": "2026-12-09T08:02:35.711Z"
@@ -1276,7 +1650,7 @@
       "slogan": null,
       "keyMessage": "LG CNS의 클라우드PC 환경에서 사이버 침해 정황이 의심됨에 따라 관련 VDI 공급업체들이 상황을 주시하고 있다.",
       "anomaly": {
-        "statisticalSpike": false,
+        "statisticalSpike": true,
         "llmNote": null
       },
       "processedAt": "2026-12-11T10:48:19.709Z"
@@ -1320,7 +1694,7 @@
       "slogan": null,
       "keyMessage": "NHN클라우드·LG CNS 잇단 사이버 침해…국가·기업 정보자산 '위협' - 글로벌이코노믹",
       "anomaly": {
-        "statisticalSpike": false,
+        "statisticalSpike": true,
         "llmNote": null
       },
       "processedAt": "2026-12-09T08:03:17.030Z"
@@ -1364,7 +1738,7 @@
       "slogan": null,
       "keyMessage": "비상 걸린 LG CNS, 그룹 IT 인프라 관리 구조 들여다보니…",
       "anomaly": {
-        "statisticalSpike": false,
+        "statisticalSpike": true,
         "llmNote": null
       },
       "processedAt": "2026-12-12T10:54:01.955Z"
@@ -1430,7 +1804,7 @@
       "slogan": null,
       "keyMessage": "AI 데이터센터와 보안 사업이 국내 IT 서비스 기업의 새로운 성장동력으로 부상하면서 LG CNS 등의 내년도 실적 개선이 기대된다는 전망이 나왔다.",
       "anomaly": {
-        "statisticalSpike": false,
+        "statisticalSpike": true,
         "llmNote": null
       },
       "processedAt": "2026-12-09T08:02:44.078Z"
@@ -1650,7 +2024,7 @@
       "slogan": null,
       "keyMessage": "과기정통부, LG엔솔·LG CNS 침해사고 조사 착수",
       "anomaly": {
-        "statisticalSpike": false,
+        "statisticalSpike": true,
         "llmNote": null
       },
       "processedAt": "2026-12-08T07:02:15.266Z"
@@ -1738,7 +2112,7 @@
       "slogan": null,
       "keyMessage": "AI 발 해킹 위협 급증에 대응하여 삼성SDS와 LG CNS의 양자 사업이 주목받고 있다.",
       "anomaly": {
-        "statisticalSpike": false,
+        "statisticalSpike": true,
         "llmNote": null
       },
       "processedAt": "2026-12-08T07:02:31.719Z"
@@ -1760,7 +2134,7 @@
       "slogan": null,
       "keyMessage": "AI發 해킹 위협 급증에… 삼성SDS·LG CNS 양자 사업 주목",
       "anomaly": {
-        "statisticalSpike": false,
+        "statisticalSpike": true,
         "llmNote": null
       },
       "processedAt": "2026-12-08T07:01:12.158Z"
@@ -1804,7 +2178,7 @@
       "slogan": null,
       "keyMessage": "LG그룹 덮친 보안 ‘적신호’…LG CNS, 계열사 클라우드PC 차단",
       "anomaly": {
-        "statisticalSpike": false,
+        "statisticalSpike": true,
         "llmNote": null
       },
       "processedAt": "2026-12-08T07:04:13.327Z"
@@ -1892,7 +2266,7 @@
       "slogan": null,
       "keyMessage": "LG엔솔, 사이버 공격에 셧다운...LG CNS도 공격 정황",
       "anomaly": {
-        "statisticalSpike": false,
+        "statisticalSpike": true,
         "llmNote": null
       },
       "processedAt": "2026-12-09T08:00:46.565Z"
@@ -1980,7 +2354,7 @@
       "slogan": null,
       "keyMessage": "South Korea Investigates Cybersecurity Incidents at LG Energy Solution and LG CNS",
       "anomaly": {
-        "statisticalSpike": false,
+        "statisticalSpike": true,
         "llmNote": null
       },
       "processedAt": "2026-12-08T07:03:41.854Z"
@@ -2024,7 +2398,7 @@
       "slogan": null,
       "keyMessage": "해킹 한 번에… 제조업 ‘셧다운 공포’",
       "anomaly": {
-        "statisticalSpike": false,
+        "statisticalSpike": true,
         "llmNote": null
       },
       "processedAt": "2026-12-08T07:03:02.711Z"
@@ -2068,7 +2442,7 @@
       "slogan": null,
       "keyMessage": "과학기술정보통신부가 LG CNS의 클라우드PC 관리 서버 침해 의심 정황 신고에 따라 정확한 사고 원인과 피해 범위 파악에 착수했다.",
       "anomaly": {
-        "statisticalSpike": false,
+        "statisticalSpike": true,
         "llmNote": "기존의 AI 지원 사업 및 보안 기술 관련 긍정적 홍보 활동과 달리, 시스템 침해 사고 발생에 따른 정부 조사 소식을 다루고 있다는 점에서 특이점이 있습니다."
       },
       "processedAt": "2026-12-08T07:01:44.983Z"
@@ -2178,7 +2552,7 @@
       "slogan": null,
       "keyMessage": "LG CNS가 운영하는 일부 LG 계열사의 클라우드PC 관리 서버에서 사이버 침해 정황이 확인되어 예방적 차단 조치 및 비상 대응에 돌입했다.",
       "anomaly": {
-        "statisticalSpike": false,
+        "statisticalSpike": true,
         "llmNote": "기존의 AI 파운데이션 모델 개발 및 AX 사업 참여 등 사업적 성과 홍보와 달리 보안 침해 정황과 접속 차단 악재에 대한 비상 대응 관련 언론보도이다."
       },
       "processedAt": "2026-12-08T07:01:25.463Z"
@@ -2222,7 +2596,7 @@
       "slogan": null,
       "keyMessage": "LG CNS가 LG AI연구원과 2,349억 원 규모의 AI 학습 인프라 공급 계약을 체결했습니다.",
       "anomaly": {
-        "statisticalSpike": false,
+        "statisticalSpike": true,
         "llmNote": "최근 보안 침해사고 조사 등 악재 및 보안 이슈 위주였던 보도 흐름과 달리 대규모 AI 인프라 공급 계약 수주 소식입니다."
       },
       "processedAt": "2026-12-09T08:03:23.495Z"
@@ -2244,7 +2618,7 @@
       "slogan": null,
       "keyMessage": "LG CNS의 VDI(가상 데스크톱 환경)에서 해킹 정황이 포착되어 어떤 업무에 VDI를 사용했는지가 관건으로 부각되고 있습니다.",
       "anomaly": {
-        "statisticalSpike": false,
+        "statisticalSpike": true,
         "llmNote": null
       },
       "processedAt": "2026-12-12T10:53:31.247Z"
@@ -2288,7 +2662,7 @@
       "slogan": null,
       "keyMessage": "LG 계열사의 해킹 정황이 포착되어 LG CNS가 클라우드PC 접속을 중단했다.",
       "anomaly": {
-        "statisticalSpike": false,
+        "statisticalSpike": true,
         "llmNote": null
       },
       "processedAt": "2026-12-11T10:48:30.716Z"
@@ -2310,7 +2684,7 @@
       "slogan": null,
       "keyMessage": "LG CNS가 일부 계열사의 클라우드 PC 환경에서 사이버 침해 의심 정황을 확인하고 예방적 조치로 관련 시스템을 차단한 뒤 비상 대응 및 복구 작업을 진행 중이라고 밝혔습니다.",
       "anomaly": {
-        "statisticalSpike": false,
+        "statisticalSpike": true,
         "llmNote": null
       },
       "processedAt": "2026-12-11T10:48:14.136Z"
@@ -2354,7 +2728,7 @@
       "slogan": null,
       "keyMessage": "LG엔솔 해킹뒤 LG CNS \"비상 대응\"…계열사 클라우드PC 접속차단 | 연합뉴스",
       "anomaly": {
-        "statisticalSpike": false,
+        "statisticalSpike": true,
         "llmNote": null
       },
       "processedAt": "2026-12-08T07:01:09.735Z"
@@ -2376,7 +2750,7 @@
       "slogan": null,
       "keyMessage": "LG CNS가 운용하는 일부 LG 계열사의 클라우드PC에서 해킹 의심 정황이 포착되어 접속이 일시 중단되었습니다.",
       "anomaly": {
-        "statisticalSpike": false,
+        "statisticalSpike": true,
         "llmNote": "기존의 AI 및 AX 전환 지원 관련 긍정적인 사업 보도와 달리 해킹 의심 정황 발생에 따른 시스템 중단 이슈를 다루고 있습니다."
       },
       "processedAt": "2026-12-08T07:03:08.844Z"
@@ -2508,7 +2882,7 @@
       "slogan": null,
       "keyMessage": "양자내성암호(PQC) 전환 가속화 우려 속에서 LG CNS가 네이버클라우드 컨소시엄 참여를 통한 사이버 보안 특화 AI 파운데이션 모델 개발 사업 수혜주로 언급되었다.",
       "anomaly": {
-        "statisticalSpike": false,
+        "statisticalSpike": true,
         "llmNote": null
       },
       "processedAt": "2026-12-07T02:16:15.678Z"
@@ -2552,7 +2926,7 @@
       "slogan": null,
       "keyMessage": "제시된 본문에 LG CNS의 마케팅이나 사업 활동에 관한 정보가 포함되어 있지 않으며, 신용등급 및 M&A 관련 동향만을 다루고 있습니다.",
       "anomaly": {
-        "statisticalSpike": false,
+        "statisticalSpike": true,
         "llmNote": "기존의 AI 전략 발표나 IT 서비스 사업 활동 내용과 달리 본문에 LG CNS와 관련된 내용이 전혀 언급되지 않은 점이 특이합니다."
       },
       "processedAt": "2026-12-07T02:15:57.570Z"
@@ -2640,7 +3014,7 @@
       "slogan": null,
       "keyMessage": "AI 발전으로 인한 양자내성암호(PQC) 전환 가속화와 보안 컴퓨팅 수요 확대로, 보안 특화 AI 모델 개발 및 CSP 사업을 준비 중인 LG CNS의 수혜가 기대된다는 분석이 제시되었다.",
       "anomaly": {
-        "statisticalSpike": false,
+        "statisticalSpike": true,
         "llmNote": null
       },
       "processedAt": "2026-12-07T02:16:09.613Z"
@@ -2772,7 +3146,7 @@
       "slogan": null,
       "keyMessage": "LG CNS가 중소기업중앙회, 삼성전자, 메가존과 함께 중소기업 현장에 AI 및 제조혁신 역량을 지원하는 '2027년 상생형 AX선도모델 구축사업'에 참여해 도입기업을 모집한다.",
       "anomaly": {
-        "statisticalSpike": false,
+        "statisticalSpike": true,
         "llmNote": "삼성전자, 메가존 등 타 대기업 및 MSP와 함께 중소기업의 AI 전환(AX)을 지원하는 정부 연계 상생형 프로젝트에 공동 참여한 점이 특징입니다."
       },
       "processedAt": "2026-12-07T02:16:27.498Z"
@@ -2816,7 +3190,7 @@
       "slogan": null,
       "keyMessage": "네이버페이가 내년부터 오프라인 단말기에서 상시 포인트 적립 서비스를 제공하며 토스와의 오프라인 결제 시장 경쟁을 강화합니다.",
       "anomaly": {
-        "statisticalSpike": true,
+        "statisticalSpike": false,
         "llmNote": null
       },
       "processedAt": "2026-12-06T02:04:16.175Z"
@@ -3878,6 +4252,28 @@
       "processedAt": "2026-12-04T10:31:58.016Z"
     },
     {
+      "id": "7959e87ca74ef3d8",
+      "company": "삼성SDS",
+      "category": "IT 서비스",
+      "sourceType": "news",
+      "title": "뉴스토마토 :: 대한민국 대표 경제전문 멀티미디어 뉴스통신 채널",
+      "link": "https://www.newstomato.com/default.aspx",
+      "publisher": "뉴스토마토",
+      "pubDate": "Mon, 30 Nov 2026 22:30:00 GMT",
+      "keyVisual": "/images/logo.png",
+      "activityType": "기타",
+      "eventDate": null,
+      "location": null,
+      "format": null,
+      "slogan": null,
+      "keyMessage": "제공된 본문 기사 목록에는 삼성SDS의 직접적인 마케팅 활동이나 관련 발표 내용이 포함되어 있지 않습니다.",
+      "anomaly": {
+        "statisticalSpike": false,
+        "llmNote": null
+      },
+      "processedAt": "2026-12-13T08:59:30.585Z"
+    },
+    {
       "id": "9f6783a0be0a91a2",
       "company": "삼성SDS",
       "category": "IT 서비스",
@@ -3964,6 +4360,28 @@
         "llmNote": null
       },
       "processedAt": "2026-11-28T03:04:13.144Z"
+    },
+    {
+      "id": "157a623ddcfa9704",
+      "company": "삼성SDS",
+      "category": "IT 서비스",
+      "sourceType": "news",
+      "title": "삼성SDS, 성과급 최대 50% 자사주로 선택 지급...자사주 377억원 매입",
+      "link": "https://news.mtn.co.kr/article/2026112717150281893",
+      "publisher": "MTN 머니투데이방송",
+      "pubDate": "Fri, 27 Nov 2026 09:35:56 GMT",
+      "keyVisual": "https://files.mtn.co.kr/article-asset/2026/11/27/51885715-c5bc-4837-94b0-29e59510b4a6.jpg",
+      "activityType": "언론보도",
+      "eventDate": null,
+      "location": null,
+      "format": "보도자료 배포",
+      "slogan": null,
+      "keyMessage": "삼성SDS가 기존 자사주 소각과 함께 임직원 성과급의 최대 50%를 자사주로 선택 지급할 수 있도록 약 377억 원 규모의 자사주 신규 매입을 결정했습니다.",
+      "anomaly": {
+        "statisticalSpike": false,
+        "llmNote": "최근 보안 사업 및 AI 수혜 관련 언론보도와 달리 임직원 성과급 지급 개편 및 자사주 매입·소각 등 내부 인사·주주가치 제고 관련 활동이라는 점에서 차이가 있습니다."
+      },
+      "processedAt": "2026-12-13T08:59:06.312Z"
     },
     {
       "id": "ba620afa0e92ec07",
