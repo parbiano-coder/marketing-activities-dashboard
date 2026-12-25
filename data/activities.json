@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T01:15:18.515Z",
+  "updatedAt": "2026-12-25T01:13:35.845Z",
   "categories": [
     "IT 서비스",
     "디지털 금융"
@@ -93,6 +93,358 @@
     "기타"
   ],
   "activities": [
+    {
+      "id": "6759af3539256aa5",
+      "company": "카카오",
+      "category": "IT 서비스",
+      "sourceType": "news",
+      "title": "“크리스마스, 아는 만큼 챙긴다”···네이버·카카오 성탄절·연말 혜택 경쟁",
+      "link": "https://www.sisajournal-e.com/news/articleView.html?idxno",
+      "publisher": "시사저널e",
+      "pubDate": "Fri, 25 Dec 2026 00:00:00 GMT",
+      "keyVisual": null,
+      "activityType": "언론보도",
+      "eventDate": null,
+      "location": null,
+      "format": null,
+      "slogan": null,
+      "keyMessage": "카카오가 성탄절 및 연말 시즌을 맞아 네이버 등 경쟁사와 함께 사용자 대상 혜택 및 프로모션 경쟁을 펼치고 있습니다.",
+      "anomaly": {
+        "statisticalSpike": false,
+        "llmNote": null
+      },
+      "processedAt": "2026-12-25T01:13:21.423Z"
+    },
+    {
+      "id": "ce225d1e14931422",
+      "company": "네이버",
+      "category": "IT 서비스",
+      "sourceType": "news",
+      "title": "방한객 2000만 시대 … 네이버, 지도 앞세워 외국인 소비 잡는다",
+      "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/24/2026122450130.html",
+      "publisher": "뉴데일리 경제",
+      "pubDate": "Thu, 24 Dec 2026 23:00:00 GMT",
+      "keyVisual": "https://image.newdaily.co.kr/site/data/img/2026/12/24/2026122450130_0.jpg?u=20261225080000",
+      "activityType": "언론보도",
+      "eventDate": null,
+      "location": null,
+      "format": "보도자료 배포",
+      "slogan": null,
+      "keyMessage": "네이버가 방한 외국인 관광객 2000만 시대를 맞아 네이버지도와 네이버페이를 연계해 여권 인증, 다국어 지원, 오프라인 결제 등 외국인 편의 기능을 고도화하며 플랫폼 외연을 확장하고 있습니다.",
+      "anomaly": {
+        "statisticalSpike": false,
+        "llmNote": "기존 활동들이 국내 이용자 대상 서비스 고도화 및 C2C 자회사 수익화에 집중되었던 것과 달리, 방한 외국인 관광객이라는 신규 타깃층을 겨냥해 지도와 결제 생태계를 연계 확장하는 점이 특이합니다."
+      },
+      "processedAt": "2026-12-25T01:09:51.167Z"
+    },
+    {
+      "id": "2714e6576cea6bfe",
+      "company": "LG CNS",
+      "category": "IT 서비스",
+      "sourceType": "news",
+      "title": "[디깅노트] LG CNS·NHN이 던진 침해사고 과징금 감경의 숙제",
+      "link": "https://www.bloter.net/news/articleView.html?idxno",
+      "publisher": "블로터",
+      "pubDate": "Thu, 24 Dec 2026 22:00:00 GMT",
+      "keyVisual": null,
+      "activityType": "언론보도",
+      "eventDate": null,
+      "location": null,
+      "format": null,
+      "slogan": null,
+      "keyMessage": "LG CNS와 NHN의 침해사고 관련 과징금 감경 이슈 및 그에 따른 시사점을 다룬 분석 기사입니다.",
+      "anomaly": {
+        "statisticalSpike": false,
+        "llmNote": "최근 발표된 AI·클라우드 성과 및 해외 진출 소식과 달리 보안 침해사고 과징금 감경 관련 이슈를 다룬 기사라는 점에서 차이가 있습니다."
+      },
+      "processedAt": "2026-12-25T01:05:35.148Z"
+    },
+    {
+      "id": "3f705f2484ef6495",
+      "company": "삼성SDS",
+      "category": "IT 서비스",
+      "sourceType": "news",
+      "title": "삼성SDS 노조, 창사 이래 첫 임금교섭 요구…쟁점은 '성과급 투명성'",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1uaHFUbDVJOG1LMnpFQzN2Ujh1YmFSMXB0UGI0N2dOT3lVN1lvcFZpc2g3cFY5c3BrOXVuZkQ4UW9ZQm51T2pzdE1QWms5b3EzQ3RrOHNnN3BSU3hWZmV3UEw4NFdzVVFVSXVMdQ?oc=5",
+      "publisher": "메디컬투데이",
+      "pubDate": "Thu, 24 Dec 2026 10:36:56 GMT",
+      "keyVisual": null,
+      "activityType": "언론보도",
+      "eventDate": null,
+      "location": null,
+      "format": null,
+      "slogan": null,
+      "keyMessage": "삼성SDS 노동조합이 성과급 투명성을 핵심 쟁점으로 하여 창사 이래 첫 임금교섭을 요구했습니다.",
+      "anomaly": {
+        "statisticalSpike": false,
+        "llmNote": "최근 활동들이 주로 AI, 보안, 로봇 오케스트레이션 등 기술 성과 및 증권사 평가에 집중되었던 반면 이번 보도는 창사 이래 첫 노조 임금교섭 요구라는 내부 노사 이슈를 다루고 있어 특이합니다."
+      },
+      "processedAt": "2026-12-25T01:05:12.439Z"
+    },
+    {
+      "id": "e4be015e0e7683d4",
+      "company": "네이버",
+      "category": "IT 서비스",
+      "sourceType": "news",
+      "title": "직내괴 징계 임원이 협업상 수상조직 대표자로…네이버 '시끌' | 연합뉴스",
+      "link": "https://www.yna.co.kr/view/AKR20261224155800017",
+      "publisher": "연합뉴스",
+      "pubDate": "Thu, 24 Dec 2026 08:53:14 GMT",
+      "keyVisual": "https://img0.yna.co.kr/etc/inner/KR/2026/12/24/AKR20261224155800017_02_i_P4.jpg",
+      "activityType": "행사·컨퍼런스",
+      "eventDate": "2026-12-23",
+      "location": null,
+      "format": "사내 연례 시상식",
+      "slogan": null,
+      "keyMessage": "네이버 사내 연례 시상식 'N 어워즈 2026'에서 직장 내 괴롭힘으로 징계받은 임원이 협업 문화 확산 부문 수상 조직 대표자로 포함되어 사내 논란이 발생했다.",
+      "anomaly": {
+        "statisticalSpike": false,
+        "llmNote": "기존의 AI·페이 서비스 확장 및 마케팅 활동과 달리 사내 행사와 관련된 조직 문화 및 징계 임원 수상 논란을 다룬 사내 리스크 관련 소식이다."
+      },
+      "processedAt": "2026-12-25T01:10:10.516Z"
+    },
+    {
+      "id": "58bf6c99e9ca5545",
+      "company": "삼성SDS",
+      "category": "IT 서비스",
+      "sourceType": "news",
+      "title": "삼성SDS 노조, 창사 첫 임금교섭 요구… \"성과급 산정 근거 밝혀야\"",
+      "link": "https://biz.sbs.co.kr/article/20000354921",
+      "publisher": "SBS Biz",
+      "pubDate": "Thu, 24 Dec 2026 05:17:00 GMT",
+      "keyVisual": "https://img.sbs.co.kr/sbscnbc/upload/2020/10/27/10000668483_700.jpg",
+      "activityType": "기타",
+      "eventDate": null,
+      "location": null,
+      "format": null,
+      "slogan": null,
+      "keyMessage": "삼성SDS 노조, 창사 첫 임금교섭 요구… \"성과급 산정 근거 밝혀야\"",
+      "anomaly": {
+        "statisticalSpike": false,
+        "llmNote": null
+      },
+      "processedAt": "2026-12-25T01:03:47.361Z"
+    },
+    {
+      "id": "479526bfe7a4439c",
+      "company": "삼성SDS",
+      "category": "IT 서비스",
+      "sourceType": "news",
+      "title": "[인더컴퍼니] 삼성SDS, AI 보안시장 성장에 주목…증권가 “내년 영업익 1조원 돌파”",
+      "link": "https://www.inthenews.co.kr/news/article.html?no",
+      "publisher": "인더뉴스",
+      "pubDate": "Thu, 24 Dec 2026 05:15:36 GMT",
+      "keyVisual": null,
+      "activityType": "언론보도",
+      "eventDate": null,
+      "location": null,
+      "format": null,
+      "slogan": null,
+      "keyMessage": "삼성SDS가 AI 보안 시장 성장에 주목함에 따라 증권가에서 내년 영업이익 1조 원 돌파를 전망하고 있다는 내용의 언론보도입니다.",
+      "anomaly": {
+        "statisticalSpike": false,
+        "llmNote": null
+      },
+      "processedAt": "2026-12-25T01:04:42.994Z"
+    },
+    {
+      "id": "d13c3a27d9e92bd0",
+      "company": "네이버",
+      "category": "IT 서비스",
+      "sourceType": "news",
+      "title": "네이버페이, 온라인 넘어 골목상권·해외까지…“이제 대면 된다”",
+      "link": "https://www.straightnews.co.kr/news/articleView.html?idxno",
+      "publisher": "스트레이트뉴스",
+      "pubDate": "Thu, 24 Dec 2026 01:52:25 GMT",
+      "keyVisual": null,
+      "activityType": "신제품·서비스 출시",
+      "eventDate": null,
+      "location": null,
+      "format": null,
+      "slogan": null,
+      "keyMessage": "네이버페이가 온라인을 넘어 골목상권과 해외까지 오프라인 대면 결제 서비스를 확대한다.",
+      "anomaly": {
+        "statisticalSpike": false,
+        "llmNote": null
+      },
+      "processedAt": "2026-12-25T01:11:13.748Z"
+    },
+    {
+      "id": "0361b9ae7df7211b",
+      "company": "네이버",
+      "category": "IT 서비스",
+      "sourceType": "news",
+      "title": "\"올해 나는 어떻게 살았을까\"…네이버 마이박스, 추억 영상 만들어준다",
+      "link": "https://www.fnnews.com/news/202612240924599901",
+      "publisher": "파이낸셜뉴스",
+      "pubDate": "Thu, 24 Dec 2026 01:46:29 GMT",
+      "keyVisual": "https://image.fnnews.com/resource/media/image/2026/12/24/202612240926046574_e.png",
+      "activityType": "신제품·서비스 출시",
+      "eventDate": "내년 1월 10일까지",
+      "location": null,
+      "format": "온라인 서비스 기능 제공 및 SNS 공유 이벤트",
+      "slogan": "내가 담은 2026",
+      "keyMessage": "네이버 마이박스가 이용자의 한 해 사진과 동영상을 최대 2분 분량의 영상으로 만들어 주는 연말 리캡 '내가 담은 2026' 기능을 선보이고 공유 이벤트를 진행한다.",
+      "anomaly": {
+        "statisticalSpike": false,
+        "llmNote": "기존 활동들이 커머스, 결제, 멤버십 개편 등에 집중되었던 것과 달리 마이박스 저장 서비스에서 최초로 영상 형태의 연말 리캡 기능을 선보인 점이 특이하다."
+      },
+      "processedAt": "2026-12-25T01:11:58.218Z"
+    },
+    {
+      "id": "7f3da7fd53b2d3bb",
+      "company": "삼성SDS",
+      "category": "IT 서비스",
+      "sourceType": "news",
+      "title": "자사주 성과급 개편 무산 뒤···삼성SDS 노조, 첫 임금교섭 요구",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5QX0Q4X2dWd1ZWSEhHdXFIYUREM1o2OUlYT0RvSWVoa0tiYmEweks3bXlTeGhRODdYTDJLT0I4dFcyNno1LXkycGdVRnVIUzdHcUZMaF9nR3JzaGlYaFdnMjZJQmNXUVZsWGc?oc=5",
+      "publisher": "뉴스웨이",
+      "pubDate": "Thu, 24 Dec 2026 01:12:51 GMT",
+      "keyVisual": null,
+      "activityType": "기타",
+      "eventDate": null,
+      "location": null,
+      "format": null,
+      "slogan": null,
+      "keyMessage": "자사주 성과급 개편 무산 뒤···삼성SDS 노조, 첫 임금교섭 요구",
+      "anomaly": {
+        "statisticalSpike": false,
+        "llmNote": null
+      },
+      "processedAt": "2026-12-25T01:04:18.583Z"
+    },
+    {
+      "id": "514ccf91defdd163",
+      "company": "네이버",
+      "category": "IT 서비스",
+      "sourceType": "news",
+      "title": "벤딕트, 네이버플러스 스토어 하반기 '넾다세일' BEST BRAND 선정",
+      "link": "https://www.ksilbo.co.kr/news/articleView.html?idxno",
+      "publisher": "경상일보",
+      "pubDate": "Thu, 24 Dec 2026 01:08:25 GMT",
+      "keyVisual": null,
+      "activityType": "언론보도",
+      "eventDate": null,
+      "location": null,
+      "format": null,
+      "slogan": null,
+      "keyMessage": "자동차 용품 브랜드 벤딕트가 네이버플러스 스토어의 하반기 '넾다세일' 행사에서 베스트 브랜드로 선정되었습니다.",
+      "anomaly": {
+        "statisticalSpike": false,
+        "llmNote": null
+      },
+      "processedAt": "2026-12-25T01:12:50.171Z"
+    },
+    {
+      "id": "e6e60264a28339b6",
+      "company": "네이버",
+      "category": "IT 서비스",
+      "sourceType": "news",
+      "title": "\"국내선 얼굴로, 해외선 모바일로\"…네이버페이, 현장결제 확대",
+      "link": "https://stock.mk.co.kr/news/view/1223275",
+      "publisher": "매일경제 마켓",
+      "pubDate": "Thu, 24 Dec 2026 01:01:01 GMT",
+      "keyVisual": "https://stock.mk.co.kr/photos/20261224/AKR20261224044800017_01_i_P4.jpg",
+      "activityType": "신제품·서비스 출시",
+      "eventDate": "24일",
+      "location": null,
+      "format": "온·오프라인 브랜드 캠페인",
+      "slogan": "대면 된다",
+      "keyMessage": "네이버페이가 국내외 오프라인 매장에서의 현장결제 서비스와 혜택을 소개하는 브랜드 캠페인 '대면 된다'를 추진하며 해외 탭 결제 등 결제 편의성을 확대한다.",
+      "anomaly": {
+        "statisticalSpike": false,
+        "llmNote": null
+      },
+      "processedAt": "2026-12-25T01:10:49.016Z"
+    },
+    {
+      "id": "7667961fcb21f589",
+      "company": "네이버",
+      "category": "IT 서비스",
+      "sourceType": "news",
+      "title": "[네이버 커머스 승부수③] 글로벌 플랫폼 격전지 된 韓 이커머스…토종 네이버, ‘물류 연합모델’로 승부수",
+      "link": "https://www.donga.com/news/Economy/article/all/20261222/135251069/1",
+      "publisher": "동아일보",
+      "pubDate": "Thu, 24 Dec 2026 01:00:00 GMT",
+      "keyVisual": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/11/12/135015258.1.jpg",
+      "activityType": "기타",
+      "eventDate": null,
+      "location": null,
+      "format": null,
+      "slogan": null,
+      "keyMessage": "[네이버 커머스 승부수③] 글로벌 플랫폼 격전지 된 韓 이커머스…토종 네이버, ‘물류 연합모델’로 승부수",
+      "anomaly": {
+        "statisticalSpike": false,
+        "llmNote": null
+      },
+      "processedAt": "2026-12-25T01:10:13.870Z"
+    },
+    {
+      "id": "67944cdaa5157b66",
+      "company": "네이버",
+      "category": "IT 서비스",
+      "sourceType": "news",
+      "title": "네이버 AI비서 '버드', 구글 앱마켓 생산성 1위…출시 일주일만 | 연합뉴스",
+      "link": "https://www.yna.co.kr/view/AKR20261224041700017",
+      "publisher": "연합뉴스",
+      "pubDate": "Thu, 24 Dec 2026 00:41:27 GMT",
+      "keyVisual": "https://img0.yna.co.kr/etc/inner/KR/2026/12/24/AKR20261224041700017_01_i_P4.jpg",
+      "activityType": "기타",
+      "eventDate": null,
+      "location": null,
+      "format": null,
+      "slogan": null,
+      "keyMessage": "네이버 AI비서 '버드', 구글 앱마켓 생산성 1위…출시 일주일만 | 연합뉴스",
+      "anomaly": {
+        "statisticalSpike": false,
+        "llmNote": null
+      },
+      "processedAt": "2026-12-25T01:12:29.542Z"
+    },
+    {
+      "id": "0c7431993cc0a616",
+      "company": "네이버",
+      "category": "IT 서비스",
+      "sourceType": "news",
+      "title": "네이버페이, 현장결제 브랜드 캠페인 '대면 된다' 공개",
+      "link": "https://www.newspim.com/news/view/20261224000197",
+      "publisher": "뉴스핌",
+      "pubDate": "Thu, 24 Dec 2026 00:37:00 GMT",
+      "keyVisual": "https://img.newspim.com/news/2026/12/24/2612240922135310_512_tc.jpg",
+      "activityType": "기타",
+      "eventDate": null,
+      "location": null,
+      "format": null,
+      "slogan": null,
+      "keyMessage": "네이버페이, 현장결제 브랜드 캠페인 '대면 된다' 공개",
+      "anomaly": {
+        "statisticalSpike": false,
+        "llmNote": null
+      },
+      "processedAt": "2026-12-25T01:11:45.625Z"
+    },
+    {
+      "id": "7020e56b7a3ef29a",
+      "company": "네이버",
+      "category": "IT 서비스",
+      "sourceType": "news",
+      "title": "이데일리",
+      "link": "https://www.edaily.co.kr/?aspxerrorpath=/News/Read",
+      "publisher": "이데일리",
+      "pubDate": "Wed, 23 Dec 2026 22:10:04 GMT",
+      "keyVisual": "https://www.edaily.co.kr/profile_edaily_512.png",
+      "activityType": "기타",
+      "eventDate": null,
+      "location": null,
+      "format": null,
+      "slogan": null,
+      "keyMessage": "이데일리",
+      "anomaly": {
+        "statisticalSpike": false,
+        "llmNote": null
+      },
+      "processedAt": "2026-12-25T01:13:00.860Z"
+    },
     {
       "id": "ac0fd105aeab4a78",
       "company": "LG CNS",
@@ -490,6 +842,72 @@
       "processedAt": "2026-12-24T01:15:07.361Z"
     },
     {
+      "id": "4166596cc6646332",
+      "company": "LG CNS",
+      "category": "IT 서비스",
+      "sourceType": "news",
+      "title": "LG CNS, 가트너 '피지컬 AI 서비스' 보고서에 국내 기업 유일 등재",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1MOWNOcUVEekhoSmlGTEtjUHRpNnU0WFdiajhoS3JFRzhUUUFjY2lyUWFEaGlVSTBJNVZLdzBQU0FEbmVyZWtISWxoV0pPeDhhUmQ1RjZOMWNpLWNOQkJTeXpLV1NZR3R1d3c?oc=5",
+      "publisher": "AI타임스",
+      "pubDate": "Mon, 21 Dec 2026 06:06:51 GMT",
+      "keyVisual": null,
+      "activityType": "언론보도",
+      "eventDate": null,
+      "location": null,
+      "format": null,
+      "slogan": null,
+      "keyMessage": "LG CNS가 가트너의 '피지컬 AI 서비스' 보고서에 국내 기업 중 유일하게 등재되었습니다.",
+      "anomaly": {
+        "statisticalSpike": false,
+        "llmNote": null
+      },
+      "processedAt": "2026-12-25T01:06:31.859Z"
+    },
+    {
+      "id": "2e45fde2064a373d",
+      "company": "LG CNS",
+      "category": "IT 서비스",
+      "sourceType": "news",
+      "title": "LG CNS, 가트너 선정 ‘피지컬 AI 전문기업’에…한국 기업 유일",
+      "link": "https://stock.mk.co.kr/news/view/1221048",
+      "publisher": "매일경제 마켓",
+      "pubDate": "Mon, 21 Dec 2026 02:40:28 GMT",
+      "keyVisual": "https://wimg.mk.co.kr/news/cms/202612/21/news-p.v1.20261221.8853ab5069ff4c438e4bb684161d7989_P1.png",
+      "activityType": "기타",
+      "eventDate": null,
+      "location": null,
+      "format": null,
+      "slogan": null,
+      "keyMessage": "LG CNS, 가트너 선정 ‘피지컬 AI 전문기업’에…한국 기업 유일",
+      "anomaly": {
+        "statisticalSpike": false,
+        "llmNote": null
+      },
+      "processedAt": "2026-12-25T01:07:05.125Z"
+    },
+    {
+      "id": "73b7b8ed12e5410a",
+      "company": "LG CNS",
+      "category": "IT 서비스",
+      "sourceType": "news",
+      "title": "LG CNS, 가트너 선정 '피지컬 AI 전문기업'에…국내 최초 | 연합뉴스",
+      "link": "https://www.yna.co.kr/view/AKR20261221016500017",
+      "publisher": "연합뉴스",
+      "pubDate": "Mon, 21 Dec 2026 01:00:07 GMT",
+      "keyVisual": "https://img5.yna.co.kr/photo/cms/2026/11/18/10/PCM20261118000110017_P4.jpg",
+      "activityType": "언론보도",
+      "eventDate": "2026-12-21",
+      "location": null,
+      "format": "보도자료 배포",
+      "slogan": null,
+      "keyMessage": "LG CNS가 국내 기업 최초로 가트너의 피지컬 AI 서비스 시장 평가 보고서에서 스페셜리스트로 선정되었으며, 로봇 학습·운영 플랫폼인 '피지컬웍스'를 중심으로 로봇 전환(RX) 사업을 적극 확대하고 있습니다.",
+      "anomaly": {
+        "statisticalSpike": false,
+        "llmNote": null
+      },
+      "processedAt": "2026-12-25T01:06:09.463Z"
+    },
+    {
       "id": "59c87f8571bb3e8b",
       "company": "LG CNS",
       "category": "IT 서비스",
@@ -510,6 +928,28 @@
         "llmNote": "기존 생성형 AI 파트너십 및 일반 DX·AX 중심 마케팅 활동과 달리 로봇전환(RX) 및 피지컬 AI 영역에서의 글로벌 가트너 등재 성과를 조명했다는 점이 특이합니다."
       },
       "processedAt": "2026-12-24T01:14:57.000Z"
+    },
+    {
+      "id": "d1d51da6fff9be15",
+      "company": "LG CNS",
+      "category": "IT 서비스",
+      "sourceType": "news",
+      "title": "LG CNS, 韓 기업 최초 가트너 피지컬 AI 서비스 보고서 등재",
+      "link": "https://www.etnews.com/20261221000020",
+      "publisher": "전자신문",
+      "pubDate": "Mon, 21 Dec 2026 01:00:00 GMT",
+      "keyVisual": "https://img.etnews.com/news/article/2026/11/02/news-p.v1.20261102.34a23c299888446cace1f111bd40c480_P2.png",
+      "activityType": "기타",
+      "eventDate": null,
+      "location": null,
+      "format": null,
+      "slogan": null,
+      "keyMessage": "LG CNS, 韓 기업 최초 가트너 피지컬 AI 서비스 보고서 등재",
+      "anomaly": {
+        "statisticalSpike": false,
+        "llmNote": null
+      },
+      "processedAt": "2026-12-25T01:07:36.441Z"
     },
     {
       "id": "0060b2f3726ff6a4",
@@ -554,6 +994,28 @@
         "llmNote": null
       },
       "processedAt": "2026-12-24T01:12:27.791Z"
+    },
+    {
+      "id": "fed4c91311cd7eb8",
+      "company": "SK AX",
+      "category": "IT 서비스",
+      "sourceType": "news",
+      "title": "SK AX, 앤트로픽 ‘클로드’ 국내 공급… 생산·공급망 시스템에 연계",
+      "link": "https://www.economytalk.kr/news/articleView.html?idxno",
+      "publisher": "이코노미톡뉴스",
+      "pubDate": "Wed, 16 Dec 2026 22:50:00 GMT",
+      "keyVisual": null,
+      "activityType": "기타",
+      "eventDate": null,
+      "location": null,
+      "format": null,
+      "slogan": null,
+      "keyMessage": "SK AX, 앤트로픽 ‘클로드’ 국내 공급… 생산·공급망 시스템에 연계",
+      "anomaly": {
+        "statisticalSpike": false,
+        "llmNote": null
+      },
+      "processedAt": "2026-12-25T01:09:04.519Z"
     },
     {
       "id": "146504069c5bd543",
@@ -842,6 +1304,28 @@
       "processedAt": "2026-12-16T09:29:20.857Z"
     },
     {
+      "id": "9a320273e2edb691",
+      "company": "SK AX",
+      "category": "IT 서비스",
+      "sourceType": "news",
+      "title": "SK AX, 클로드 공식 리셀러 참여… AX 사업 속도",
+      "link": "https://www.sedaily.com/article/20126731",
+      "publisher": "서울경제",
+      "pubDate": "Tue, 15 Dec 2026 01:00:29 GMT",
+      "keyVisual": "https://wimg.sedaily.com/news/cms/2026/12/15/news-p.v1.20261215.0663d068040d4828929f639a3d1e3417_P1.jpg",
+      "activityType": "기타",
+      "eventDate": null,
+      "location": null,
+      "format": null,
+      "slogan": null,
+      "keyMessage": "SK AX, 클로드 공식 리셀러 참여… AX 사업 속도",
+      "anomaly": {
+        "statisticalSpike": false,
+        "llmNote": null
+      },
+      "processedAt": "2026-12-25T01:08:33.116Z"
+    },
+    {
       "id": "88005b9b16ed1295",
       "company": "LG CNS",
       "category": "IT 서비스",
@@ -862,6 +1346,28 @@
         "llmNote": null
       },
       "processedAt": "2026-12-16T09:28:25.549Z"
+    },
+    {
+      "id": "0987c640d983f11b",
+      "company": "SK AX",
+      "category": "IT 서비스",
+      "sourceType": "news",
+      "title": "SK AX, 앤트로픽 공식 리셀러 합류…기업 AX 사업 확대",
+      "link": "https://www.sentv.co.kr/article/view/sentv202612150054",
+      "publisher": "서울경제TV",
+      "pubDate": "Tue, 15 Dec 2026 00:37:16 GMT",
+      "keyVisual": "https://www.sentv.co.kr/data/sentv/image/2026/12/15/sentv20261215000044.jpg",
+      "activityType": "파트너십·제휴",
+      "eventDate": null,
+      "location": null,
+      "format": null,
+      "slogan": null,
+      "keyMessage": "SK AX가 앤트로픽의 '클로드 파트너 네트워크 리셀러 프로그램'에 공식 참여하여 국내 기업 고객에게 클로드를 공급하고 맞춤형 AI 전환(AX) 사업을 확대합니다.",
+      "anomaly": {
+        "statisticalSpike": false,
+        "llmNote": null
+      },
+      "processedAt": "2026-12-25T01:09:27.499Z"
     },
     {
       "id": "37c9d7bcba1be81d",
@@ -908,6 +1414,28 @@
       "processedAt": "2026-12-16T09:26:03.091Z"
     },
     {
+      "id": "85136d55eb4b71e0",
+      "company": "SK AX",
+      "category": "IT 서비스",
+      "sourceType": "news",
+      "title": "SK AX, 앤트로픽 ‘클로드’ 공식 리셀러 참여…‘AI 네이티브 기업’ 전환 앞당긴다",
+      "link": "https://www.donga.com/news/Economy/article/all/20261215/135200703/1",
+      "publisher": "동아일보",
+      "pubDate": "Mon, 14 Dec 2026 21:26:44 GMT",
+      "keyVisual": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/15/135200702.2.jpg",
+      "activityType": "파트너십·제휴",
+      "eventDate": null,
+      "location": null,
+      "format": "보도자료 배포",
+      "slogan": null,
+      "keyMessage": "SK AX가 앤트로픽의 클로드 파트너 네트워크 공식 리셀러로 참여하여 국내 기업의 AI 네이티브 전환을 위한 클로드 공급 및 맞춤형 연동·운영 통합 역량을 제공한다.",
+      "anomaly": {
+        "statisticalSpike": false,
+        "llmNote": null
+      },
+      "processedAt": "2026-12-25T01:08:01.170Z"
+    },
+    {
       "id": "9014d7431bbaacf9",
       "company": "LG CNS",
       "category": "IT 서비스",
@@ -950,6 +1478,28 @@
         "llmNote": null
       },
       "processedAt": "2026-12-16T09:29:03.320Z"
+    },
+    {
+      "id": "44ccda8ec8128ac8",
+      "company": "LG CNS",
+      "category": "IT 서비스",
+      "sourceType": "news",
+      "title": "[단독]‘클라우드 운영’ LG CNS, 임직원 정보 유출 가능성",
+      "link": "https://www.donga.com/news/Economy/article/all/20261214/135192415/2",
+      "publisher": "동아일보",
+      "pubDate": "Mon, 14 Dec 2026 08:00:00 GMT",
+      "keyVisual": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/14/135192945.1.jpg",
+      "activityType": "언론보도",
+      "eventDate": null,
+      "location": null,
+      "format": null,
+      "slogan": null,
+      "keyMessage": "LG CNS가 사이버 침해 사고 조사 중 임직원의 가상머신 접속 정보 등 개인정보 유출 의심 정황을 포착하고 사전 예방 차원에서 모든 시스템 계정 비밀번호 변경 조치를 시행했다.",
+      "anomaly": {
+        "statisticalSpike": false,
+        "llmNote": "기존의 AI·클라우드 사업 성과나 전시 참가 등 긍정적인 마케팅 활동들과 달리 보안 침해 사고 및 임직원 정보 유출 의심에 관한 이례적인 위기 관련 보도이다."
+      },
+      "processedAt": "2026-12-25T01:05:55.231Z"
     },
     {
       "id": "961f1556d487fb36",
